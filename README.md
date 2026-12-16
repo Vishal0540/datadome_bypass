@@ -4,7 +4,7 @@ A tool to bypass DataDome bot protection, specifically designed for scraping **l
 
 ## 📋 Overview
 
-DataDome is a popular bot protection service that uses browser fingerprinting and behavioral analysis to detect automated traffic. This project reverse-engineers the DataDome tracking mechanism to generate valid authentication tokens (`jspl` payload) and obtain session cookies that allow automated requests to pass through the protection.
+ This project reverse-engineers the DataDome tracking mechanism to generate valid authentication tokens (`jspl` payload) and obtain session cookies that allow automated requests to pass through the protection.
 
 ## 🚀 Features
 
