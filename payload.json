@@ -1,0 +1,5063 @@
+{
+  "exportedAt": "2026-12-16T09:54:42.778Z",
+  "elapsedMs": 12090,
+  "page": "file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/index.html",
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "endpoint": "https://api-js.datadome.co/js/",
+  "latestSignals": {
+    "nddc": 0,
+    "r3n": 33,
+    "exp8": 0,
+    "bfr": false,
+    "hdn": false,
+    "lg": "en-US",
+    "isb": false,
+    "idp": true,
+    "crt": 150,
+    "vnd": "Google Inc.",
+    "bid": "NA",
+    "med": "defined",
+    "pltod": false,
+    "dp0": false,
+    "alm": false,
+    "exp19": 0,
+    "mq": "aptr:fine, ahvr:hover",
+    "mq2": "cg:p3, dr:high, dm:fullscreen",
+    "muev": false,
+    "pro_t": true,
+    "wglo": true,
+    "prso": true,
+    "wbst": true,
+    "psn": true,
+    "edp": true,
+    "addt": true,
+    "wsdc": true,
+    "ccsr": true,
+    "nuad": true,
+    "bcda": true,
+    "idn": true,
+    "capi": false,
+    "svde": false,
+    "vpbq": true,
+    "ftsa": "caption:Arial,icon:Arial,menu:Arial,message-box:Arial,small-caption:Arial,status-bar:Arial",
+    "plu": "PDF Viewer,Chrome PDF Viewer,Chromium PDF Viewer,Microsoft Edge PDF Viewer,WebKit built-in PDF",
+    "plgod": false,
+    "plg": 5,
+    "plgne": true,
+    "plgre": true,
+    "plgof": false,
+    "plggt": false,
+    "vh_txt": "208,173,240,0,0,0",
+    "hcovdr": false,
+    "plovdr": false,
+    "ftsovdr": false,
+    "orf": "",
+    "br_w": 1512,
+    "br_h": 861,
+    "br_iw": 1512,
+    "br_ih": 861,
+    "ars_w": 1512,
+    "ars_h": 948,
+    "rs_w": 1512,
+    "rs_h": 982,
+    "rs_cd": 30,
+    "cg_w": 0,
+    "cg_h": 0,
+    "sg_w": 0,
+    "sg_h": 121,
+    "pr": 2,
+    "so": "landscape-primary",
+    "bchk": "3223aeb6721e0d0917e7928181193ac88dcd62fbd5cadfbe7a2b2b473ecf58ee70f098dbdb1a1832e8dc6528387b07459719bcd82384261e9a4e3f",
+    "ckwa": false,
+    "wdifpnh": "1612385661",
+    "niet": "4g",
+    "nid": 10,
+    "nisd": false,
+    "pf": "MacIntel",
+    "hc": 10,
+    "br_oh": 861,
+    "br_ow": 1512,
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "wbd": false,
+    "ts_mtp": 0,
+    "mob": false,
+    "lgs": "[\"en-US\",\"en\"]",
+    "dvm": 16,
+    "nt_tcp": 0,
+    "nt_dns": 0,
+    "nt_rd": 0,
+    "nt_irt": -2.5999999940395355,
+    "nt_rt": 0,
+    "nt_tls": 2.5999999940395355,
+    "nt_ttf": 5.300000011920929,
+    "nt_swt": 2.5999999940395355,
+    "nt_csd": 0,
+    "nt_nhp": "",
+    "nt_rdc": 0,
+    "nt_it": "navigation",
+    "nt_prs": 0,
+    "nt_esc": -2.5999999940395355,
+    "nt_ttrd": -2,
+    "nt_le": 0,
+    "nt_dcle": 0,
+    "nt_di": 55.599999994039536,
+    "nt_dc": 56.599999994039536,
+    "dffls": "Archivo,Fira Code,IBM Plex Mono,IBM Plex Sans,Inter",
+    "trrd": 1.255327355855437,
+    "aco": "probably",
+    "acots": false,
+    "acmp": "probably",
+    "acmpts": true,
+    "acmpu": "maybe",
+    "acmputs": false,
+    "acw": "probably",
+    "acwts": false,
+    "acma": "maybe",
+    "acmats": false,
+    "acaa": "probably",
+    "acaats": true,
+    "ac3": "",
+    "ac3ts": false,
+    "acf": "probably",
+    "acfts": false,
+    "acmp4": "maybe",
+    "acmp4ts": false,
+    "acmp3": "probably",
+    "acmp3ts": false,
+    "acwm": "maybe",
+    "acwmts": false,
+    "ocpt": false,
+    "ucdv": false,
+    "mmt": "application/pdf,text/pdf",
+    "wdifrm": false,
+    "npmtm": false,
+    "wdif": false,
+    "cssS": "4.44,4.69,4.55,9.49,5.95,7.97,7.16,2.51,4.81",
+    "css0": "47, 67, 41",
+    "css1": "9.48377, 0.2424, -0.24378, 0.0340475, -0.249504, 2.36894, -7.35094, 1.02667, -0.0605747, 5.45748, 3.07005, -0.428778, -0.433715, 39.0756, 21.9815, -2.07005",
+    "cssH": "15px",
+    "nl_os": "lf",
+    "ccsT": "Error\nat wt (file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/tags.instrumented.js:3:118388)\nat tt.R (file:///Users/apple/Desk",
+    "iccsH": 1351858217,
+    "ccsB": "-analysis/demo/tags.instrumented.js:3:117543\nat file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/tags.instrumented.js:3:123337",
+    "ccsH": 2842494979,
+    "vco": "",
+    "vcots": false,
+    "vch": "probably",
+    "vchts": true,
+    "vcw": "probably",
+    "vcwts": true,
+    "vc3": "maybe",
+    "vc3ts": false,
+    "vcmp": "",
+    "vcmpts": false,
+    "vc1": "probably",
+    "vc1ts": true,
+    "vcmk": "maybe",
+    "vcmkuts": false,
+    "vcq": "",
+    "vcqts": false,
+    "awe": false,
+    "phe": false,
+    "dat": false,
+    "nm": false,
+    "geb": false,
+    "sqt": false,
+    "csssp": "",
+    "tz": -330,
+    "ihdn": false,
+    "cdhf": true,
+    "eva": 40,
+    "cokys": ",loadTimes,csi,app",
+    "ecpc": false,
+    "wop": false,
+    "spwn": false,
+    "emt": false,
+    "nhi": "arm,64,false,,macOS,26.1.0,158.0.8127.108,false",
+    "k_lyts": 48,
+    "k_lytk": "kg20va`l§'w8mh.71pdfoqcn[zy365x/\\,-4bt9siu=j;r]e",
+    "bci": false,
+    "bcl": 0.88,
+    "bct": null,
+    "bdt": 43620,
+    "stqe": 10737418240,
+    "stqu": 0,
+    "emd": "k:ai,vi,ao",
+    "wwl": false,
+    "glvd": "Google Inc. (Apple)",
+    "glrd": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+    "tzp": "Asia/Calcutta",
+    "pw": false,
+    "pcb": false,
+    "arc": false,
+    "fai": false,
+    "gai": false,
+    "bbs3": false,
+    "dpb": false,
+    "dp1": false,
+    "dt": false,
+    "isf": true,
+    "isf2": true,
+    "cpup": 4,
+    "fph": 2603227930,
+    "sgb": "913873218",
+    "sgd": "2338576349",
+    "sgc": "150396050",
+    "jset": 1797414870,
+    "bpc": 2,
+    "dcok": "",
+    "m_scw": 0,
+    "m_sch": 0,
+    "m_fmi": false,
+    "mdhf": true,
+    "es_sigmdn": 0.007807393193496719,
+    "es_mumdn": 7.508915392000852,
+    "es_distmdn": 430.01732618240356,
+    "es_angsmdn": 0.549698467540942,
+    "es_angemdn": 0.5829522702549066,
+    "m_cnt": 200,
+    "m_spdA": 1396.3970331032306,
+    "m_spdSD": 1439.831873500295,
+    "m_xSpdA": 767.3223176527769,
+    "m_xSpdSD": 1250.0100770540953,
+    "m_ySpdA": 984.5423899064319,
+    "m_ySpdSD": 771.1820658810896,
+    "m_str8": 0.6242293305432425,
+    "m_durmdn": 1144.4000000059605,
+    "m_crdU": 763,
+    "m_crdD": 1130,
+    "m_crdL": 730,
+    "m_crdR": 1462,
+    "k_hA": null,
+    "k_hSD": null,
+    "k_pA": null,
+    "k_pSD": null,
+    "k_rA": null,
+    "k_rSD": null,
+    "k_ikA": null,
+    "k_ikSD": null,
+    "k_kdc": 0,
+    "k_kuc": 0,
+    "p_fc": 100,
+    "m_clsdcnt": 103,
+    "p_cf": 100,
+    "p_cmx": 3,
+    "p_ps": 270,
+    "p_pf": 91,
+    "sc_vA": 3217.4680727452755,
+    "sc_vSD": 3455.1418696208407,
+    "sc_du": 138,
+    "sc_su": 103,
+    "sc_smSD": 1455.262483960145,
+    "sc_bc": 4,
+    "t_cnt": 0,
+    "t_spdA": null,
+    "t_spdSD": null,
+    "t_xSpdA": null,
+    "t_xSpdSD": null,
+    "t_ySpdA": null,
+    "t_ySpdSD": null,
+    "t_str8": null,
+    "t_crdU": 0,
+    "t_crdD": 0,
+    "t_crdL": 0,
+    "t_crdR": 0,
+    "t_forA": null,
+    "t_forSD": null,
+    "t_radsA": null,
+    "t_radsSD": null,
+    "t_sigmdn": null,
+    "t_mumdn": null,
+    "t_distmdn": null,
+    "t_durmdn": null,
+    "t_isgmdn": null,
+    "t_cncmx": 0,
+    "m_s_c": 314,
+    "m_m_c": 200,
+    "m_c_c": 0,
+    "m_cm_r": 0,
+    "m_ms_r": 0.6369426751592356,
+    "uish": "2861113768",
+    "m_pp": 0.5
+  },
+  "signals": [
+    {
+      "i": 0,
+      "t": 44,
+      "key": "nddc",
+      "value": 0
+    },
+    {
+      "i": 1,
+      "t": 44,
+      "key": "r3n",
+      "value": 33
+    },
+    {
+      "i": 2,
+      "t": 44,
+      "key": "exp8",
+      "value": 0
+    },
+    {
+      "i": 3,
+      "t": 47,
+      "key": "bfr",
+      "value": false
+    },
+    {
+      "i": 4,
+      "t": 47,
+      "key": "hdn",
+      "value": false
+    },
+    {
+      "i": 5,
+      "t": 47,
+      "key": "lg",
+      "value": "en-US"
+    },
+    {
+      "i": 6,
+      "t": 47,
+      "key": "isb",
+      "value": false
+    },
+    {
+      "i": 7,
+      "t": 47,
+      "key": "idp",
+      "value": true
+    },
+    {
+      "i": 8,
+      "t": 47,
+      "key": "crt",
+      "value": 150
+    },
+    {
+      "i": 9,
+      "t": 47,
+      "key": "vnd",
+      "value": "Google Inc."
+    },
+    {
+      "i": 10,
+      "t": 47,
+      "key": "bid",
+      "value": "NA"
+    },
+    {
+      "i": 11,
+      "t": 48,
+      "key": "med",
+      "value": "defined"
+    },
+    {
+      "i": 12,
+      "t": 48,
+      "key": "pltod",
+      "value": false
+    },
+    {
+      "i": 13,
+      "t": 48,
+      "key": "dp0",
+      "value": false
+    },
+    {
+      "i": 14,
+      "t": 48,
+      "key": "alm",
+      "value": false
+    },
+    {
+      "i": 15,
+      "t": 48,
+      "key": "exp19",
+      "value": 0
+    },
+    {
+      "i": 16,
+      "t": 48,
+      "key": "mq",
+      "value": "aptr:fine, ahvr:hover"
+    },
+    {
+      "i": 17,
+      "t": 48,
+      "key": "mq2",
+      "value": "cg:p3, dr:high, dm:fullscreen"
+    },
+    {
+      "i": 18,
+      "t": 48,
+      "key": "muev",
+      "value": false
+    },
+    {
+      "i": 19,
+      "t": 48,
+      "key": "pro_t",
+      "value": true
+    },
+    {
+      "i": 20,
+      "t": 48,
+      "key": "wglo",
+      "value": true
+    },
+    {
+      "i": 21,
+      "t": 48,
+      "key": "prso",
+      "value": true
+    },
+    {
+      "i": 22,
+      "t": 48,
+      "key": "wbst",
+      "value": true
+    },
+    {
+      "i": 23,
+      "t": 49,
+      "key": "psn",
+      "value": true
+    },
+    {
+      "i": 24,
+      "t": 49,
+      "key": "edp",
+      "value": true
+    },
+    {
+      "i": 25,
+      "t": 49,
+      "key": "addt",
+      "value": true
+    },
+    {
+      "i": 26,
+      "t": 49,
+      "key": "wsdc",
+      "value": true
+    },
+    {
+      "i": 27,
+      "t": 49,
+      "key": "ccsr",
+      "value": true
+    },
+    {
+      "i": 28,
+      "t": 49,
+      "key": "nuad",
+      "value": true
+    },
+    {
+      "i": 29,
+      "t": 49,
+      "key": "bcda",
+      "value": true
+    },
+    {
+      "i": 30,
+      "t": 49,
+      "key": "idn",
+      "value": true
+    },
+    {
+      "i": 31,
+      "t": 49,
+      "key": "capi",
+      "value": false
+    },
+    {
+      "i": 32,
+      "t": 49,
+      "key": "svde",
+      "value": false
+    },
+    {
+      "i": 33,
+      "t": 49,
+      "key": "vpbq",
+      "value": true
+    },
+    {
+      "i": 34,
+      "t": 49,
+      "key": "ftsa",
+      "value": "caption:Arial,icon:Arial,menu:Arial,message-box:Arial,small-caption:Arial,status-bar:Arial"
+    },
+    {
+      "i": 35,
+      "t": 51,
+      "key": "plu",
+      "value": "PDF Viewer,Chrome PDF Viewer,Chromium PDF Viewer,Microsoft Edge PDF Viewer,WebKit built-in PDF"
+    },
+    {
+      "i": 36,
+      "t": 51,
+      "key": "plgod",
+      "value": false
+    },
+    {
+      "i": 37,
+      "t": 51,
+      "key": "plg",
+      "value": 5
+    },
+    {
+      "i": 38,
+      "t": 51,
+      "key": "plgne",
+      "value": true
+    },
+    {
+      "i": 39,
+      "t": 51,
+      "key": "plgre",
+      "value": true
+    },
+    {
+      "i": 40,
+      "t": 51,
+      "key": "plgof",
+      "value": false
+    },
+    {
+      "i": 41,
+      "t": 51,
+      "key": "plggt",
+      "value": false
+    },
+    {
+      "i": 42,
+      "t": 52,
+      "key": "vh_txt",
+      "value": "208,173,240,0,0,0"
+    },
+    {
+      "i": 43,
+      "t": 52,
+      "key": "hcovdr",
+      "value": false
+    },
+    {
+      "i": 44,
+      "t": 52,
+      "key": "plovdr",
+      "value": false
+    },
+    {
+      "i": 45,
+      "t": 52,
+      "key": "ftsovdr",
+      "value": false
+    },
+    {
+      "i": 46,
+      "t": 52,
+      "key": "orf",
+      "value": ""
+    },
+    {
+      "i": 47,
+      "t": 52,
+      "key": "br_w",
+      "value": 1512
+    },
+    {
+      "i": 48,
+      "t": 52,
+      "key": "br_h",
+      "value": 861
+    },
+    {
+      "i": 49,
+      "t": 52,
+      "key": "br_iw",
+      "value": 1512
+    },
+    {
+      "i": 50,
+      "t": 52,
+      "key": "br_ih",
+      "value": 861
+    },
+    {
+      "i": 51,
+      "t": 53,
+      "key": "ars_w",
+      "value": 1512
+    },
+    {
+      "i": 52,
+      "t": 53,
+      "key": "ars_h",
+      "value": 948
+    },
+    {
+      "i": 53,
+      "t": 53,
+      "key": "rs_w",
+      "value": 1512
+    },
+    {
+      "i": 54,
+      "t": 53,
+      "key": "rs_h",
+      "value": 982
+    },
+    {
+      "i": 55,
+      "t": 53,
+      "key": "rs_cd",
+      "value": 30
+    },
+    {
+      "i": 56,
+      "t": 53,
+      "key": "cg_w",
+      "value": 0
+    },
+    {
+      "i": 57,
+      "t": 53,
+      "key": "cg_h",
+      "value": 0
+    },
+    {
+      "i": 58,
+      "t": 53,
+      "key": "sg_w",
+      "value": 0
+    },
+    {
+      "i": 59,
+      "t": 53,
+      "key": "sg_h",
+      "value": 121
+    },
+    {
+      "i": 60,
+      "t": 53,
+      "key": "pr",
+      "value": 2
+    },
+    {
+      "i": 61,
+      "t": 53,
+      "key": "so",
+      "value": "landscape-primary"
+    },
+    {
+      "i": 62,
+      "t": 56,
+      "key": "bchk",
+      "value": "3223aeb6721e0d0917e7928181193ac88dcd62fbd5cadfbe7a2b2b473ecf58ee70f098dbdb1a1832e8dc6528387b07459719bcd82384261e9a4e3f"
+    },
+    {
+      "i": 63,
+      "t": 56,
+      "key": "ckwa",
+      "value": false
+    },
+    {
+      "i": 64,
+      "t": 58,
+      "key": "wdifpnh",
+      "value": "1612385661"
+    },
+    {
+      "i": 65,
+      "t": 58,
+      "key": "niet",
+      "value": "4g"
+    },
+    {
+      "i": 66,
+      "t": 58,
+      "key": "nid",
+      "value": 10
+    },
+    {
+      "i": 67,
+      "t": 58,
+      "key": "nisd",
+      "value": false
+    },
+    {
+      "i": 68,
+      "t": 58,
+      "key": "pf",
+      "value": "MacIntel"
+    },
+    {
+      "i": 69,
+      "t": 58,
+      "key": "hc",
+      "value": 10
+    },
+    {
+      "i": 70,
+      "t": 58,
+      "key": "br_oh",
+      "value": 861
+    },
+    {
+      "i": 71,
+      "t": 58,
+      "key": "br_ow",
+      "value": 1512
+    },
+    {
+      "i": 72,
+      "t": 58,
+      "key": "ua",
+      "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+    },
+    {
+      "i": 73,
+      "t": 58,
+      "key": "wbd",
+      "value": false
+    },
+    {
+      "i": 74,
+      "t": 58,
+      "key": "ts_mtp",
+      "value": 0
+    },
+    {
+      "i": 75,
+      "t": 58,
+      "key": "mob",
+      "value": false
+    },
+    {
+      "i": 76,
+      "t": 58,
+      "key": "lgs",
+      "value": "[\"en-US\",\"en\"]"
+    },
+    {
+      "i": 77,
+      "t": 58,
+      "key": "dvm",
+      "value": 16
+    },
+    {
+      "i": 78,
+      "t": 59,
+      "key": "nt_tcp",
+      "value": 0
+    },
+    {
+      "i": 79,
+      "t": 59,
+      "key": "nt_dns",
+      "value": 0
+    },
+    {
+      "i": 80,
+      "t": 59,
+      "key": "nt_rd",
+      "value": 0
+    },
+    {
+      "i": 81,
+      "t": 59,
+      "key": "nt_irt",
+      "value": -2.5999999940395355
+    },
+    {
+      "i": 82,
+      "t": 59,
+      "key": "nt_rt",
+      "value": 0
+    },
+    {
+      "i": 83,
+      "t": 59,
+      "key": "nt_tls",
+      "value": 2.5999999940395355
+    },
+    {
+      "i": 84,
+      "t": 59,
+      "key": "nt_ttf",
+      "value": 5.300000011920929
+    },
+    {
+      "i": 85,
+      "t": 59,
+      "key": "nt_swt",
+      "value": 2.5999999940395355
+    },
+    {
+      "i": 86,
+      "t": 59,
+      "key": "nt_csd",
+      "value": 0
+    },
+    {
+      "i": 87,
+      "t": 59,
+      "key": "nt_nhp",
+      "value": ""
+    },
+    {
+      "i": 88,
+      "t": 59,
+      "key": "nt_rdc",
+      "value": 0
+    },
+    {
+      "i": 89,
+      "t": 59,
+      "key": "nt_it",
+      "value": "navigation"
+    },
+    {
+      "i": 90,
+      "t": 59,
+      "key": "nt_prs",
+      "value": 0
+    },
+    {
+      "i": 91,
+      "t": 59,
+      "key": "nt_esc",
+      "value": -2.5999999940395355
+    },
+    {
+      "i": 92,
+      "t": 59,
+      "key": "nt_ttrd",
+      "value": -2
+    },
+    {
+      "i": 93,
+      "t": 59,
+      "key": "nt_le",
+      "value": 0
+    },
+    {
+      "i": 94,
+      "t": 59,
+      "key": "nt_dcle",
+      "value": 0
+    },
+    {
+      "i": 95,
+      "t": 59,
+      "key": "nt_di",
+      "value": 55.599999994039536
+    },
+    {
+      "i": 96,
+      "t": 59,
+      "key": "nt_dc",
+      "value": 56.599999994039536
+    },
+    {
+      "i": 97,
+      "t": 60,
+      "key": "dffls",
+      "value": "Archivo,Fira Code,IBM Plex Mono,IBM Plex Sans,Inter"
+    },
+    {
+      "i": 98,
+      "t": 60,
+      "key": "trrd",
+      "value": 1.255327355855437
+    },
+    {
+      "i": 99,
+      "t": 60,
+      "key": "aco",
+      "value": "probably"
+    },
+    {
+      "i": 100,
+      "t": 60,
+      "key": "acots",
+      "value": false
+    },
+    {
+      "i": 101,
+      "t": 61,
+      "key": "acmp",
+      "value": "probably"
+    },
+    {
+      "i": 102,
+      "t": 61,
+      "key": "acmpts",
+      "value": true
+    },
+    {
+      "i": 103,
+      "t": 61,
+      "key": "acmpu",
+      "value": "maybe"
+    },
+    {
+      "i": 104,
+      "t": 61,
+      "key": "acmputs",
+      "value": false
+    },
+    {
+      "i": 105,
+      "t": 61,
+      "key": "acw",
+      "value": "probably"
+    },
+    {
+      "i": 106,
+      "t": 61,
+      "key": "acwts",
+      "value": false
+    },
+    {
+      "i": 107,
+      "t": 61,
+      "key": "acma",
+      "value": "maybe"
+    },
+    {
+      "i": 108,
+      "t": 61,
+      "key": "acmats",
+      "value": false
+    },
+    {
+      "i": 109,
+      "t": 61,
+      "key": "acaa",
+      "value": "probably"
+    },
+    {
+      "i": 110,
+      "t": 61,
+      "key": "acaats",
+      "value": true
+    },
+    {
+      "i": 111,
+      "t": 61,
+      "key": "ac3",
+      "value": ""
+    },
+    {
+      "i": 112,
+      "t": 61,
+      "key": "ac3ts",
+      "value": false
+    },
+    {
+      "i": 113,
+      "t": 61,
+      "key": "acf",
+      "value": "probably"
+    },
+    {
+      "i": 114,
+      "t": 61,
+      "key": "acfts",
+      "value": false
+    },
+    {
+      "i": 115,
+      "t": 61,
+      "key": "acmp4",
+      "value": "maybe"
+    },
+    {
+      "i": 116,
+      "t": 61,
+      "key": "acmp4ts",
+      "value": false
+    },
+    {
+      "i": 117,
+      "t": 61,
+      "key": "acmp3",
+      "value": "probably"
+    },
+    {
+      "i": 118,
+      "t": 61,
+      "key": "acmp3ts",
+      "value": false
+    },
+    {
+      "i": 119,
+      "t": 61,
+      "key": "acwm",
+      "value": "maybe"
+    },
+    {
+      "i": 120,
+      "t": 61,
+      "key": "acwmts",
+      "value": false
+    },
+    {
+      "i": 121,
+      "t": 61,
+      "key": "ocpt",
+      "value": false
+    },
+    {
+      "i": 122,
+      "t": 61,
+      "key": "ucdv",
+      "value": false
+    },
+    {
+      "i": 123,
+      "t": 61,
+      "key": "mmt",
+      "value": "application/pdf,text/pdf"
+    },
+    {
+      "i": 124,
+      "t": 61,
+      "key": "wdifrm",
+      "value": false
+    },
+    {
+      "i": 125,
+      "t": 62,
+      "key": "npmtm",
+      "value": false
+    },
+    {
+      "i": 126,
+      "t": 62,
+      "key": "wdif",
+      "value": false
+    },
+    {
+      "i": 127,
+      "t": 63,
+      "key": "cssS",
+      "value": "4.44,4.69,4.55,9.49,5.95,7.97,7.16,2.51,4.81"
+    },
+    {
+      "i": 128,
+      "t": 63,
+      "key": "css0",
+      "value": "47, 67, 41"
+    },
+    {
+      "i": 129,
+      "t": 63,
+      "key": "css1",
+      "value": "9.48377, 0.2424, -0.24378, 0.0340475, -0.249504, 2.36894, -7.35094, 1.02667, -0.0605747, 5.45748, 3.07005, -0.428778, -0.433715, 39.0756, 21.9815, -2.07005"
+    },
+    {
+      "i": 130,
+      "t": 63,
+      "key": "cssH",
+      "value": "15px"
+    },
+    {
+      "i": 131,
+      "t": 63,
+      "key": "nl_os",
+      "value": "lf"
+    },
+    {
+      "i": 132,
+      "t": 63,
+      "key": "ccsT",
+      "value": "Error\nat wt (file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/tags.instrumented.js:3:118388)\nat tt.R (file:///Users/apple/Desk"
+    },
+    {
+      "i": 133,
+      "t": 63,
+      "key": "iccsH",
+      "value": 1351858217
+    },
+    {
+      "i": 134,
+      "t": 63,
+      "key": "ccsB",
+      "value": "-analysis/demo/tags.instrumented.js:3:117543\nat file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/tags.instrumented.js:3:123337"
+    },
+    {
+      "i": 135,
+      "t": 63,
+      "key": "ccsH",
+      "value": 2842494979
+    },
+    {
+      "i": 136,
+      "t": 64,
+      "key": "vco",
+      "value": ""
+    },
+    {
+      "i": 137,
+      "t": 64,
+      "key": "vcots",
+      "value": false
+    },
+    {
+      "i": 138,
+      "t": 64,
+      "key": "vch",
+      "value": "probably"
+    },
+    {
+      "i": 139,
+      "t": 64,
+      "key": "vchts",
+      "value": true
+    },
+    {
+      "i": 140,
+      "t": 64,
+      "key": "vcw",
+      "value": "probably"
+    },
+    {
+      "i": 141,
+      "t": 64,
+      "key": "vcwts",
+      "value": true
+    },
+    {
+      "i": 142,
+      "t": 64,
+      "key": "vc3",
+      "value": "maybe"
+    },
+    {
+      "i": 143,
+      "t": 64,
+      "key": "vc3ts",
+      "value": false
+    },
+    {
+      "i": 144,
+      "t": 64,
+      "key": "vcmp",
+      "value": ""
+    },
+    {
+      "i": 145,
+      "t": 64,
+      "key": "vcmpts",
+      "value": false
+    },
+    {
+      "i": 146,
+      "t": 64,
+      "key": "vc1",
+      "value": "probably"
+    },
+    {
+      "i": 147,
+      "t": 64,
+      "key": "vc1ts",
+      "value": true
+    },
+    {
+      "i": 148,
+      "t": 64,
+      "key": "vcmk",
+      "value": "maybe"
+    },
+    {
+      "i": 149,
+      "t": 64,
+      "key": "vcmkuts",
+      "value": false
+    },
+    {
+      "i": 150,
+      "t": 64,
+      "key": "vcq",
+      "value": ""
+    },
+    {
+      "i": 151,
+      "t": 64,
+      "key": "vcqts",
+      "value": false
+    },
+    {
+      "i": 152,
+      "t": 64,
+      "key": "awe",
+      "value": false
+    },
+    {
+      "i": 153,
+      "t": 64,
+      "key": "phe",
+      "value": false
+    },
+    {
+      "i": 154,
+      "t": 64,
+      "key": "dat",
+      "value": false
+    },
+    {
+      "i": 155,
+      "t": 64,
+      "key": "nm",
+      "value": false
+    },
+    {
+      "i": 156,
+      "t": 64,
+      "key": "geb",
+      "value": false
+    },
+    {
+      "i": 157,
+      "t": 64,
+      "key": "sqt",
+      "value": false
+    },
+    {
+      "i": 158,
+      "t": 64,
+      "key": "csssp",
+      "value": ""
+    },
+    {
+      "i": 159,
+      "t": 64,
+      "key": "tz",
+      "value": -330
+    },
+    {
+      "i": 160,
+      "t": 64,
+      "key": "ihdn",
+      "value": false
+    },
+    {
+      "i": 161,
+      "t": 64,
+      "key": "cdhf",
+      "value": true
+    },
+    {
+      "i": 162,
+      "t": 64,
+      "key": "eva",
+      "value": 40
+    },
+    {
+      "i": 163,
+      "t": 64,
+      "key": "cokys",
+      "value": ",loadTimes,csi,app"
+    },
+    {
+      "i": 164,
+      "t": 64,
+      "key": "ecpc",
+      "value": false
+    },
+    {
+      "i": 165,
+      "t": 64,
+      "key": "wop",
+      "value": false
+    },
+    {
+      "i": 166,
+      "t": 64,
+      "key": "spwn",
+      "value": false
+    },
+    {
+      "i": 167,
+      "t": 64,
+      "key": "emt",
+      "value": false
+    },
+    {
+      "i": 168,
+      "t": 65,
+      "key": "nhi",
+      "value": "arm,64,false,,macOS,26.1.0,158.0.8127.108,false"
+    },
+    {
+      "i": 169,
+      "t": 65,
+      "key": "k_lyts",
+      "value": 48
+    },
+    {
+      "i": 170,
+      "t": 66,
+      "key": "k_lytk",
+      "value": "kg20va`l§'w8mh.71pdfoqcn[zy365x/\\,-4bt9siu=j;r]e"
+    },
+    {
+      "i": 171,
+      "t": 66,
+      "key": "bci",
+      "value": false
+    },
+    {
+      "i": 172,
+      "t": 66,
+      "key": "bcl",
+      "value": 0.88
+    },
+    {
+      "i": 173,
+      "t": 66,
+      "key": "bct",
+      "value": null
+    },
+    {
+      "i": 174,
+      "t": 66,
+      "key": "bdt",
+      "value": 43620
+    },
+    {
+      "i": 175,
+      "t": 69,
+      "key": "stqe",
+      "value": 10737418240
+    },
+    {
+      "i": 176,
+      "t": 69,
+      "key": "stqu",
+      "value": 0
+    },
+    {
+      "i": 177,
+      "t": 76,
+      "key": "emd",
+      "value": "k:ai,vi,ao"
+    },
+    {
+      "i": 178,
+      "t": 82,
+      "key": "wwl",
+      "value": false
+    },
+    {
+      "i": 179,
+      "t": 82,
+      "key": "glvd",
+      "value": "Google Inc. (Apple)"
+    },
+    {
+      "i": 180,
+      "t": 82,
+      "key": "glrd",
+      "value": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "i": 181,
+      "t": 82,
+      "key": "tzp",
+      "value": "Asia/Calcutta"
+    },
+    {
+      "i": 182,
+      "t": 82,
+      "key": "pw",
+      "value": false
+    },
+    {
+      "i": 183,
+      "t": 83,
+      "key": "pcb",
+      "value": false
+    },
+    {
+      "i": 184,
+      "t": 83,
+      "key": "arc",
+      "value": false
+    },
+    {
+      "i": 185,
+      "t": 83,
+      "key": "fai",
+      "value": false
+    },
+    {
+      "i": 186,
+      "t": 83,
+      "key": "gai",
+      "value": false
+    },
+    {
+      "i": 187,
+      "t": 83,
+      "key": "bbs3",
+      "value": false
+    },
+    {
+      "i": 188,
+      "t": 83,
+      "key": "dpb",
+      "value": false
+    },
+    {
+      "i": 189,
+      "t": 83,
+      "key": "dp1",
+      "value": false
+    },
+    {
+      "i": 190,
+      "t": 83,
+      "key": "dt",
+      "value": false
+    },
+    {
+      "i": 191,
+      "t": 83,
+      "key": "isf",
+      "value": true
+    },
+    {
+      "i": 192,
+      "t": 83,
+      "key": "isf2",
+      "value": true
+    },
+    {
+      "i": 193,
+      "t": 83,
+      "key": "cpup",
+      "value": 4
+    },
+    {
+      "i": 194,
+      "t": 84,
+      "key": "fph",
+      "value": 2603227930
+    },
+    {
+      "i": 195,
+      "t": 84,
+      "key": "sgb",
+      "value": "913873218"
+    },
+    {
+      "i": 196,
+      "t": 84,
+      "key": "sgd",
+      "value": "2338576349"
+    },
+    {
+      "i": 197,
+      "t": 84,
+      "key": "sgc",
+      "value": "150396050"
+    },
+    {
+      "i": 198,
+      "t": 84,
+      "key": "jset",
+      "value": 1797414870
+    },
+    {
+      "i": 199,
+      "t": 84,
+      "key": "bpc",
+      "value": 1
+    },
+    {
+      "i": 200,
+      "t": 209,
+      "key": "dcok",
+      "value": ""
+    },
+    {
+      "i": 201,
+      "t": 343,
+      "key": "m_scw",
+      "value": 0
+    },
+    {
+      "i": 202,
+      "t": 343,
+      "key": "m_sch",
+      "value": 0
+    },
+    {
+      "i": 203,
+      "t": 10095,
+      "key": "m_fmi",
+      "value": false
+    },
+    {
+      "i": 204,
+      "t": 10095,
+      "key": "mdhf",
+      "value": true
+    },
+    {
+      "i": 205,
+      "t": 10095,
+      "key": "es_sigmdn",
+      "value": 0.007807393193496719
+    },
+    {
+      "i": 206,
+      "t": 10095,
+      "key": "es_mumdn",
+      "value": 7.508915392000852
+    },
+    {
+      "i": 207,
+      "t": 10095,
+      "key": "es_distmdn",
+      "value": 430.01732618240356
+    },
+    {
+      "i": 208,
+      "t": 10095,
+      "key": "es_angsmdn",
+      "value": 0.549698467540942
+    },
+    {
+      "i": 209,
+      "t": 10095,
+      "key": "es_angemdn",
+      "value": 0.5829522702549066
+    },
+    {
+      "i": 210,
+      "t": 10095,
+      "key": "m_cnt",
+      "value": 200
+    },
+    {
+      "i": 211,
+      "t": 10095,
+      "key": "m_spdA",
+      "value": 1396.3970331032306
+    },
+    {
+      "i": 212,
+      "t": 10095,
+      "key": "m_spdSD",
+      "value": 1439.831873500295
+    },
+    {
+      "i": 213,
+      "t": 10095,
+      "key": "m_xSpdA",
+      "value": 767.3223176527769
+    },
+    {
+      "i": 214,
+      "t": 10095,
+      "key": "m_xSpdSD",
+      "value": 1250.0100770540953
+    },
+    {
+      "i": 215,
+      "t": 10095,
+      "key": "m_ySpdA",
+      "value": 984.5423899064319
+    },
+    {
+      "i": 216,
+      "t": 10095,
+      "key": "m_ySpdSD",
+      "value": 771.1820658810896
+    },
+    {
+      "i": 217,
+      "t": 10095,
+      "key": "m_str8",
+      "value": 0.6242293305432425
+    },
+    {
+      "i": 218,
+      "t": 10095,
+      "key": "m_durmdn",
+      "value": 1144.4000000059605
+    },
+    {
+      "i": 219,
+      "t": 10095,
+      "key": "m_crdU",
+      "value": 763
+    },
+    {
+      "i": 220,
+      "t": 10095,
+      "key": "m_crdD",
+      "value": 1130
+    },
+    {
+      "i": 221,
+      "t": 10095,
+      "key": "m_crdL",
+      "value": 730
+    },
+    {
+      "i": 222,
+      "t": 10095,
+      "key": "m_crdR",
+      "value": 1462
+    },
+    {
+      "i": 223,
+      "t": 10095,
+      "key": "k_hA",
+      "value": null
+    },
+    {
+      "i": 224,
+      "t": 10095,
+      "key": "k_hSD",
+      "value": null
+    },
+    {
+      "i": 225,
+      "t": 10095,
+      "key": "k_pA",
+      "value": null
+    },
+    {
+      "i": 226,
+      "t": 10095,
+      "key": "k_pSD",
+      "value": null
+    },
+    {
+      "i": 227,
+      "t": 10095,
+      "key": "k_rA",
+      "value": null
+    },
+    {
+      "i": 228,
+      "t": 10095,
+      "key": "k_rSD",
+      "value": null
+    },
+    {
+      "i": 229,
+      "t": 10095,
+      "key": "k_ikA",
+      "value": null
+    },
+    {
+      "i": 230,
+      "t": 10095,
+      "key": "k_ikSD",
+      "value": null
+    },
+    {
+      "i": 231,
+      "t": 10095,
+      "key": "k_kdc",
+      "value": 0
+    },
+    {
+      "i": 232,
+      "t": 10095,
+      "key": "k_kuc",
+      "value": 0
+    },
+    {
+      "i": 233,
+      "t": 10095,
+      "key": "p_fc",
+      "value": 100
+    },
+    {
+      "i": 234,
+      "t": 10095,
+      "key": "m_clsdcnt",
+      "value": 103
+    },
+    {
+      "i": 235,
+      "t": 10095,
+      "key": "p_cf",
+      "value": 100
+    },
+    {
+      "i": 236,
+      "t": 10095,
+      "key": "p_cmx",
+      "value": 3
+    },
+    {
+      "i": 237,
+      "t": 10095,
+      "key": "p_ps",
+      "value": 270
+    },
+    {
+      "i": 238,
+      "t": 10095,
+      "key": "p_pf",
+      "value": 91
+    },
+    {
+      "i": 239,
+      "t": 10095,
+      "key": "sc_vA",
+      "value": 3217.4680727452755
+    },
+    {
+      "i": 240,
+      "t": 10095,
+      "key": "sc_vSD",
+      "value": 3455.1418696208407
+    },
+    {
+      "i": 241,
+      "t": 10095,
+      "key": "sc_du",
+      "value": 138
+    },
+    {
+      "i": 242,
+      "t": 10095,
+      "key": "sc_su",
+      "value": 103
+    },
+    {
+      "i": 243,
+      "t": 10095,
+      "key": "sc_smSD",
+      "value": 1455.262483960145
+    },
+    {
+      "i": 244,
+      "t": 10095,
+      "key": "sc_bc",
+      "value": 4
+    },
+    {
+      "i": 245,
+      "t": 10095,
+      "key": "t_cnt",
+      "value": 0
+    },
+    {
+      "i": 246,
+      "t": 10095,
+      "key": "t_spdA",
+      "value": null
+    },
+    {
+      "i": 247,
+      "t": 10095,
+      "key": "t_spdSD",
+      "value": null
+    },
+    {
+      "i": 248,
+      "t": 10095,
+      "key": "t_xSpdA",
+      "value": null
+    },
+    {
+      "i": 249,
+      "t": 10095,
+      "key": "t_xSpdSD",
+      "value": null
+    },
+    {
+      "i": 250,
+      "t": 10095,
+      "key": "t_ySpdA",
+      "value": null
+    },
+    {
+      "i": 251,
+      "t": 10095,
+      "key": "t_ySpdSD",
+      "value": null
+    },
+    {
+      "i": 252,
+      "t": 10095,
+      "key": "t_str8",
+      "value": null
+    },
+    {
+      "i": 253,
+      "t": 10095,
+      "key": "t_crdU",
+      "value": 0
+    },
+    {
+      "i": 254,
+      "t": 10095,
+      "key": "t_crdD",
+      "value": 0
+    },
+    {
+      "i": 255,
+      "t": 10095,
+      "key": "t_crdL",
+      "value": 0
+    },
+    {
+      "i": 256,
+      "t": 10095,
+      "key": "t_crdR",
+      "value": 0
+    },
+    {
+      "i": 257,
+      "t": 10095,
+      "key": "t_forA",
+      "value": null
+    },
+    {
+      "i": 258,
+      "t": 10095,
+      "key": "t_forSD",
+      "value": null
+    },
+    {
+      "i": 259,
+      "t": 10095,
+      "key": "t_radsA",
+      "value": null
+    },
+    {
+      "i": 260,
+      "t": 10095,
+      "key": "t_radsSD",
+      "value": null
+    },
+    {
+      "i": 261,
+      "t": 10095,
+      "key": "t_sigmdn",
+      "value": null
+    },
+    {
+      "i": 262,
+      "t": 10095,
+      "key": "t_mumdn",
+      "value": null
+    },
+    {
+      "i": 263,
+      "t": 10095,
+      "key": "t_distmdn",
+      "value": null
+    },
+    {
+      "i": 264,
+      "t": 10095,
+      "key": "t_durmdn",
+      "value": null
+    },
+    {
+      "i": 265,
+      "t": 10095,
+      "key": "t_isgmdn",
+      "value": null
+    },
+    {
+      "i": 266,
+      "t": 10095,
+      "key": "t_cncmx",
+      "value": 0
+    },
+    {
+      "i": 267,
+      "t": 10095,
+      "key": "m_s_c",
+      "value": 314
+    },
+    {
+      "i": 268,
+      "t": 10095,
+      "key": "m_m_c",
+      "value": 200
+    },
+    {
+      "i": 269,
+      "t": 10095,
+      "key": "m_c_c",
+      "value": 0
+    },
+    {
+      "i": 270,
+      "t": 10095,
+      "key": "m_cm_r",
+      "value": 0
+    },
+    {
+      "i": 271,
+      "t": 10095,
+      "key": "m_ms_r",
+      "value": 0.6369426751592356
+    },
+    {
+      "i": 272,
+      "t": 10095,
+      "key": "uish",
+      "value": "2861113768"
+    },
+    {
+      "i": 273,
+      "t": 10096,
+      "key": "bpc",
+      "value": 2
+    },
+    {
+      "i": 274,
+      "t": 12015,
+      "key": "m_pp",
+      "value": 0.5
+    }
+  ],
+  "ciphertexts": [
+    {
+      "t": 85,
+      "cipher": "Opjx_GuVCmuiyJf7g6KsqqsFm6xZfLTO7ka47FgBr3hzah9Iaow91mbPaikPhcwYFccGfQ8tYdWWJBr3AjE7W0DWSQGfzz3v2fNl7zdNJVHhZBITLs_X-LQXLmHUfR7hIUt2VQcpPFBjxOlF31clcubaeZH12O2ddMPXAYQZF2apbyS5jU_cj6Czgm64oyeKGXlo5TRMa3A4lTaRSAzXDtHK48dMrlCQTZNDPkHTxk8oZsb5_V5JVJtoMMGqWO-DG0O2f2oDM2hMYVllevgm9zLTgHGHdK59fHrLEqF2InMbLOS_tv_EyqAJBfcEdSzqXvh27VVNp0Qx8gVy2k0CVchxB1v_Pd1XcCY3x2Ff5vVm_tzjQ_b0qfVaZ4H8U-jlMrCbT1E0ybGPMzNpJflBwYdqdxFDlY7ZXVrG1UaCHWNKAnUiilFKMOGZ3f6vUbXHjt44mYsJ2zHvgmFforYQlKvGziGro7qJ6NxLS-cjVD_PovFx_BXQ4cJaSqzL3qm2Z_MRb3T6mknkKz7gOX2yPxJYfbVjRNa0egz6dBsaGzZzvjorWPCehr9KBaY4TqDPdjuMlWz3f2hT4T_fUOKZ8MiA5QyY9LtUnuZkLbJ8nDcx5p8pKnNjgMgkpt5K8VUNs8ReJGBDgqI_rda5n-giO_TNFjfSgUM162hK2W1hj_0m5j5up6626eyVf7wRJEErVNj-goFe16ej1tHXXfH8iq_qcoxAwnHYwjsHPo4cs-ZnAEvQMyiA0W4DY1ZYBwrT1HO9bODW_aHLKd-HYhDd0hLv1bsCEzFWHjSXJdYt3NMNRshhPBKUhc-ZGu0wfV2ExXwlyN4Ogw83HgEW4yWb9tLxgw_e6Z7qEjcNPZr7p2ye5EhAsxohDVGMKlMl1eeePeWYXyKnEziUS0qZeb7bj21nnUtMu147LuGgYwzLHD972ZdKG7eVSx8tt_7kq_Ck73A_8PUyrq2anPry3M9c_nD94XtSZc03aexpjpghgx5JjsYrapOHC9dyab7PAcBgMXc9bt5MKgzgx8QWAUKdiM603YWwIBqOCn3eK7V0sQ233Ao7HoVqKex1lMboh0fjMO_qBOg54ZEbxBOT_jUcn_vj9zBSIsJq8y0jXP8tbYS30J83c1AhlCW1L8y-mHxkUrjojwH7xgKmUQ01wHmF3sgCzz4Qi14Dth1S-uxoF5Je4fMDtvI9knjX7AR0cirX6L7Bkd9Ml9zubau2ngHYw2GgpTYSOyrWovdcjfbcizMiFhTsXanY-DlerFFZYU1FBhwDMmSzczFL_h1MvKWnTrZRf3i2ktMdmuGYEH-C_sTlEQ2wP6ENeKot-vXURux27ufR31IdWmFnbncwYNy7RvpPX_Vv029fAuvdzxDKFo-mC_oA0L7_JRzajbTZe802Mm1naAAEU1wjtJ6I8ei2XUEyNrhfxTGPL78s6skNp-G4rHImzqLJBXC9OYDVfBzTKZ92pE1PF5MI8phf_OTpXwa6OkQFQ90SV4UesdTjq1oXWWii71-EwsAZjPZnkwApjC1t0BNXIqQJs94HxfMSn3EKa1iYEBB4yq7HkfFUiloiuNmaZYpRe2PW91cfdcOh5pbHb_yIIhUtmL4F0orcz8DLywksDoDjsNRcqN7NRyEX6tZYCdPGfQ9A8ra6a1f1nD85qFhVKtY-iustZe5rGlYXM7vljMQVdRed9FgEnT_TNJrSRzlJnZChptzkk9VUvjso2P-t3vbtn0BsJ7Kh9jNyrWe9IL4Iu0gYQ7_RTg-YpTt4rvACsjwG2Am_HGyzz6_YuRKL-gc7p-KsWZc3-zT2ToUSm7_rM-696p1QNF23qGWHp7D5bZu5RwA1gwGGZIz40Nfmk_ZTBuq9iTAMRFb4fi4U961AIMrdk0kN-GDg80gaq1ywOxhX7_qV_HsBRxtmyLi1M-C93N2N1wT6KNUsNhbEv8kMoNmmQfiR16V8SsBjpwOjS5wfffOVmtnHVjxSXCYlgoYoW4OikVqqs33-1bS6CHdx0wCxkOafqfjtSCZ0cqJc5LBhvIUG50tvGYOr8_GmjWoWWsoMFfocJxq1of8cj9-UHVH5QhODszRbvH4c41xxYqsWIAZa2rORba-2-vLvUcqJ4HOQuAfcRbaPgTiyDfk-7nRRpND6Cu1EAOMiM8ds3zoXuIxBqdXGcTBEsxAY_o3YLF8ATVunW89dk6lQllhwJGwD-Vf2juSMKT5syrv6-GZk9lj3S89AUbwvpCILECz7dBJ8NyYNjXewUqiY7HoMnpc5hJ9gq9NWOccZrhaEiAu8Rmc29cDhs_hbe-USjY6WLdNxOg_rNl0_Z0tfLbbRCxER9hLb1af_woqXFcF0nGnbuvf9vpx7rpEmqrpxRd5pdwNgxDJ9FktmetunvZTT2s8XRT-EE0GUqphQyP2VodgfQBLltRVATTU21uJ0W1lUGf-OZyHPk9PvuEkX3wa_v1nushMvXHOX0PxWTRcjCvc-JgIg4jCRSeTciNRRaDTZHq-Ul9qUhTAOOOFrc-BvkgUho_5xrH3DE74QQr_6CwRdvG6uz3TrqrdFZWoGjSw7oYofnu0mrAmR1gb5zEZU2NPrIyPFO-Vtk5dDZN8jRAhlLPxgQCGl3Ku97hk2MkEFHrCHgwYa795mQ7evqyasRkXeslFrivePq0uDB4tvn16WeIih2piQGnq6jaD3aTH0ug9QRMMrDTHdrZ0yy6C8M-IeEz1E7K1sbGLWwGjglvB4xweh2w5fkcYLCbQ3vfpC_jUtdHFPDvaGKa-bOYHDsGtFGMF_Y0NNsuwspIyzKGceALFoQPp61FDg1gaiRvPH3WCYNe6EO2P8FEbEwksdLumBvmm1Ac9Y9trPAUXEt5PGRQPwFAXSkM6pGVSxLhWwIbowHy0Oi1Fw-PNDeLCl5d2SYy8Qu3koaYdcO9xQozmLLfiQSIsizBbmy4XJ_AlG1JpbufrN6VgISuvy8ATwEYV2tE2S9zJSaVlUuFv16TqOL5J5KvAM2YhxhL9OIx0QNdW5j2CTSEkx_fHJ2W3EtOgLiNRKI6CtPgsFt2s7tXHx0mgYgoeberu1o031BTgVy6Vbq7CfFYfhx_KJGB8j53vWHdf2vpAoQ5wacOXJsGrIHSYjKgHbcgl7ZBLtvWuvgHD85uE2aETSiLvPMJQe1F_82zabKOMvXl98JFZ5MY0Gr79YWQXgVFakoT4-oboJ9eGq4D8WP6nA0Wyuvv-GJ1QbWyEciBrkZa5WVGolcLdKhEldoI15iY71BXymumMD9CMqIcnIneFuSuy3SWoR0u4w07GvzDqdTFwXokQpcvn5u7fAYl3Kce9H5SUmF7fmJ6K5gYx276LKqmlINBQHZzmpcWLjzz3kmyWAx54bpKfFcAoOT3NNjBWhFWNlPR3UdKkqN9KqKbT8KbyxHzqstI_qGVG-AMj5laaaltEQeaENM-P6MTrm-T0_Sk6u0QiukyIow1fonItHkHeFQuJ6GJne6DVqPVsJoeAfxxmcy-eEeX2Mr8fuKYegx7q4Dxyyb-4s9RnwXfC0_4v5bAPopQLd06aH1pdePwiKE9Xw7MNiAySRWc65UnNTTm5mtLlSNNwr54RvBNhuck1E4_cbmrQcb9Fz6VZJ2VghdEOL1v8wb3TzN3VsUmUtv2OHEbvIEoFmhkygur_9GRFC9ibRo_QH2_vrvoPoY5QlPSKB2UhNLessVFgRiunW-PMjixKUJ8vzGi4FwKoT1jT55WD0z_OLtpI8V9egzIUtifx4iJVNdBsd62z4BIGNGRacvqo5Vw-rWoM1OJl-3g7KMAUgt4rnWcxvATyNLjiExjt0-YIOW0yiBxOOqfXqRsUc3VfY33jbreSNQpYIBT8ZWK4GRamEdR4xoWRKkLzZIUKmyYkLGCfzUgKcePv-07lszsh6LvdRXh6rtDksGpgK8HplC43rSY0xID819OI0yNVG_jFOTtXvS3XTaXh7itMAMZYI_n23JEoyZnH4Cvbr7HH2Jb2xgRoyKfZmkZXo5_5T1MQUDtsU-zCJH1NGJ8NKOSTGActt7FZ_3S5MtiPpnRBYDD2cM8N2kdjD11mS6DGoIPb9Oz2lODIYVtm5oYC3bZSNr4wjMztcKa55R6imh_Jo0LrjBv0SG4FscDGHRxCJuL-KYphJvBC0LkFnnaB62Dhy-TFWc2bjQlJGRs3K9R0o2enAkfvtIlfwYFORInntNjQkCwXJ_ht0KaF-hvBD-W3gsCWoSEHeFO3Gcc_tmO1BjpoXoLOSqOZyv7Cby5shCQopg2N4jeesgA3eV5n3L_BQOoOwjSRf1cbwfnRnT5T5F9stFlrI9ozcqCnYtzL3HlefFKhUFt9klf_CKg-1pJn9vaiKqNjXrVz0PQOjG6uM36yFDSqamlOGrHr7ElQShEqj5xAUnLrtSdS3soO6AoK1LLNjl1Y0F6Qb4OmXriQzGtvw6NlKrVioGRsLiUmhvdXFJ6frg0zLpM42KsSxWP-mAmsEwtOi-lzD6n4ncwJINCwew2wii3heJicIDS5W_YTki2N157MnZF_xr7_TI8zvqFoUyRapBLDxMBmLA6RZwynRc-5BawCQSI-lop4dOLASjqwkYTRGrSHHLaYpwRz_7eaT-K1RSneCe0xvsxtvaHKZZvdfEjCCVS3pfhG4JrV5SRTHDaec7k1n412zyXGYiamkI1pOI6dCK2pr5ZBT7YZayhqnZyZBqu4Peh56e1g-p1qxHo_vMYxHFiRE85gFxll75PwDdsCOe34a4TF3dGmEAUsAICzLUyrYTR7zmQlSPDkvnMPegCNaSyfddVYkqWPdFpEO_dnR85gUr5oEKTktwOLJsrNIfOQqOOt7KST4bLFYYf-4RKN6zklnfNtyH3DSRSNCwl85Ja1yUs2wOrhX-40QjZGkTKS5Dy3vaWUQPIqCJ5v_JIA6IxM8_HvzFwPK_kZNHM2es3PLw0uhEu7RMUPTCx-HgPVZmSFNRNZSCL-UDFbBExSh3xwEsCZFZ1WSea9z9S213SVSyMVPS0PUGWjIWfYhoIJ3rEWpzBUJ5yXxGPi_tVBtv97MTf-wGg7QxHYFRrdz_jPEJaLu4FFAv_SWgT0OMckvpUACMU3KMNdtmn4mqk2f5wrxhxbCTctWB3Lvs6n8XJKM76pRl5vOiwTeJjNNqMyBVsQUd8nJF5iqWze6PYZkhnyeNXwHoHpZTV55R05hHEPkitwtZHy35ca9hv_4TYkopPBMI5Y75MbueknTByTATP_aPcD1oXTs7jZv",
+      "signalCount": 200
+    },
+    {
+      "t": 10096,
+      "cipher": "Opjx_GuVCmuiyJf7g6KsqqsFm6xZfLTO7ka47FgBr3hzah9Iaow91mbPaikPhcwYFccGfQ8tYdWWJBr3AjE7W0DWSQGfzz3v2fNl7zdNJVHhZBITLs_X-LQXLmHUfR7hIUt2VQcpPFBjxOlF31clcubaeZH12O2ddMPXAYQZF2apbyS5jU_cj6Czgm64oyeKGXlo5TRMa3A4lTaRSAzXDtHK48dMrlCQTZNDPkHTxk8oZsb5_V5JVJtoMMGqWO-DG0O2f2oDM2hMYVllevgm9zLTgHGHdK59fHrLEqF2InMbLOS_tv_EyqAJBfcEdSzqXvh27VVNp0Qx8gVy2k0CVchxB1v_Pd1XcCY3x2Ff5vVm_tzjQ_b0qfVaZ4H8U-jlMrCbT1E0ybGPMzNpJflBwYdqdxFDlY7ZXVrG1UaCHWNKAnUiilFKMOGZ3f6vUbXHjt44mYsJ2zHvgmFforYQlKvGziGro7qJ6NxLS-cjVD_PovFx_BXQ4cJaSqzL3qm2Z_MRb3T6mknkKz7gOX2yPxJYfbVjRNa0egz6dBsaGzZzvjorWPCehr9KBaY4TqDPdjuMlWz3f2hT4T_fUOKZ8MiA5QyY9LtUnuZkLbJ8nDcx5p8pKnNjgMgkpt5K8VUNs8ReJGBDgqI_rda5n-giO_TNFjfSgUM162hK2W1hj_0m5j5up6626eyVf7wRJEErVNj-goFe16ej1tHXXfH8iq_qcoxAwnHYwjsHPo4cs-ZnAEvQMyiA0W4DY1ZYBwrT1HO9bODW_aHLKd-HYhDd0hLv1bsCEzFWHjSXJdYt3NMNRshhPBKUhc-ZGu0wfV2ExXwlyN4Ogw83HgEW4yWb9tLxgw_e6Z7qEjcNPZr7p2ye5EhAsxohDVGMKlMl1eeePeWYXyKnEziUS0qZeb7bj21nnUtMu147LuGgYwzLHD972ZdKG7eVSx8tt_7kq_Ck73A_8PUyrq2anPry3M9c_nD94XtSZc03aexpjpghgx5JjsYrapOHC9dyab7PAcBgMXc9bt5MKgzgx8QWAUKdiM603YWwIBqOCn3eK7V0sQ233Ao7HoVqKex1lMboh0fjMO_qBOg54ZEbxBOT_jUcn_vj9zBSIsJq8y0jXP8tbYS30J83c1AhlCW1L8y-mHxkUrjojwH7xgKmUQ01wHmF3sgCzz4Qi14Dth1S-uxoF5Je4fMDtvI9knjX7AR0cirX6L7Bkd9Ml9zubau2ngHYw2GgpTYSOyrWovdcjfbcizMiFhTsXanY-DlerFFZYU1FBhwDMmSzczFL_h1MvKWnTrZRf3i2ktMdmuGYEH-C_sTlEQ2wP6ENeKot-vXURux27ufR31IdWmFnbncwYNy7RvpPX_Vv029fAuvdzxDKFo-mC_oA0L7_JRzajbTZe802Mm1naAAEU1wjtJ6I8ei2XUEyNrhfxTGPL78s6skNp-G4rHImzqLJBXC9OYDVfBzTKZ92pE1PF5MI8phf_OTpXwa6OkQFQ90SV4UesdTjq1oXWWii71-EwsAZjPZnkwApjC1t0BNXIqQJs94HxfMSn3EKa1iYEBB4yq7HkfFUiloiuNmaZYpRe2PW91cfdcOh5pbHb_yIIhUtmL4F0orcz8DLywksDoDjsNRcqN7NRyEX6tZYCdPGfQ9A8ra6a1f1nD85qFhVKtY-iustZe5rGlYXM7vljMQVdRed9FgEnT_TNJrSRzlJnZChptzkk9VUvjso2P-t3vbtn0BsJ7Kh9jNyrWe9IL4Iu0gYQ7_RTg-YpTt4rvACsjwG2Am_HGyzz6_YuRKL-gc7p-KsWZc3-zT2ToUSm7_rM-696p1QNF23qGWHp7D5bZu5RwA1gwGGZIz40Nfmk_ZTBuq9iTAMRFb4fi4U961AIMrdk0kN-GDg80gaq1ywOxhX7_qV_HsBRxtmyLi1M-C93N2N1wT6KNUsNhbEv8kMoNmmQfiR16V8SsBjpwOjS5wfffOVmtnHVjxSXCYlgoYoW4OikVqqs33-1bS6CHdx0wCxkOafqfjtSCZ0cqJc5LBhvIUG50tvGYOr8_GmjWoWWsoMFfocJxq1of8cj9-UHVH5QhODszRbvH4c41xxYqsWIAZa2rORba-2-vLvUcqJ4HOQuAfcRbaPgTiyDfk-7nRRpND6Cu1EAOMiM8ds3zoXuIxBqdXGcTBEsxAY_o3YLF8ATVunW89dk6lQllhwJGwD-Vf2juSMKT5syrv6-GZk9lj3S89AUbwvpCILECz7dBJ8NyYNjXewUqiY7HoMnpc5hJ9gq9NWOccZrhaEiAu8Rmc29cDhs_hbe-USjY6WLdNxOg_rNl0_Z0tfLbbRCxER9hLb1af_woqXFcF0nGnbuvf9vpx7rpEmqrpxRd5pdwNgxDJ9FktmetunvZTT2s8XRT-EE0GUqphQyP2VodgfQBLltRVATTU21uJ0W1lUGf-OZyHPk9PvuEkX3wa_v1nushMvXHOX0PxWTRcjCvc-JgIg4jCRSeTciNRRaDTZHq-Ul9qUhTAOOOFrc-BvkgUho_5xrH3DE74QQr_6CwRdvG6uz3TrqrdFZWoGjSw7oYofnu0mrAmR1gb5zEZU2NPrIyPFO-Vtk5dDZN8jRAhlLPxgQCGl3Ku97hk2MkEFHrCHgwYa795mQ7evqyasRkXeslFrivePq0uDB4tvn16WeIih2piQGnq6jaD3aTH0ug9QRMMrDTHdrZ0yy6C8M-IeEz1E7K1sbGLWwGjglvB4xweh2w5fkcYLCbQ3vfpC_jUtdHFPDvaGKa-bOYHDsGtFGMF_Y0NNsuwspIyzKGceALFoQPp61FDg1gaiRvPH3WCYNe6EO2P8FEbEwksdLumBvmm1Ac9Y9trPAUXEt5PGRQPwFAXSkM6pGVSxLhWwIbowHy0Oi1Fw-PNDeLCl5d2SYy8Qu3koaYdcO9xQozmLLfiQSIsizBbmy4XJ_AlG1JpbufrN6VgISuvy8ATwEYV2tE2S9zJSaVlUuFv16TqOL5J5KvAM2YhxhL9OIx0QNdW5j2CTSEkx_fHJ2W3EtOgLiNRKI6CtPgsFt2s7tXHx0mgYgoeberu1o031BTgVy6Vbq7CfFYfhx_KJGB8j53vWHdf2vpAoQ5wacOXJsGrIHSYjKgHbcgl7ZBLtvWuvgHD85uE2aETSiLvPMJQe1F_82zabKOMvXl98JFZ5MY0Gr79YWQXgVFakoT4-oboJ9eGq4D8WP6nA0Wyuvv-GJ1QbWyEciBrkZa5WVGolcLdKhEldoI15iY71BXymumMD9CMqIcnIneFuSuy3SWoR0u4w07GvzDqdTFwXokQpcvn5u7fAYl3Kce9H5SUmF7fmJ6K5gYx276LKqmlINBQHZzmpcWLjzz3kmyWAx54bpKfFcAoOT3NNjBWhFWNlPR3UdKkqN9KqKbT8KbyxHzqstI_qGVG-AMj5laaaltEQeaENM-P6MTrm-T0_Sk6u0QiukyIow1fonItHkHeFQuJ6GJne6DVqPVsJoeAfxxmcy-eEeX2Mr8fuKYegx7q4Dxyyb-4s9RnwXfC0_4v5bAPopQLd06aH1pdePwiKE9Xw7MNiAySRWc65UnNTTm5mtLlSNNwr54RvBNhuck1E4_cbmrQcb9Fz6VZJ2VghdEOL1v8wb3TzN3VsUmUtv2OHEbvIEoFmhkygur_9GRFC9ibRo_QH2_vrvoPoY5QlPSKB2UhNLessVFgRiunW-PMjixKUJ8vzGi4FwKoT1jT55WD0z_OLtpI8V9egzIUtifx4iJVNdBsd62z4BIGNGRacvqo5Vw-rWoM1OJl-3g7KMAUgt4rnWcxvATyNLjiExjt0-YIOW0yiBxOOqfXqRsUc3VfY33jbreSNQpYIBT8ZWK4GRamEdR4xoWRKkLzZIUKmyYkLGCfzUgKcePv-07lszsh6LvdRXh6rtDksGpgK8HplC43rSY0xID819OI0yNVG_jFOTtXvS3XTaXh7itMAMZYI_n23JEoyZnH4Cvbr7HH2Jb2xgRoyKfZmkZXo5_5T1MQUDtsU-zCJH1NGJ8NKOSTGActt7FZ_3S5MtiPpnRBYDD2cM8N2kdjD11mS6DGoIPb9Oz2lODIYVtm5oYC3bZSNr4wjMztcKa55R6imh_Jo0LrjBv0SG4FscDGHRxCJuL-KYphJvBC0LkFnnaB62Dhy-TFWc2bjQlJGRs3K9R0o2enAkfvtIlfwYFORInntNjQkCwXJ_ht0KaF-hvBD-W3gsCWoSEHeFO3Gcc_tmO1BjpoXoLOSqOZyv7Cby5shCQopg2N4jeesgA3eV5n3L_BQOoOwjSRf1cbwfnRnT5T5F9stFlrI9ozcqCnYtzL3HlefFKhUFt9klf_CKg-1pJn9vaiKqNjXrVz0PQOjG6uM36yFDSqamlOGrHr7ElQShEqj5xAUnLrtSdS3soO6AoK1LLNjl1Y0F6Qb4OmXriQzGtvw6NlKrVioGRsLiUmhvdXFJ6frg0zLpM42KsSxWP-mAmsEwtOi-lzD6n4ncwJINCwew2wii3heJicIDS5W_YTki2N157MnZF_xr7_TI8zvqFoUyRapBLDxMBmLA6RZwynRc-5BawCQSI-lop4dOLASjqwkYTRGrSHHLaYpwRz_7eaT-K1RSneCe0xvsxtvaHKZZvdfEjCCVS3pfhG4JrV5SRTHDaec7k1n412zyXGYiamkI1pOI6dCK2pr5ZBT7YZayhqnZyZBqu4Peh56e1g-p1qxHo_vMYxHFiRE85gFxll75PwDdsCOe34a4TF3dGmEAUsAICzLUyrYTR7zmQlSPDkvnMPegCNaSyfddVYkqWPdFpEO_dnR85gUr5oEKTktwOLJsrNIfOQqOOt7KST4bLFYYf-4RKN6zklnfNtyH3DSRSNCwl85Ja1yUs2wOrhX-40QjZGkTKS5Dy3vaWUQPIqCJ5v_JIA6IxM8_HvzFwPK_kZNHM2es3PLw0uhEu7RMUPTCx-HgPVZmSFNRNZSCL-UDFbBExSh3xwEsCZFZ1WSea9z9S213SVSyMVPS0PUGWjIWfYhoIJ3rEWpzBUJ5yXxGPi_tVBtv97MTf-wGg7QxHYFRrdz_jPEJaLu4FFAv_SWgT0OMckvpUACMU3KMNdtmn4mqk2f5wrxhxbCTctWB3Lvs6n8XJKM76pRl5vOiwTeJjNNqMyBVsQUd8nJF5iqWze6PYZkhnyeNXwHoHpZTV55R05hHEPkitwtZHy35ca9hv_4TYkopPBMI5Y75MbueknTByTATP_aPcD1oXTs7jYejUNf4zY2-AzQ0RrFl6EKfpmJWPQfd52qI_V5zxuKNqYAE_7Rz-YmFIQxYtd871Axj0my8KxIiTVTK6q9ToaUtei1bCEapTeMFRSjYwa4dNcz0OlY7rrImwA_clvrQ2fQuWra2cplD5oK-hhBqiQk8Jda4e6hlvFuIeCDErzVlQk5BHbjoUXXrTkaUrZ-Dg09B2mayhLk5xKppMWuryFV4T-0hb1GqimgNCOnsqehwOU61P29nXwJikNrpQrayejMNxnq21Ak9iaWzdcb92EWClh6Qgjo7VgMD1jp6ww2R5NdA4ewIAlkl-fy5htnML4OoJb6uXAmkIwxIJ3VQ-TyTwMIO1iaAQUPh-WMLrS6R2lDhoYBHvY38KYGbScp99EZGhL-IQIrwyHF7ZAWsqWhrMDAKzSDejL-XedW7sWwVQ-LgYG5GtFRq4sjRVqMJKIC_BHsVpPCH4988Knt-gYMZy_9qGDvPXrPh8tHhKFukyYtRWc3Ect2Aj1pzobdIAT7XsuruGrjWWBQ5cb1h6YRj54T4hHikLkS1eA-hCmA7MXmx69mqVu7NmZh3Fp-Ul45cW1Dw2M6nu1vKrCiDl3WjHxtI3zLxJAWip2Z3XuWQ2YLQHm2tALC9W5bn7i4tRC9ap_r9pyG0SlohR3qbUE2bTpkbvjMfFQpu0V_R-3FXZv23Kr9mlScBZ6g4eLRA8XC_FqhRn5OH7gOi4hZv9sO-U6W_P95W9yN_NQsgvSeOkkiDfV-HV9bG09hJqO-Mt7wnPEhfIWw8cUuUdDw9WTe52cKKjOK_77hGXz5g2dJFAaxoWrzlxMq0AqFTtZ4u4lS6P239jpXCyViXbbQQXcp11iHsWwrI7Qm3-hNfxdp5JpeRwXfFzaLfkpgzSmFqexxs7WcAmNchw79F2cxpsCX0n8tYZ_z44vo8xmlft2CYDTgbFTXZ-qZYk2ycvplPA-9fcGo_4d8GY3fJtJDEDcnWrVScsrUGXvzPy0mRSm6q9zjmyd-g1x5EhBmw80TAemi-4Qg_halMXptajuYnMuGchpgTWewnBdy0MKJba-migkeJDcR13AfcyMO49dvJ1dx_1OwKcLe9_pfMXpx2WJiD43PX4DbsX4wYeyFbVQCIXo6bQHBXx9gPjaWudroPWgb949JfAdhD7suNQcwp4PGTfgNGifW18eh2nsLGa2LekMk9xjH8ECxti5YBkYnkuUDX3MNQdHlv5A0cNo0En8h7AhnoD_mNb4eESjfIAHvoqYE755bazKWUFBgAYF_4HITENsXxQxr2QkhOUEDXSXYJLaUh7o7PlajcHmr44KXjioZg10F7gkP2WxS3xNh_WNY7pSBE-OMICM2H6r1zMPxret-a2YBXA5hbMZKf8keyxVmUk4ijh9ZGLO_TJ47ev_T0DKgl1O0TwwRqx3LjJh1aLLYr1X4kw3X5GzLv96XHBcCGUGF1v1hgvllFudfDOQsi0aujlv4wK9L1RzBu3mW0ugyt8bSodEqWFwLe2ymyAZHPpabyd-R4YBitmkO6712Olj1UadfGVNzp2uF3c7qzZfv9R17zQIaZvCprNXd59ZM3-WkR9OO-BWlYGZpuHd8OmzbSJpUocV_FzKFFQqqK40j8pl9v2tcVf2SaT",
+      "signalCount": 274
+    }
+  ],
+  "payloads": [
+    {
+      "t": 85,
+      "jsType": "ch",
+      "body": "jspl=Opjx_GuVCmuiyJf7g6KsqqsFm6xZfLTO7ka47FgBr3hzah9Iaow91mbPaikPhcwYFccGfQ8tYdWWJBr3AjE7W0DWSQGfzz3v2fNl7zdNJVHhZBITLs_X-LQXLmHUfR7hIUt2VQcpPFBjxOlF31clcubaeZH12O2ddMPXAYQZF2apbyS5jU_cj6Czgm64oyeKGXlo5TRMa3A4lTaRSAzXDtHK48dMrlCQTZNDPkHTxk8oZsb5_V5JVJtoMMGqWO-DG0O2f2oDM2hMYVllevgm9zLTgHGHdK59fHrLEqF2InMbLOS_tv_EyqAJBfcEdSzqXvh27VVNp0Qx8gVy2k0CVchxB1v_Pd1XcCY3x2Ff5vVm_tzjQ_b0qfVaZ4H8U-jlMrCbT1E0ybGPMzNpJflBwYdqdxFDlY7ZXVrG1UaCHWNKAnUiilFKMOGZ3f6vUbXHjt44mYsJ2zHvgmFforYQlKvGziGro7qJ6NxLS-cjVD_PovFx_BXQ4cJaSqzL3qm2Z_MRb3T6mknkKz7gOX2yPxJYfbVjRNa0egz6dBsaGzZzvjorWPCehr9KBaY4TqDPdjuMlWz3f2hT4T_fUOKZ8MiA5QyY9LtUnuZkLbJ8nDcx5p8pKnNjgMgkpt5K8VUNs8ReJGBDgqI_rda5n-giO_TNFjfSgUM162hK2W1hj_0m5j5up6626eyVf7wRJEErVNj-goFe16ej1tHXXfH8iq_qcoxAwnHYwjsHPo4cs-ZnAEvQMyiA0W4DY1ZYBwrT1HO9bODW_aHLKd-HYhDd0hLv1bsCEzFWHjSXJdYt3NMNRshhPBKUhc-ZGu0wfV2ExXwlyN4Ogw83HgEW4yWb9tLxgw_e6Z7qEjcNPZr7p2ye5EhAsxohDVGMKlMl1eeePeWYXyKnEziUS0qZeb7bj21nnUtMu147LuGgYwzLHD972ZdKG7eVSx8tt_7kq_Ck73A_8PUyrq2anPry3M9c_nD94XtSZc03aexpjpghgx5JjsYrapOHC9dyab7PAcBgMXc9bt5MKgzgx8QWAUKdiM603YWwIBqOCn3eK7V0sQ233Ao7HoVqKex1lMboh0fjMO_qBOg54ZEbxBOT_jUcn_vj9zBSIsJq8y0jXP8tbYS30J83c1AhlCW1L8y-mHxkUrjojwH7xgKmUQ01wHmF3sgCzz4Qi14Dth1S-uxoF5Je4fMDtvI9knjX7AR0cirX6L7Bkd9Ml9zubau2ngHYw2GgpTYSOyrWovdcjfbcizMiFhTsXanY-DlerFFZYU1FBhwDMmSzczFL_h1MvKWnTrZRf3i2ktMdmuGYEH-C_sTlEQ2wP6ENeKot-vXURux27ufR31IdWmFnbncwYNy7RvpPX_Vv029fAuvdzxDKFo-mC_oA0L7_JRzajbTZe802Mm1naAAEU1wjtJ6I8ei2XUEyNrhfxTGPL78s6skNp-G4rHImzqLJBXC9OYDVfBzTKZ92pE1PF5MI8phf_OTpXwa6OkQFQ90SV4UesdTjq1oXWWii71-EwsAZjPZnkwApjC1t0BNXIqQJs94HxfMSn3EKa1iYEBB4yq7HkfFUiloiuNmaZYpRe2PW91cfdcOh5pbHb_yIIhUtmL4F0orcz8DLywksDoDjsNRcqN7NRyEX6tZYCdPGfQ9A8ra6a1f1nD85qFhVKtY-iustZe5rGlYXM7vljMQVdRed9FgEnT_TNJrSRzlJnZChptzkk9VUvjso2P-t3vbtn0BsJ7Kh9jNyrWe9IL4Iu0gYQ7_RTg-YpTt4rvACsjwG2Am_HGyzz6_YuRKL-gc7p-KsWZc3-zT2ToUSm7_rM-696p1QNF23qGWHp7D5bZu5RwA1gwGGZIz40Nfmk_ZTBuq9iTAMRFb4fi4U961AIMrdk0kN-GDg80gaq1ywOxhX7_qV_HsBRxtmyLi1M-C93N2N1wT6KNUsNhbEv8kMoNmmQfiR16V8SsBjpwOjS5wfffOVmtnHVjxSXCYlgoYoW4OikVqqs33-1bS6CHdx0wCxkOafqfjtSCZ0cqJc5LBhvIUG50tvGYOr8_GmjWoWWsoMFfocJxq1of8cj9-UHVH5QhODszRbvH4c41xxYqsWIAZa2rORba-2-vLvUcqJ4HOQuAfcRbaPgTiyDfk-7nRRpND6Cu1EAOMiM8ds3zoXuIxBqdXGcTBEsxAY_o3YLF8ATVunW89dk6lQllhwJGwD-Vf2juSMKT5syrv6-GZk9lj3S89AUbwvpCILECz7dBJ8NyYNjXewUqiY7HoMnpc5hJ9gq9NWOccZrhaEiAu8Rmc29cDhs_hbe-USjY6WLdNxOg_rNl0_Z0tfLbbRCxER9hLb1af_woqXFcF0nGnbuvf9vpx7rpEmqrpxRd5pdwNgxDJ9FktmetunvZTT2s8XRT-EE0GUqphQyP2VodgfQBLltRVATTU21uJ0W1lUGf-OZyHPk9PvuEkX3wa_v1nushMvXHOX0PxWTRcjCvc-JgIg4jCRSeTciNRRaDTZHq-Ul9qUhTAOOOFrc-BvkgUho_5xrH3DE74QQr_6CwRdvG6uz3TrqrdFZWoGjSw7oYofnu0mrAmR1gb5zEZU2NPrIyPFO-Vtk5dDZN8jRAhlLPxgQCGl3Ku97hk2MkEFHrCHgwYa795mQ7evqyasRkXeslFrivePq0uDB4tvn16WeIih2piQGnq6jaD3aTH0ug9QRMMrDTHdrZ0yy6C8M-IeEz1E7K1sbGLWwGjglvB4xweh2w5fkcYLCbQ3vfpC_jUtdHFPDvaGKa-bOYHDsGtFGMF_Y0NNsuwspIyzKGceALFoQPp61FDg1gaiRvPH3WCYNe6EO2P8FEbEwksdLumBvmm1Ac9Y9trPAUXEt5PGRQPwFAXSkM6pGVSxLhWwIbowHy0Oi1Fw-PNDeLCl5d2SYy8Qu3koaYdcO9xQozmLLfiQSIsizBbmy4XJ_AlG1JpbufrN6VgISuvy8ATwEYV2tE2S9zJSaVlUuFv16TqOL5J5KvAM2YhxhL9OIx0QNdW5j2CTSEkx_fHJ2W3EtOgLiNRKI6CtPgsFt2s7tXHx0mgYgoeberu1o031BTgVy6Vbq7CfFYfhx_KJGB8j53vWHdf2vpAoQ5wacOXJsGrIHSYjKgHbcgl7ZBLtvWuvgHD85uE2aETSiLvPMJQe1F_82zabKOMvXl98JFZ5MY0Gr79YWQXgVFakoT4-oboJ9eGq4D8WP6nA0Wyuvv-GJ1QbWyEciBrkZa5WVGolcLdKhEldoI15iY71BXymumMD9CMqIcnIneFuSuy3SWoR0u4w07GvzDqdTFwXokQpcvn5u7fAYl3Kce9H5SUmF7fmJ6K5gYx276LKqmlINBQHZzmpcWLjzz3kmyWAx54bpKfFcAoOT3NNjBWhFWNlPR3UdKkqN9KqKbT8KbyxHzqstI_qGVG-AMj5laaaltEQeaENM-P6MTrm-T0_Sk6u0QiukyIow1fonItHkHeFQuJ6GJne6DVqPVsJoeAfxxmcy-eEeX2Mr8fuKYegx7q4Dxyyb-4s9RnwXfC0_4v5bAPopQLd06aH1pdePwiKE9Xw7MNiAySRWc65UnNTTm5mtLlSNNwr54RvBNhuck1E4_cbmrQcb9Fz6VZJ2VghdEOL1v8wb3TzN3VsUmUtv2OHEbvIEoFmhkygur_9GRFC9ibRo_QH2_vrvoPoY5QlPSKB2UhNLessVFgRiunW-PMjixKUJ8vzGi4FwKoT1jT55WD0z_OLtpI8V9egzIUtifx4iJVNdBsd62z4BIGNGRacvqo5Vw-rWoM1OJl-3g7KMAUgt4rnWcxvATyNLjiExjt0-YIOW0yiBxOOqfXqRsUc3VfY33jbreSNQpYIBT8ZWK4GRamEdR4xoWRKkLzZIUKmyYkLGCfzUgKcePv-07lszsh6LvdRXh6rtDksGpgK8HplC43rSY0xID819OI0yNVG_jFOTtXvS3XTaXh7itMAMZYI_n23JEoyZnH4Cvbr7HH2Jb2xgRoyKfZmkZXo5_5T1MQUDtsU-zCJH1NGJ8NKOSTGActt7FZ_3S5MtiPpnRBYDD2cM8N2kdjD11mS6DGoIPb9Oz2lODIYVtm5oYC3bZSNr4wjMztcKa55R6imh_Jo0LrjBv0SG4FscDGHRxCJuL-KYphJvBC0LkFnnaB62Dhy-TFWc2bjQlJGRs3K9R0o2enAkfvtIlfwYFORInntNjQkCwXJ_ht0KaF-hvBD-W3gsCWoSEHeFO3Gcc_tmO1BjpoXoLOSqOZyv7Cby5shCQopg2N4jeesgA3eV5n3L_BQOoOwjSRf1cbwfnRnT5T5F9stFlrI9ozcqCnYtzL3HlefFKhUFt9klf_CKg-1pJn9vaiKqNjXrVz0PQOjG6uM36yFDSqamlOGrHr7ElQShEqj5xAUnLrtSdS3soO6AoK1LLNjl1Y0F6Qb4OmXriQzGtvw6NlKrVioGRsLiUmhvdXFJ6frg0zLpM42KsSxWP-mAmsEwtOi-lzD6n4ncwJINCwew2wii3heJicIDS5W_YTki2N157MnZF_xr7_TI8zvqFoUyRapBLDxMBmLA6RZwynRc-5BawCQSI-lop4dOLASjqwkYTRGrSHHLaYpwRz_7eaT-K1RSneCe0xvsxtvaHKZZvdfEjCCVS3pfhG4JrV5SRTHDaec7k1n412zyXGYiamkI1pOI6dCK2pr5ZBT7YZayhqnZyZBqu4Peh56e1g-p1qxHo_vMYxHFiRE85gFxll75PwDdsCOe34a4TF3dGmEAUsAICzLUyrYTR7zmQlSPDkvnMPegCNaSyfddVYkqWPdFpEO_dnR85gUr5oEKTktwOLJsrNIfOQqOOt7KST4bLFYYf-4RKN6zklnfNtyH3DSRSNCwl85Ja1yUs2wOrhX-40QjZGkTKS5Dy3vaWUQPIqCJ5v_JIA6IxM8_HvzFwPK_kZNHM2es3PLw0uhEu7RMUPTCx-HgPVZmSFNRNZSCL-UDFbBExSh3xwEsCZFZ1WSea9z9S213SVSyMVPS0PUGWjIWfYhoIJ3rEWpzBUJ5yXxGPi_tVBtv97MTf-wGg7QxHYFRrdz_jPEJaLu4FFAv_SWgT0OMckvpUACMU3KMNdtmn4mqk2f5wrxhxbCTctWB3Lvs6n8XJKM76pRl5vOiwTeJjNNqMyBVsQUd8nJF5iqWze6PYZkhnyeNXwHoHpZTV55R05hHEPkitwtZHy35ca9hv_4TYkopPBMI5Y75MbueknTByTATP_aPcD1oXTs7jZv&eventCounters=%5B%5D&jsType=ch&cid=.keep&ddk=05B30BD9055986BD2EE8F5A199D973&Referer=file%253A%252F%252F%252FUsers%252Fapple%252FDesktop%252Fanti-bot-research%252Fdatadome-tag-analysis%252Fdemo%252Findex.html&request=%252FUsers%252Fapple%252FDesktop%252Fanti-bot-research%252Fdatadome-tag-analysis%252Fdemo%252Findex.html&responsePage=origin&ddv=5.10.0",
+      "fields": {
+        "jspl": "Opjx_GuVCmuiyJf7g6KsqqsFm6xZfLTO7ka47FgBr3hzah9Iaow91mbPaikPhcwYFccGfQ8tYdWWJBr3AjE7W0DWSQGfzz3v2fNl7zdNJVHhZBITLs_X-LQXLmHUfR7hIUt2VQcpPFBjxOlF31clcubaeZH12O2ddMPXAYQZF2apbyS5jU_cj6Czgm64oyeKGXlo5TRMa3A4lTaRSAzXDtHK48dMrlCQTZNDPkHTxk8oZsb5_V5JVJtoMMGqWO-DG0O2f2oDM2hMYVllevgm9zLTgHGHdK59fHrLEqF2InMbLOS_tv_EyqAJBfcEdSzqXvh27VVNp0Qx8gVy2k0CVchxB1v_Pd1XcCY3x2Ff5vVm_tzjQ_b0qfVaZ4H8U-jlMrCbT1E0ybGPMzNpJflBwYdqdxFDlY7ZXVrG1UaCHWNKAnUiilFKMOGZ3f6vUbXHjt44mYsJ2zHvgmFforYQlKvGziGro7qJ6NxLS-cjVD_PovFx_BXQ4cJaSqzL3qm2Z_MRb3T6mknkKz7gOX2yPxJYfbVjRNa0egz6dBsaGzZzvjorWPCehr9KBaY4TqDPdjuMlWz3f2hT4T_fUOKZ8MiA5QyY9LtUnuZkLbJ8nDcx5p8pKnNjgMgkpt5K8VUNs8ReJGBDgqI_rda5n-giO_TNFjfSgUM162hK2W1hj_0m5j5up6626eyVf7wRJEErVNj-goFe16ej1tHXXfH8iq_qcoxAwnHYwjsHPo4cs-ZnAEvQMyiA0W4DY1ZYBwrT1HO9bODW_aHLKd-HYhDd0hLv1bsCEzFWHjSXJdYt3NMNRshhPBKUhc-ZGu0wfV2ExXwlyN4Ogw83HgEW4yWb9tLxgw_e6Z7qEjcNPZr7p2ye5EhAsxohDVGMKlMl1eeePeWYXyKnEziUS0qZeb7bj21nnUtMu147LuGgYwzLHD972ZdKG7eVSx8tt_7kq_Ck73A_8PUyrq2anPry3M9c_nD94XtSZc03aexpjpghgx5JjsYrapOHC9dyab7PAcBgMXc9bt5MKgzgx8QWAUKdiM603YWwIBqOCn3eK7V0sQ233Ao7HoVqKex1lMboh0fjMO_qBOg54ZEbxBOT_jUcn_vj9zBSIsJq8y0jXP8tbYS30J83c1AhlCW1L8y-mHxkUrjojwH7xgKmUQ01wHmF3sgCzz4Qi14Dth1S-uxoF5Je4fMDtvI9knjX7AR0cirX6L7Bkd9Ml9zubau2ngHYw2GgpTYSOyrWovdcjfbcizMiFhTsXanY-DlerFFZYU1FBhwDMmSzczFL_h1MvKWnTrZRf3i2ktMdmuGYEH-C_sTlEQ2wP6ENeKot-vXURux27ufR31IdWmFnbncwYNy7RvpPX_Vv029fAuvdzxDKFo-mC_oA0L7_JRzajbTZe802Mm1naAAEU1wjtJ6I8ei2XUEyNrhfxTGPL78s6skNp-G4rHImzqLJBXC9OYDVfBzTKZ92pE1PF5MI8phf_OTpXwa6OkQFQ90SV4UesdTjq1oXWWii71-EwsAZjPZnkwApjC1t0BNXIqQJs94HxfMSn3EKa1iYEBB4yq7HkfFUiloiuNmaZYpRe2PW91cfdcOh5pbHb_yIIhUtmL4F0orcz8DLywksDoDjsNRcqN7NRyEX6tZYCdPGfQ9A8ra6a1f1nD85qFhVKtY-iustZe5rGlYXM7vljMQVdRed9FgEnT_TNJrSRzlJnZChptzkk9VUvjso2P-t3vbtn0BsJ7Kh9jNyrWe9IL4Iu0gYQ7_RTg-YpTt4rvACsjwG2Am_HGyzz6_YuRKL-gc7p-KsWZc3-zT2ToUSm7_rM-696p1QNF23qGWHp7D5bZu5RwA1gwGGZIz40Nfmk_ZTBuq9iTAMRFb4fi4U961AIMrdk0kN-GDg80gaq1ywOxhX7_qV_HsBRxtmyLi1M-C93N2N1wT6KNUsNhbEv8kMoNmmQfiR16V8SsBjpwOjS5wfffOVmtnHVjxSXCYlgoYoW4OikVqqs33-1bS6CHdx0wCxkOafqfjtSCZ0cqJc5LBhvIUG50tvGYOr8_GmjWoWWsoMFfocJxq1of8cj9-UHVH5QhODszRbvH4c41xxYqsWIAZa2rORba-2-vLvUcqJ4HOQuAfcRbaPgTiyDfk-7nRRpND6Cu1EAOMiM8ds3zoXuIxBqdXGcTBEsxAY_o3YLF8ATVunW89dk6lQllhwJGwD-Vf2juSMKT5syrv6-GZk9lj3S89AUbwvpCILECz7dBJ8NyYNjXewUqiY7HoMnpc5hJ9gq9NWOccZrhaEiAu8Rmc29cDhs_hbe-USjY6WLdNxOg_rNl0_Z0tfLbbRCxER9hLb1af_woqXFcF0nGnbuvf9vpx7rpEmqrpxRd5pdwNgxDJ9FktmetunvZTT2s8XRT-EE0GUqphQyP2VodgfQBLltRVATTU21uJ0W1lUGf-OZyHPk9PvuEkX3wa_v1nushMvXHOX0PxWTRcjCvc-JgIg4jCRSeTciNRRaDTZHq-Ul9qUhTAOOOFrc-BvkgUho_5xrH3DE74QQr_6CwRdvG6uz3TrqrdFZWoGjSw7oYofnu0mrAmR1gb5zEZU2NPrIyPFO-Vtk5dDZN8jRAhlLPxgQCGl3Ku97hk2MkEFHrCHgwYa795mQ7evqyasRkXeslFrivePq0uDB4tvn16WeIih2piQGnq6jaD3aTH0ug9QRMMrDTHdrZ0yy6C8M-IeEz1E7K1sbGLWwGjglvB4xweh2w5fkcYLCbQ3vfpC_jUtdHFPDvaGKa-bOYHDsGtFGMF_Y0NNsuwspIyzKGceALFoQPp61FDg1gaiRvPH3WCYNe6EO2P8FEbEwksdLumBvmm1Ac9Y9trPAUXEt5PGRQPwFAXSkM6pGVSxLhWwIbowHy0Oi1Fw-PNDeLCl5d2SYy8Qu3koaYdcO9xQozmLLfiQSIsizBbmy4XJ_AlG1JpbufrN6VgISuvy8ATwEYV2tE2S9zJSaVlUuFv16TqOL5J5KvAM2YhxhL9OIx0QNdW5j2CTSEkx_fHJ2W3EtOgLiNRKI6CtPgsFt2s7tXHx0mgYgoeberu1o031BTgVy6Vbq7CfFYfhx_KJGB8j53vWHdf2vpAoQ5wacOXJsGrIHSYjKgHbcgl7ZBLtvWuvgHD85uE2aETSiLvPMJQe1F_82zabKOMvXl98JFZ5MY0Gr79YWQXgVFakoT4-oboJ9eGq4D8WP6nA0Wyuvv-GJ1QbWyEciBrkZa5WVGolcLdKhEldoI15iY71BXymumMD9CMqIcnIneFuSuy3SWoR0u4w07GvzDqdTFwXokQpcvn5u7fAYl3Kce9H5SUmF7fmJ6K5gYx276LKqmlINBQHZzmpcWLjzz3kmyWAx54bpKfFcAoOT3NNjBWhFWNlPR3UdKkqN9KqKbT8KbyxHzqstI_qGVG-AMj5laaaltEQeaENM-P6MTrm-T0_Sk6u0QiukyIow1fonItHkHeFQuJ6GJne6DVqPVsJoeAfxxmcy-eEeX2Mr8fuKYegx7q4Dxyyb-4s9RnwXfC0_4v5bAPopQLd06aH1pdePwiKE9Xw7MNiAySRWc65UnNTTm5mtLlSNNwr54RvBNhuck1E4_cbmrQcb9Fz6VZJ2VghdEOL1v8wb3TzN3VsUmUtv2OHEbvIEoFmhkygur_9GRFC9ibRo_QH2_vrvoPoY5QlPSKB2UhNLessVFgRiunW-PMjixKUJ8vzGi4FwKoT1jT55WD0z_OLtpI8V9egzIUtifx4iJVNdBsd62z4BIGNGRacvqo5Vw-rWoM1OJl-3g7KMAUgt4rnWcxvATyNLjiExjt0-YIOW0yiBxOOqfXqRsUc3VfY33jbreSNQpYIBT8ZWK4GRamEdR4xoWRKkLzZIUKmyYkLGCfzUgKcePv-07lszsh6LvdRXh6rtDksGpgK8HplC43rSY0xID819OI0yNVG_jFOTtXvS3XTaXh7itMAMZYI_n23JEoyZnH4Cvbr7HH2Jb2xgRoyKfZmkZXo5_5T1MQUDtsU-zCJH1NGJ8NKOSTGActt7FZ_3S5MtiPpnRBYDD2cM8N2kdjD11mS6DGoIPb9Oz2lODIYVtm5oYC3bZSNr4wjMztcKa55R6imh_Jo0LrjBv0SG4FscDGHRxCJuL-KYphJvBC0LkFnnaB62Dhy-TFWc2bjQlJGRs3K9R0o2enAkfvtIlfwYFORInntNjQkCwXJ_ht0KaF-hvBD-W3gsCWoSEHeFO3Gcc_tmO1BjpoXoLOSqOZyv7Cby5shCQopg2N4jeesgA3eV5n3L_BQOoOwjSRf1cbwfnRnT5T5F9stFlrI9ozcqCnYtzL3HlefFKhUFt9klf_CKg-1pJn9vaiKqNjXrVz0PQOjG6uM36yFDSqamlOGrHr7ElQShEqj5xAUnLrtSdS3soO6AoK1LLNjl1Y0F6Qb4OmXriQzGtvw6NlKrVioGRsLiUmhvdXFJ6frg0zLpM42KsSxWP-mAmsEwtOi-lzD6n4ncwJINCwew2wii3heJicIDS5W_YTki2N157MnZF_xr7_TI8zvqFoUyRapBLDxMBmLA6RZwynRc-5BawCQSI-lop4dOLASjqwkYTRGrSHHLaYpwRz_7eaT-K1RSneCe0xvsxtvaHKZZvdfEjCCVS3pfhG4JrV5SRTHDaec7k1n412zyXGYiamkI1pOI6dCK2pr5ZBT7YZayhqnZyZBqu4Peh56e1g-p1qxHo_vMYxHFiRE85gFxll75PwDdsCOe34a4TF3dGmEAUsAICzLUyrYTR7zmQlSPDkvnMPegCNaSyfddVYkqWPdFpEO_dnR85gUr5oEKTktwOLJsrNIfOQqOOt7KST4bLFYYf-4RKN6zklnfNtyH3DSRSNCwl85Ja1yUs2wOrhX-40QjZGkTKS5Dy3vaWUQPIqCJ5v_JIA6IxM8_HvzFwPK_kZNHM2es3PLw0uhEu7RMUPTCx-HgPVZmSFNRNZSCL-UDFbBExSh3xwEsCZFZ1WSea9z9S213SVSyMVPS0PUGWjIWfYhoIJ3rEWpzBUJ5yXxGPi_tVBtv97MTf-wGg7QxHYFRrdz_jPEJaLu4FFAv_SWgT0OMckvpUACMU3KMNdtmn4mqk2f5wrxhxbCTctWB3Lvs6n8XJKM76pRl5vOiwTeJjNNqMyBVsQUd8nJF5iqWze6PYZkhnyeNXwHoHpZTV55R05hHEPkitwtZHy35ca9hv_4TYkopPBMI5Y75MbueknTByTATP_aPcD1oXTs7jZv",
+        "eventCounters": "[]",
+        "jsType": "ch",
+        "cid": ".keep",
+        "ddk": "05B30BD9055986BD2EE8F5A199D973",
+        "Referer": "file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/index.html",
+        "request": "/Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/index.html",
+        "responsePage": "origin",
+        "ddv": "5.10.0"
+      },
+      "cipherLength": 5268,
+      "cid": ".keep",
+      "signalsAtSend": [
+        {
+          "i": 0,
+          "t": 44,
+          "key": "nddc",
+          "value": 0
+        },
+        {
+          "i": 1,
+          "t": 44,
+          "key": "r3n",
+          "value": 33
+        },
+        {
+          "i": 2,
+          "t": 44,
+          "key": "exp8",
+          "value": 0
+        },
+        {
+          "i": 3,
+          "t": 47,
+          "key": "bfr",
+          "value": false
+        },
+        {
+          "i": 4,
+          "t": 47,
+          "key": "hdn",
+          "value": false
+        },
+        {
+          "i": 5,
+          "t": 47,
+          "key": "lg",
+          "value": "en-US"
+        },
+        {
+          "i": 6,
+          "t": 47,
+          "key": "isb",
+          "value": false
+        },
+        {
+          "i": 7,
+          "t": 47,
+          "key": "idp",
+          "value": true
+        },
+        {
+          "i": 8,
+          "t": 47,
+          "key": "crt",
+          "value": 150
+        },
+        {
+          "i": 9,
+          "t": 47,
+          "key": "vnd",
+          "value": "Google Inc."
+        },
+        {
+          "i": 10,
+          "t": 47,
+          "key": "bid",
+          "value": "NA"
+        },
+        {
+          "i": 11,
+          "t": 48,
+          "key": "med",
+          "value": "defined"
+        },
+        {
+          "i": 12,
+          "t": 48,
+          "key": "pltod",
+          "value": false
+        },
+        {
+          "i": 13,
+          "t": 48,
+          "key": "dp0",
+          "value": false
+        },
+        {
+          "i": 14,
+          "t": 48,
+          "key": "alm",
+          "value": false
+        },
+        {
+          "i": 15,
+          "t": 48,
+          "key": "exp19",
+          "value": 0
+        },
+        {
+          "i": 16,
+          "t": 48,
+          "key": "mq",
+          "value": "aptr:fine, ahvr:hover"
+        },
+        {
+          "i": 17,
+          "t": 48,
+          "key": "mq2",
+          "value": "cg:p3, dr:high, dm:fullscreen"
+        },
+        {
+          "i": 18,
+          "t": 48,
+          "key": "muev",
+          "value": false
+        },
+        {
+          "i": 19,
+          "t": 48,
+          "key": "pro_t",
+          "value": true
+        },
+        {
+          "i": 20,
+          "t": 48,
+          "key": "wglo",
+          "value": true
+        },
+        {
+          "i": 21,
+          "t": 48,
+          "key": "prso",
+          "value": true
+        },
+        {
+          "i": 22,
+          "t": 48,
+          "key": "wbst",
+          "value": true
+        },
+        {
+          "i": 23,
+          "t": 49,
+          "key": "psn",
+          "value": true
+        },
+        {
+          "i": 24,
+          "t": 49,
+          "key": "edp",
+          "value": true
+        },
+        {
+          "i": 25,
+          "t": 49,
+          "key": "addt",
+          "value": true
+        },
+        {
+          "i": 26,
+          "t": 49,
+          "key": "wsdc",
+          "value": true
+        },
+        {
+          "i": 27,
+          "t": 49,
+          "key": "ccsr",
+          "value": true
+        },
+        {
+          "i": 28,
+          "t": 49,
+          "key": "nuad",
+          "value": true
+        },
+        {
+          "i": 29,
+          "t": 49,
+          "key": "bcda",
+          "value": true
+        },
+        {
+          "i": 30,
+          "t": 49,
+          "key": "idn",
+          "value": true
+        },
+        {
+          "i": 31,
+          "t": 49,
+          "key": "capi",
+          "value": false
+        },
+        {
+          "i": 32,
+          "t": 49,
+          "key": "svde",
+          "value": false
+        },
+        {
+          "i": 33,
+          "t": 49,
+          "key": "vpbq",
+          "value": true
+        },
+        {
+          "i": 34,
+          "t": 49,
+          "key": "ftsa",
+          "value": "caption:Arial,icon:Arial,menu:Arial,message-box:Arial,small-caption:Arial,status-bar:Arial"
+        },
+        {
+          "i": 35,
+          "t": 51,
+          "key": "plu",
+          "value": "PDF Viewer,Chrome PDF Viewer,Chromium PDF Viewer,Microsoft Edge PDF Viewer,WebKit built-in PDF"
+        },
+        {
+          "i": 36,
+          "t": 51,
+          "key": "plgod",
+          "value": false
+        },
+        {
+          "i": 37,
+          "t": 51,
+          "key": "plg",
+          "value": 5
+        },
+        {
+          "i": 38,
+          "t": 51,
+          "key": "plgne",
+          "value": true
+        },
+        {
+          "i": 39,
+          "t": 51,
+          "key": "plgre",
+          "value": true
+        },
+        {
+          "i": 40,
+          "t": 51,
+          "key": "plgof",
+          "value": false
+        },
+        {
+          "i": 41,
+          "t": 51,
+          "key": "plggt",
+          "value": false
+        },
+        {
+          "i": 42,
+          "t": 52,
+          "key": "vh_txt",
+          "value": "208,173,240,0,0,0"
+        },
+        {
+          "i": 43,
+          "t": 52,
+          "key": "hcovdr",
+          "value": false
+        },
+        {
+          "i": 44,
+          "t": 52,
+          "key": "plovdr",
+          "value": false
+        },
+        {
+          "i": 45,
+          "t": 52,
+          "key": "ftsovdr",
+          "value": false
+        },
+        {
+          "i": 46,
+          "t": 52,
+          "key": "orf",
+          "value": ""
+        },
+        {
+          "i": 47,
+          "t": 52,
+          "key": "br_w",
+          "value": 1512
+        },
+        {
+          "i": 48,
+          "t": 52,
+          "key": "br_h",
+          "value": 861
+        },
+        {
+          "i": 49,
+          "t": 52,
+          "key": "br_iw",
+          "value": 1512
+        },
+        {
+          "i": 50,
+          "t": 52,
+          "key": "br_ih",
+          "value": 861
+        },
+        {
+          "i": 51,
+          "t": 53,
+          "key": "ars_w",
+          "value": 1512
+        },
+        {
+          "i": 52,
+          "t": 53,
+          "key": "ars_h",
+          "value": 948
+        },
+        {
+          "i": 53,
+          "t": 53,
+          "key": "rs_w",
+          "value": 1512
+        },
+        {
+          "i": 54,
+          "t": 53,
+          "key": "rs_h",
+          "value": 982
+        },
+        {
+          "i": 55,
+          "t": 53,
+          "key": "rs_cd",
+          "value": 30
+        },
+        {
+          "i": 56,
+          "t": 53,
+          "key": "cg_w",
+          "value": 0
+        },
+        {
+          "i": 57,
+          "t": 53,
+          "key": "cg_h",
+          "value": 0
+        },
+        {
+          "i": 58,
+          "t": 53,
+          "key": "sg_w",
+          "value": 0
+        },
+        {
+          "i": 59,
+          "t": 53,
+          "key": "sg_h",
+          "value": 121
+        },
+        {
+          "i": 60,
+          "t": 53,
+          "key": "pr",
+          "value": 2
+        },
+        {
+          "i": 61,
+          "t": 53,
+          "key": "so",
+          "value": "landscape-primary"
+        },
+        {
+          "i": 62,
+          "t": 56,
+          "key": "bchk",
+          "value": "3223aeb6721e0d0917e7928181193ac88dcd62fbd5cadfbe7a2b2b473ecf58ee70f098dbdb1a1832e8dc6528387b07459719bcd82384261e9a4e3f"
+        },
+        {
+          "i": 63,
+          "t": 56,
+          "key": "ckwa",
+          "value": false
+        },
+        {
+          "i": 64,
+          "t": 58,
+          "key": "wdifpnh",
+          "value": "1612385661"
+        },
+        {
+          "i": 65,
+          "t": 58,
+          "key": "niet",
+          "value": "4g"
+        },
+        {
+          "i": 66,
+          "t": 58,
+          "key": "nid",
+          "value": 10
+        },
+        {
+          "i": 67,
+          "t": 58,
+          "key": "nisd",
+          "value": false
+        },
+        {
+          "i": 68,
+          "t": 58,
+          "key": "pf",
+          "value": "MacIntel"
+        },
+        {
+          "i": 69,
+          "t": 58,
+          "key": "hc",
+          "value": 10
+        },
+        {
+          "i": 70,
+          "t": 58,
+          "key": "br_oh",
+          "value": 861
+        },
+        {
+          "i": 71,
+          "t": 58,
+          "key": "br_ow",
+          "value": 1512
+        },
+        {
+          "i": 72,
+          "t": 58,
+          "key": "ua",
+          "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        },
+        {
+          "i": 73,
+          "t": 58,
+          "key": "wbd",
+          "value": false
+        },
+        {
+          "i": 74,
+          "t": 58,
+          "key": "ts_mtp",
+          "value": 0
+        },
+        {
+          "i": 75,
+          "t": 58,
+          "key": "mob",
+          "value": false
+        },
+        {
+          "i": 76,
+          "t": 58,
+          "key": "lgs",
+          "value": "[\"en-US\",\"en\"]"
+        },
+        {
+          "i": 77,
+          "t": 58,
+          "key": "dvm",
+          "value": 16
+        },
+        {
+          "i": 78,
+          "t": 59,
+          "key": "nt_tcp",
+          "value": 0
+        },
+        {
+          "i": 79,
+          "t": 59,
+          "key": "nt_dns",
+          "value": 0
+        },
+        {
+          "i": 80,
+          "t": 59,
+          "key": "nt_rd",
+          "value": 0
+        },
+        {
+          "i": 81,
+          "t": 59,
+          "key": "nt_irt",
+          "value": -2.5999999940395355
+        },
+        {
+          "i": 82,
+          "t": 59,
+          "key": "nt_rt",
+          "value": 0
+        },
+        {
+          "i": 83,
+          "t": 59,
+          "key": "nt_tls",
+          "value": 2.5999999940395355
+        },
+        {
+          "i": 84,
+          "t": 59,
+          "key": "nt_ttf",
+          "value": 5.300000011920929
+        },
+        {
+          "i": 85,
+          "t": 59,
+          "key": "nt_swt",
+          "value": 2.5999999940395355
+        },
+        {
+          "i": 86,
+          "t": 59,
+          "key": "nt_csd",
+          "value": 0
+        },
+        {
+          "i": 87,
+          "t": 59,
+          "key": "nt_nhp",
+          "value": ""
+        },
+        {
+          "i": 88,
+          "t": 59,
+          "key": "nt_rdc",
+          "value": 0
+        },
+        {
+          "i": 89,
+          "t": 59,
+          "key": "nt_it",
+          "value": "navigation"
+        },
+        {
+          "i": 90,
+          "t": 59,
+          "key": "nt_prs",
+          "value": 0
+        },
+        {
+          "i": 91,
+          "t": 59,
+          "key": "nt_esc",
+          "value": -2.5999999940395355
+        },
+        {
+          "i": 92,
+          "t": 59,
+          "key": "nt_ttrd",
+          "value": -2
+        },
+        {
+          "i": 93,
+          "t": 59,
+          "key": "nt_le",
+          "value": 0
+        },
+        {
+          "i": 94,
+          "t": 59,
+          "key": "nt_dcle",
+          "value": 0
+        },
+        {
+          "i": 95,
+          "t": 59,
+          "key": "nt_di",
+          "value": 55.599999994039536
+        },
+        {
+          "i": 96,
+          "t": 59,
+          "key": "nt_dc",
+          "value": 56.599999994039536
+        },
+        {
+          "i": 97,
+          "t": 60,
+          "key": "dffls",
+          "value": "Archivo,Fira Code,IBM Plex Mono,IBM Plex Sans,Inter"
+        },
+        {
+          "i": 98,
+          "t": 60,
+          "key": "trrd",
+          "value": 1.255327355855437
+        },
+        {
+          "i": 99,
+          "t": 60,
+          "key": "aco",
+          "value": "probably"
+        },
+        {
+          "i": 100,
+          "t": 60,
+          "key": "acots",
+          "value": false
+        },
+        {
+          "i": 101,
+          "t": 61,
+          "key": "acmp",
+          "value": "probably"
+        },
+        {
+          "i": 102,
+          "t": 61,
+          "key": "acmpts",
+          "value": true
+        },
+        {
+          "i": 103,
+          "t": 61,
+          "key": "acmpu",
+          "value": "maybe"
+        },
+        {
+          "i": 104,
+          "t": 61,
+          "key": "acmputs",
+          "value": false
+        },
+        {
+          "i": 105,
+          "t": 61,
+          "key": "acw",
+          "value": "probably"
+        },
+        {
+          "i": 106,
+          "t": 61,
+          "key": "acwts",
+          "value": false
+        },
+        {
+          "i": 107,
+          "t": 61,
+          "key": "acma",
+          "value": "maybe"
+        },
+        {
+          "i": 108,
+          "t": 61,
+          "key": "acmats",
+          "value": false
+        },
+        {
+          "i": 109,
+          "t": 61,
+          "key": "acaa",
+          "value": "probably"
+        },
+        {
+          "i": 110,
+          "t": 61,
+          "key": "acaats",
+          "value": true
+        },
+        {
+          "i": 111,
+          "t": 61,
+          "key": "ac3",
+          "value": ""
+        },
+        {
+          "i": 112,
+          "t": 61,
+          "key": "ac3ts",
+          "value": false
+        },
+        {
+          "i": 113,
+          "t": 61,
+          "key": "acf",
+          "value": "probably"
+        },
+        {
+          "i": 114,
+          "t": 61,
+          "key": "acfts",
+          "value": false
+        },
+        {
+          "i": 115,
+          "t": 61,
+          "key": "acmp4",
+          "value": "maybe"
+        },
+        {
+          "i": 116,
+          "t": 61,
+          "key": "acmp4ts",
+          "value": false
+        },
+        {
+          "i": 117,
+          "t": 61,
+          "key": "acmp3",
+          "value": "probably"
+        },
+        {
+          "i": 118,
+          "t": 61,
+          "key": "acmp3ts",
+          "value": false
+        },
+        {
+          "i": 119,
+          "t": 61,
+          "key": "acwm",
+          "value": "maybe"
+        },
+        {
+          "i": 120,
+          "t": 61,
+          "key": "acwmts",
+          "value": false
+        },
+        {
+          "i": 121,
+          "t": 61,
+          "key": "ocpt",
+          "value": false
+        },
+        {
+          "i": 122,
+          "t": 61,
+          "key": "ucdv",
+          "value": false
+        },
+        {
+          "i": 123,
+          "t": 61,
+          "key": "mmt",
+          "value": "application/pdf,text/pdf"
+        },
+        {
+          "i": 124,
+          "t": 61,
+          "key": "wdifrm",
+          "value": false
+        },
+        {
+          "i": 125,
+          "t": 62,
+          "key": "npmtm",
+          "value": false
+        },
+        {
+          "i": 126,
+          "t": 62,
+          "key": "wdif",
+          "value": false
+        },
+        {
+          "i": 127,
+          "t": 63,
+          "key": "cssS",
+          "value": "4.44,4.69,4.55,9.49,5.95,7.97,7.16,2.51,4.81"
+        },
+        {
+          "i": 128,
+          "t": 63,
+          "key": "css0",
+          "value": "47, 67, 41"
+        },
+        {
+          "i": 129,
+          "t": 63,
+          "key": "css1",
+          "value": "9.48377, 0.2424, -0.24378, 0.0340475, -0.249504, 2.36894, -7.35094, 1.02667, -0.0605747, 5.45748, 3.07005, -0.428778, -0.433715, 39.0756, 21.9815, -2.07005"
+        },
+        {
+          "i": 130,
+          "t": 63,
+          "key": "cssH",
+          "value": "15px"
+        },
+        {
+          "i": 131,
+          "t": 63,
+          "key": "nl_os",
+          "value": "lf"
+        },
+        {
+          "i": 132,
+          "t": 63,
+          "key": "ccsT",
+          "value": "Error\nat wt (file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/tags.instrumented.js:3:118388)\nat tt.R (file:///Users/apple/Desk"
+        },
+        {
+          "i": 133,
+          "t": 63,
+          "key": "iccsH",
+          "value": 1351858217
+        },
+        {
+          "i": 134,
+          "t": 63,
+          "key": "ccsB",
+          "value": "-analysis/demo/tags.instrumented.js:3:117543\nat file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/tags.instrumented.js:3:123337"
+        },
+        {
+          "i": 135,
+          "t": 63,
+          "key": "ccsH",
+          "value": 2842494979
+        },
+        {
+          "i": 136,
+          "t": 64,
+          "key": "vco",
+          "value": ""
+        },
+        {
+          "i": 137,
+          "t": 64,
+          "key": "vcots",
+          "value": false
+        },
+        {
+          "i": 138,
+          "t": 64,
+          "key": "vch",
+          "value": "probably"
+        },
+        {
+          "i": 139,
+          "t": 64,
+          "key": "vchts",
+          "value": true
+        },
+        {
+          "i": 140,
+          "t": 64,
+          "key": "vcw",
+          "value": "probably"
+        },
+        {
+          "i": 141,
+          "t": 64,
+          "key": "vcwts",
+          "value": true
+        },
+        {
+          "i": 142,
+          "t": 64,
+          "key": "vc3",
+          "value": "maybe"
+        },
+        {
+          "i": 143,
+          "t": 64,
+          "key": "vc3ts",
+          "value": false
+        },
+        {
+          "i": 144,
+          "t": 64,
+          "key": "vcmp",
+          "value": ""
+        },
+        {
+          "i": 145,
+          "t": 64,
+          "key": "vcmpts",
+          "value": false
+        },
+        {
+          "i": 146,
+          "t": 64,
+          "key": "vc1",
+          "value": "probably"
+        },
+        {
+          "i": 147,
+          "t": 64,
+          "key": "vc1ts",
+          "value": true
+        },
+        {
+          "i": 148,
+          "t": 64,
+          "key": "vcmk",
+          "value": "maybe"
+        },
+        {
+          "i": 149,
+          "t": 64,
+          "key": "vcmkuts",
+          "value": false
+        },
+        {
+          "i": 150,
+          "t": 64,
+          "key": "vcq",
+          "value": ""
+        },
+        {
+          "i": 151,
+          "t": 64,
+          "key": "vcqts",
+          "value": false
+        },
+        {
+          "i": 152,
+          "t": 64,
+          "key": "awe",
+          "value": false
+        },
+        {
+          "i": 153,
+          "t": 64,
+          "key": "phe",
+          "value": false
+        },
+        {
+          "i": 154,
+          "t": 64,
+          "key": "dat",
+          "value": false
+        },
+        {
+          "i": 155,
+          "t": 64,
+          "key": "nm",
+          "value": false
+        },
+        {
+          "i": 156,
+          "t": 64,
+          "key": "geb",
+          "value": false
+        },
+        {
+          "i": 157,
+          "t": 64,
+          "key": "sqt",
+          "value": false
+        },
+        {
+          "i": 158,
+          "t": 64,
+          "key": "csssp",
+          "value": ""
+        },
+        {
+          "i": 159,
+          "t": 64,
+          "key": "tz",
+          "value": -330
+        },
+        {
+          "i": 160,
+          "t": 64,
+          "key": "ihdn",
+          "value": false
+        },
+        {
+          "i": 161,
+          "t": 64,
+          "key": "cdhf",
+          "value": true
+        },
+        {
+          "i": 162,
+          "t": 64,
+          "key": "eva",
+          "value": 40
+        },
+        {
+          "i": 163,
+          "t": 64,
+          "key": "cokys",
+          "value": ",loadTimes,csi,app"
+        },
+        {
+          "i": 164,
+          "t": 64,
+          "key": "ecpc",
+          "value": false
+        },
+        {
+          "i": 165,
+          "t": 64,
+          "key": "wop",
+          "value": false
+        },
+        {
+          "i": 166,
+          "t": 64,
+          "key": "spwn",
+          "value": false
+        },
+        {
+          "i": 167,
+          "t": 64,
+          "key": "emt",
+          "value": false
+        },
+        {
+          "i": 168,
+          "t": 65,
+          "key": "nhi",
+          "value": "arm,64,false,,macOS,26.1.0,158.0.8127.108,false"
+        },
+        {
+          "i": 169,
+          "t": 65,
+          "key": "k_lyts",
+          "value": 48
+        },
+        {
+          "i": 170,
+          "t": 66,
+          "key": "k_lytk",
+          "value": "kg20va`l§'w8mh.71pdfoqcn[zy365x/\\,-4bt9siu=j;r]e"
+        },
+        {
+          "i": 171,
+          "t": 66,
+          "key": "bci",
+          "value": false
+        },
+        {
+          "i": 172,
+          "t": 66,
+          "key": "bcl",
+          "value": 0.88
+        },
+        {
+          "i": 173,
+          "t": 66,
+          "key": "bct",
+          "value": null
+        },
+        {
+          "i": 174,
+          "t": 66,
+          "key": "bdt",
+          "value": 43620
+        },
+        {
+          "i": 175,
+          "t": 69,
+          "key": "stqe",
+          "value": 10737418240
+        },
+        {
+          "i": 176,
+          "t": 69,
+          "key": "stqu",
+          "value": 0
+        },
+        {
+          "i": 177,
+          "t": 76,
+          "key": "emd",
+          "value": "k:ai,vi,ao"
+        },
+        {
+          "i": 178,
+          "t": 82,
+          "key": "wwl",
+          "value": false
+        },
+        {
+          "i": 179,
+          "t": 82,
+          "key": "glvd",
+          "value": "Google Inc. (Apple)"
+        },
+        {
+          "i": 180,
+          "t": 82,
+          "key": "glrd",
+          "value": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+        },
+        {
+          "i": 181,
+          "t": 82,
+          "key": "tzp",
+          "value": "Asia/Calcutta"
+        },
+        {
+          "i": 182,
+          "t": 82,
+          "key": "pw",
+          "value": false
+        },
+        {
+          "i": 183,
+          "t": 83,
+          "key": "pcb",
+          "value": false
+        },
+        {
+          "i": 184,
+          "t": 83,
+          "key": "arc",
+          "value": false
+        },
+        {
+          "i": 185,
+          "t": 83,
+          "key": "fai",
+          "value": false
+        },
+        {
+          "i": 186,
+          "t": 83,
+          "key": "gai",
+          "value": false
+        },
+        {
+          "i": 187,
+          "t": 83,
+          "key": "bbs3",
+          "value": false
+        },
+        {
+          "i": 188,
+          "t": 83,
+          "key": "dpb",
+          "value": false
+        },
+        {
+          "i": 189,
+          "t": 83,
+          "key": "dp1",
+          "value": false
+        },
+        {
+          "i": 190,
+          "t": 83,
+          "key": "dt",
+          "value": false
+        },
+        {
+          "i": 191,
+          "t": 83,
+          "key": "isf",
+          "value": true
+        },
+        {
+          "i": 192,
+          "t": 83,
+          "key": "isf2",
+          "value": true
+        },
+        {
+          "i": 193,
+          "t": 83,
+          "key": "cpup",
+          "value": 4
+        },
+        {
+          "i": 194,
+          "t": 84,
+          "key": "fph",
+          "value": 2603227930
+        },
+        {
+          "i": 195,
+          "t": 84,
+          "key": "sgb",
+          "value": "913873218"
+        },
+        {
+          "i": 196,
+          "t": 84,
+          "key": "sgd",
+          "value": "2338576349"
+        },
+        {
+          "i": 197,
+          "t": 84,
+          "key": "sgc",
+          "value": "150396050"
+        },
+        {
+          "i": 198,
+          "t": 84,
+          "key": "jset",
+          "value": 1797414870
+        },
+        {
+          "i": 199,
+          "t": 84,
+          "key": "bpc",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "t": 10096,
+      "jsType": "le",
+      "body": "jspl=Opjx_GuVCmuiyJf7g6KsqqsFm6xZfLTO7ka47FgBr3hzah9Iaow91mbPaikPhcwYFccGfQ8tYdWWJBr3AjE7W0DWSQGfzz3v2fNl7zdNJVHhZBITLs_X-LQXLmHUfR7hIUt2VQcpPFBjxOlF31clcubaeZH12O2ddMPXAYQZF2apbyS5jU_cj6Czgm64oyeKGXlo5TRMa3A4lTaRSAzXDtHK48dMrlCQTZNDPkHTxk8oZsb5_V5JVJtoMMGqWO-DG0O2f2oDM2hMYVllevgm9zLTgHGHdK59fHrLEqF2InMbLOS_tv_EyqAJBfcEdSzqXvh27VVNp0Qx8gVy2k0CVchxB1v_Pd1XcCY3x2Ff5vVm_tzjQ_b0qfVaZ4H8U-jlMrCbT1E0ybGPMzNpJflBwYdqdxFDlY7ZXVrG1UaCHWNKAnUiilFKMOGZ3f6vUbXHjt44mYsJ2zHvgmFforYQlKvGziGro7qJ6NxLS-cjVD_PovFx_BXQ4cJaSqzL3qm2Z_MRb3T6mknkKz7gOX2yPxJYfbVjRNa0egz6dBsaGzZzvjorWPCehr9KBaY4TqDPdjuMlWz3f2hT4T_fUOKZ8MiA5QyY9LtUnuZkLbJ8nDcx5p8pKnNjgMgkpt5K8VUNs8ReJGBDgqI_rda5n-giO_TNFjfSgUM162hK2W1hj_0m5j5up6626eyVf7wRJEErVNj-goFe16ej1tHXXfH8iq_qcoxAwnHYwjsHPo4cs-ZnAEvQMyiA0W4DY1ZYBwrT1HO9bODW_aHLKd-HYhDd0hLv1bsCEzFWHjSXJdYt3NMNRshhPBKUhc-ZGu0wfV2ExXwlyN4Ogw83HgEW4yWb9tLxgw_e6Z7qEjcNPZr7p2ye5EhAsxohDVGMKlMl1eeePeWYXyKnEziUS0qZeb7bj21nnUtMu147LuGgYwzLHD972ZdKG7eVSx8tt_7kq_Ck73A_8PUyrq2anPry3M9c_nD94XtSZc03aexpjpghgx5JjsYrapOHC9dyab7PAcBgMXc9bt5MKgzgx8QWAUKdiM603YWwIBqOCn3eK7V0sQ233Ao7HoVqKex1lMboh0fjMO_qBOg54ZEbxBOT_jUcn_vj9zBSIsJq8y0jXP8tbYS30J83c1AhlCW1L8y-mHxkUrjojwH7xgKmUQ01wHmF3sgCzz4Qi14Dth1S-uxoF5Je4fMDtvI9knjX7AR0cirX6L7Bkd9Ml9zubau2ngHYw2GgpTYSOyrWovdcjfbcizMiFhTsXanY-DlerFFZYU1FBhwDMmSzczFL_h1MvKWnTrZRf3i2ktMdmuGYEH-C_sTlEQ2wP6ENeKot-vXURux27ufR31IdWmFnbncwYNy7RvpPX_Vv029fAuvdzxDKFo-mC_oA0L7_JRzajbTZe802Mm1naAAEU1wjtJ6I8ei2XUEyNrhfxTGPL78s6skNp-G4rHImzqLJBXC9OYDVfBzTKZ92pE1PF5MI8phf_OTpXwa6OkQFQ90SV4UesdTjq1oXWWii71-EwsAZjPZnkwApjC1t0BNXIqQJs94HxfMSn3EKa1iYEBB4yq7HkfFUiloiuNmaZYpRe2PW91cfdcOh5pbHb_yIIhUtmL4F0orcz8DLywksDoDjsNRcqN7NRyEX6tZYCdPGfQ9A8ra6a1f1nD85qFhVKtY-iustZe5rGlYXM7vljMQVdRed9FgEnT_TNJrSRzlJnZChptzkk9VUvjso2P-t3vbtn0BsJ7Kh9jNyrWe9IL4Iu0gYQ7_RTg-YpTt4rvACsjwG2Am_HGyzz6_YuRKL-gc7p-KsWZc3-zT2ToUSm7_rM-696p1QNF23qGWHp7D5bZu5RwA1gwGGZIz40Nfmk_ZTBuq9iTAMRFb4fi4U961AIMrdk0kN-GDg80gaq1ywOxhX7_qV_HsBRxtmyLi1M-C93N2N1wT6KNUsNhbEv8kMoNmmQfiR16V8SsBjpwOjS5wfffOVmtnHVjxSXCYlgoYoW4OikVqqs33-1bS6CHdx0wCxkOafqfjtSCZ0cqJc5LBhvIUG50tvGYOr8_GmjWoWWsoMFfocJxq1of8cj9-UHVH5QhODszRbvH4c41xxYqsWIAZa2rORba-2-vLvUcqJ4HOQuAfcRbaPgTiyDfk-7nRRpND6Cu1EAOMiM8ds3zoXuIxBqdXGcTBEsxAY_o3YLF8ATVunW89dk6lQllhwJGwD-Vf2juSMKT5syrv6-GZk9lj3S89AUbwvpCILECz7dBJ8NyYNjXewUqiY7HoMnpc5hJ9gq9NWOccZrhaEiAu8Rmc29cDhs_hbe-USjY6WLdNxOg_rNl0_Z0tfLbbRCxER9hLb1af_woqXFcF0nGnbuvf9vpx7rpEmqrpxRd5pdwNgxDJ9FktmetunvZTT2s8XRT-EE0GUqphQyP2VodgfQBLltRVATTU21uJ0W1lUGf-OZyHPk9PvuEkX3wa_v1nushMvXHOX0PxWTRcjCvc-JgIg4jCRSeTciNRRaDTZHq-Ul9qUhTAOOOFrc-BvkgUho_5xrH3DE74QQr_6CwRdvG6uz3TrqrdFZWoGjSw7oYofnu0mrAmR1gb5zEZU2NPrIyPFO-Vtk5dDZN8jRAhlLPxgQCGl3Ku97hk2MkEFHrCHgwYa795mQ7evqyasRkXeslFrivePq0uDB4tvn16WeIih2piQGnq6jaD3aTH0ug9QRMMrDTHdrZ0yy6C8M-IeEz1E7K1sbGLWwGjglvB4xweh2w5fkcYLCbQ3vfpC_jUtdHFPDvaGKa-bOYHDsGtFGMF_Y0NNsuwspIyzKGceALFoQPp61FDg1gaiRvPH3WCYNe6EO2P8FEbEwksdLumBvmm1Ac9Y9trPAUXEt5PGRQPwFAXSkM6pGVSxLhWwIbowHy0Oi1Fw-PNDeLCl5d2SYy8Qu3koaYdcO9xQozmLLfiQSIsizBbmy4XJ_AlG1JpbufrN6VgISuvy8ATwEYV2tE2S9zJSaVlUuFv16TqOL5J5KvAM2YhxhL9OIx0QNdW5j2CTSEkx_fHJ2W3EtOgLiNRKI6CtPgsFt2s7tXHx0mgYgoeberu1o031BTgVy6Vbq7CfFYfhx_KJGB8j53vWHdf2vpAoQ5wacOXJsGrIHSYjKgHbcgl7ZBLtvWuvgHD85uE2aETSiLvPMJQe1F_82zabKOMvXl98JFZ5MY0Gr79YWQXgVFakoT4-oboJ9eGq4D8WP6nA0Wyuvv-GJ1QbWyEciBrkZa5WVGolcLdKhEldoI15iY71BXymumMD9CMqIcnIneFuSuy3SWoR0u4w07GvzDqdTFwXokQpcvn5u7fAYl3Kce9H5SUmF7fmJ6K5gYx276LKqmlINBQHZzmpcWLjzz3kmyWAx54bpKfFcAoOT3NNjBWhFWNlPR3UdKkqN9KqKbT8KbyxHzqstI_qGVG-AMj5laaaltEQeaENM-P6MTrm-T0_Sk6u0QiukyIow1fonItHkHeFQuJ6GJne6DVqPVsJoeAfxxmcy-eEeX2Mr8fuKYegx7q4Dxyyb-4s9RnwXfC0_4v5bAPopQLd06aH1pdePwiKE9Xw7MNiAySRWc65UnNTTm5mtLlSNNwr54RvBNhuck1E4_cbmrQcb9Fz6VZJ2VghdEOL1v8wb3TzN3VsUmUtv2OHEbvIEoFmhkygur_9GRFC9ibRo_QH2_vrvoPoY5QlPSKB2UhNLessVFgRiunW-PMjixKUJ8vzGi4FwKoT1jT55WD0z_OLtpI8V9egzIUtifx4iJVNdBsd62z4BIGNGRacvqo5Vw-rWoM1OJl-3g7KMAUgt4rnWcxvATyNLjiExjt0-YIOW0yiBxOOqfXqRsUc3VfY33jbreSNQpYIBT8ZWK4GRamEdR4xoWRKkLzZIUKmyYkLGCfzUgKcePv-07lszsh6LvdRXh6rtDksGpgK8HplC43rSY0xID819OI0yNVG_jFOTtXvS3XTaXh7itMAMZYI_n23JEoyZnH4Cvbr7HH2Jb2xgRoyKfZmkZXo5_5T1MQUDtsU-zCJH1NGJ8NKOSTGActt7FZ_3S5MtiPpnRBYDD2cM8N2kdjD11mS6DGoIPb9Oz2lODIYVtm5oYC3bZSNr4wjMztcKa55R6imh_Jo0LrjBv0SG4FscDGHRxCJuL-KYphJvBC0LkFnnaB62Dhy-TFWc2bjQlJGRs3K9R0o2enAkfvtIlfwYFORInntNjQkCwXJ_ht0KaF-hvBD-W3gsCWoSEHeFO3Gcc_tmO1BjpoXoLOSqOZyv7Cby5shCQopg2N4jeesgA3eV5n3L_BQOoOwjSRf1cbwfnRnT5T5F9stFlrI9ozcqCnYtzL3HlefFKhUFt9klf_CKg-1pJn9vaiKqNjXrVz0PQOjG6uM36yFDSqamlOGrHr7ElQShEqj5xAUnLrtSdS3soO6AoK1LLNjl1Y0F6Qb4OmXriQzGtvw6NlKrVioGRsLiUmhvdXFJ6frg0zLpM42KsSxWP-mAmsEwtOi-lzD6n4ncwJINCwew2wii3heJicIDS5W_YTki2N157MnZF_xr7_TI8zvqFoUyRapBLDxMBmLA6RZwynRc-5BawCQSI-lop4dOLASjqwkYTRGrSHHLaYpwRz_7eaT-K1RSneCe0xvsxtvaHKZZvdfEjCCVS3pfhG4JrV5SRTHDaec7k1n412zyXGYiamkI1pOI6dCK2pr5ZBT7YZayhqnZyZBqu4Peh56e1g-p1qxHo_vMYxHFiRE85gFxll75PwDdsCOe34a4TF3dGmEAUsAICzLUyrYTR7zmQlSPDkvnMPegCNaSyfddVYkqWPdFpEO_dnR85gUr5oEKTktwOLJsrNIfOQqOOt7KST4bLFYYf-4RKN6zklnfNtyH3DSRSNCwl85Ja1yUs2wOrhX-40QjZGkTKS5Dy3vaWUQPIqCJ5v_JIA6IxM8_HvzFwPK_kZNHM2es3PLw0uhEu7RMUPTCx-HgPVZmSFNRNZSCL-UDFbBExSh3xwEsCZFZ1WSea9z9S213SVSyMVPS0PUGWjIWfYhoIJ3rEWpzBUJ5yXxGPi_tVBtv97MTf-wGg7QxHYFRrdz_jPEJaLu4FFAv_SWgT0OMckvpUACMU3KMNdtmn4mqk2f5wrxhxbCTctWB3Lvs6n8XJKM76pRl5vOiwTeJjNNqMyBVsQUd8nJF5iqWze6PYZkhnyeNXwHoHpZTV55R05hHEPkitwtZHy35ca9hv_4TYkopPBMI5Y75MbueknTByTATP_aPcD1oXTs7jYejUNf4zY2-AzQ0RrFl6EKfpmJWPQfd52qI_V5zxuKNqYAE_7Rz-YmFIQxYtd871Axj0my8KxIiTVTK6q9ToaUtei1bCEapTeMFRSjYwa4dNcz0OlY7rrImwA_clvrQ2fQuWra2cplD5oK-hhBqiQk8Jda4e6hlvFuIeCDErzVlQk5BHbjoUXXrTkaUrZ-Dg09B2mayhLk5xKppMWuryFV4T-0hb1GqimgNCOnsqehwOU61P29nXwJikNrpQrayejMNxnq21Ak9iaWzdcb92EWClh6Qgjo7VgMD1jp6ww2R5NdA4ewIAlkl-fy5htnML4OoJb6uXAmkIwxIJ3VQ-TyTwMIO1iaAQUPh-WMLrS6R2lDhoYBHvY38KYGbScp99EZGhL-IQIrwyHF7ZAWsqWhrMDAKzSDejL-XedW7sWwVQ-LgYG5GtFRq4sjRVqMJKIC_BHsVpPCH4988Knt-gYMZy_9qGDvPXrPh8tHhKFukyYtRWc3Ect2Aj1pzobdIAT7XsuruGrjWWBQ5cb1h6YRj54T4hHikLkS1eA-hCmA7MXmx69mqVu7NmZh3Fp-Ul45cW1Dw2M6nu1vKrCiDl3WjHxtI3zLxJAWip2Z3XuWQ2YLQHm2tALC9W5bn7i4tRC9ap_r9pyG0SlohR3qbUE2bTpkbvjMfFQpu0V_R-3FXZv23Kr9mlScBZ6g4eLRA8XC_FqhRn5OH7gOi4hZv9sO-U6W_P95W9yN_NQsgvSeOkkiDfV-HV9bG09hJqO-Mt7wnPEhfIWw8cUuUdDw9WTe52cKKjOK_77hGXz5g2dJFAaxoWrzlxMq0AqFTtZ4u4lS6P239jpXCyViXbbQQXcp11iHsWwrI7Qm3-hNfxdp5JpeRwXfFzaLfkpgzSmFqexxs7WcAmNchw79F2cxpsCX0n8tYZ_z44vo8xmlft2CYDTgbFTXZ-qZYk2ycvplPA-9fcGo_4d8GY3fJtJDEDcnWrVScsrUGXvzPy0mRSm6q9zjmyd-g1x5EhBmw80TAemi-4Qg_halMXptajuYnMuGchpgTWewnBdy0MKJba-migkeJDcR13AfcyMO49dvJ1dx_1OwKcLe9_pfMXpx2WJiD43PX4DbsX4wYeyFbVQCIXo6bQHBXx9gPjaWudroPWgb949JfAdhD7suNQcwp4PGTfgNGifW18eh2nsLGa2LekMk9xjH8ECxti5YBkYnkuUDX3MNQdHlv5A0cNo0En8h7AhnoD_mNb4eESjfIAHvoqYE755bazKWUFBgAYF_4HITENsXxQxr2QkhOUEDXSXYJLaUh7o7PlajcHmr44KXjioZg10F7gkP2WxS3xNh_WNY7pSBE-OMICM2H6r1zMPxret-a2YBXA5hbMZKf8keyxVmUk4ijh9ZGLO_TJ47ev_T0DKgl1O0TwwRqx3LjJh1aLLYr1X4kw3X5GzLv96XHBcCGUGF1v1hgvllFudfDOQsi0aujlv4wK9L1RzBu3mW0ugyt8bSodEqWFwLe2ymyAZHPpabyd-R4YBitmkO6712Olj1UadfGVNzp2uF3c7qzZfv9R17zQIaZvCprNXd59ZM3-WkR9OO-BWlYGZpuHd8OmzbSJpUocV_FzKFFQqqK40j8pl9v2tcVf2SaT&eventCounters=%7B%22mousemove%22%3A200%2C%22pointermove%22%3A200%2C%22click%22%3A0%2C%22scroll%22%3A314%2C%22touchstart%22%3A0%2C%22touchend%22%3A0%2C%22touchcancel%22%3A0%2C%22touchmove%22%3A0%2C%22keydown%22%3A0%2C%22keyup%22%3A0%7D&jsType=le&cid=.keep&ddk=05B30BD9055986BD2EE8F5A199D973&Referer=file%253A%252F%252F%252FUsers%252Fapple%252FDesktop%252Fanti-bot-research%252Fdatadome-tag-analysis%252Fdemo%252Findex.html&request=%252FUsers%252Fapple%252FDesktop%252Fanti-bot-research%252Fdatadome-tag-analysis%252Fdemo%252Findex.html&responsePage=origin&ddv=5.10.0",
+      "fields": {
+        "jspl": "Opjx_GuVCmuiyJf7g6KsqqsFm6xZfLTO7ka47FgBr3hzah9Iaow91mbPaikPhcwYFccGfQ8tYdWWJBr3AjE7W0DWSQGfzz3v2fNl7zdNJVHhZBITLs_X-LQXLmHUfR7hIUt2VQcpPFBjxOlF31clcubaeZH12O2ddMPXAYQZF2apbyS5jU_cj6Czgm64oyeKGXlo5TRMa3A4lTaRSAzXDtHK48dMrlCQTZNDPkHTxk8oZsb5_V5JVJtoMMGqWO-DG0O2f2oDM2hMYVllevgm9zLTgHGHdK59fHrLEqF2InMbLOS_tv_EyqAJBfcEdSzqXvh27VVNp0Qx8gVy2k0CVchxB1v_Pd1XcCY3x2Ff5vVm_tzjQ_b0qfVaZ4H8U-jlMrCbT1E0ybGPMzNpJflBwYdqdxFDlY7ZXVrG1UaCHWNKAnUiilFKMOGZ3f6vUbXHjt44mYsJ2zHvgmFforYQlKvGziGro7qJ6NxLS-cjVD_PovFx_BXQ4cJaSqzL3qm2Z_MRb3T6mknkKz7gOX2yPxJYfbVjRNa0egz6dBsaGzZzvjorWPCehr9KBaY4TqDPdjuMlWz3f2hT4T_fUOKZ8MiA5QyY9LtUnuZkLbJ8nDcx5p8pKnNjgMgkpt5K8VUNs8ReJGBDgqI_rda5n-giO_TNFjfSgUM162hK2W1hj_0m5j5up6626eyVf7wRJEErVNj-goFe16ej1tHXXfH8iq_qcoxAwnHYwjsHPo4cs-ZnAEvQMyiA0W4DY1ZYBwrT1HO9bODW_aHLKd-HYhDd0hLv1bsCEzFWHjSXJdYt3NMNRshhPBKUhc-ZGu0wfV2ExXwlyN4Ogw83HgEW4yWb9tLxgw_e6Z7qEjcNPZr7p2ye5EhAsxohDVGMKlMl1eeePeWYXyKnEziUS0qZeb7bj21nnUtMu147LuGgYwzLHD972ZdKG7eVSx8tt_7kq_Ck73A_8PUyrq2anPry3M9c_nD94XtSZc03aexpjpghgx5JjsYrapOHC9dyab7PAcBgMXc9bt5MKgzgx8QWAUKdiM603YWwIBqOCn3eK7V0sQ233Ao7HoVqKex1lMboh0fjMO_qBOg54ZEbxBOT_jUcn_vj9zBSIsJq8y0jXP8tbYS30J83c1AhlCW1L8y-mHxkUrjojwH7xgKmUQ01wHmF3sgCzz4Qi14Dth1S-uxoF5Je4fMDtvI9knjX7AR0cirX6L7Bkd9Ml9zubau2ngHYw2GgpTYSOyrWovdcjfbcizMiFhTsXanY-DlerFFZYU1FBhwDMmSzczFL_h1MvKWnTrZRf3i2ktMdmuGYEH-C_sTlEQ2wP6ENeKot-vXURux27ufR31IdWmFnbncwYNy7RvpPX_Vv029fAuvdzxDKFo-mC_oA0L7_JRzajbTZe802Mm1naAAEU1wjtJ6I8ei2XUEyNrhfxTGPL78s6skNp-G4rHImzqLJBXC9OYDVfBzTKZ92pE1PF5MI8phf_OTpXwa6OkQFQ90SV4UesdTjq1oXWWii71-EwsAZjPZnkwApjC1t0BNXIqQJs94HxfMSn3EKa1iYEBB4yq7HkfFUiloiuNmaZYpRe2PW91cfdcOh5pbHb_yIIhUtmL4F0orcz8DLywksDoDjsNRcqN7NRyEX6tZYCdPGfQ9A8ra6a1f1nD85qFhVKtY-iustZe5rGlYXM7vljMQVdRed9FgEnT_TNJrSRzlJnZChptzkk9VUvjso2P-t3vbtn0BsJ7Kh9jNyrWe9IL4Iu0gYQ7_RTg-YpTt4rvACsjwG2Am_HGyzz6_YuRKL-gc7p-KsWZc3-zT2ToUSm7_rM-696p1QNF23qGWHp7D5bZu5RwA1gwGGZIz40Nfmk_ZTBuq9iTAMRFb4fi4U961AIMrdk0kN-GDg80gaq1ywOxhX7_qV_HsBRxtmyLi1M-C93N2N1wT6KNUsNhbEv8kMoNmmQfiR16V8SsBjpwOjS5wfffOVmtnHVjxSXCYlgoYoW4OikVqqs33-1bS6CHdx0wCxkOafqfjtSCZ0cqJc5LBhvIUG50tvGYOr8_GmjWoWWsoMFfocJxq1of8cj9-UHVH5QhODszRbvH4c41xxYqsWIAZa2rORba-2-vLvUcqJ4HOQuAfcRbaPgTiyDfk-7nRRpND6Cu1EAOMiM8ds3zoXuIxBqdXGcTBEsxAY_o3YLF8ATVunW89dk6lQllhwJGwD-Vf2juSMKT5syrv6-GZk9lj3S89AUbwvpCILECz7dBJ8NyYNjXewUqiY7HoMnpc5hJ9gq9NWOccZrhaEiAu8Rmc29cDhs_hbe-USjY6WLdNxOg_rNl0_Z0tfLbbRCxER9hLb1af_woqXFcF0nGnbuvf9vpx7rpEmqrpxRd5pdwNgxDJ9FktmetunvZTT2s8XRT-EE0GUqphQyP2VodgfQBLltRVATTU21uJ0W1lUGf-OZyHPk9PvuEkX3wa_v1nushMvXHOX0PxWTRcjCvc-JgIg4jCRSeTciNRRaDTZHq-Ul9qUhTAOOOFrc-BvkgUho_5xrH3DE74QQr_6CwRdvG6uz3TrqrdFZWoGjSw7oYofnu0mrAmR1gb5zEZU2NPrIyPFO-Vtk5dDZN8jRAhlLPxgQCGl3Ku97hk2MkEFHrCHgwYa795mQ7evqyasRkXeslFrivePq0uDB4tvn16WeIih2piQGnq6jaD3aTH0ug9QRMMrDTHdrZ0yy6C8M-IeEz1E7K1sbGLWwGjglvB4xweh2w5fkcYLCbQ3vfpC_jUtdHFPDvaGKa-bOYHDsGtFGMF_Y0NNsuwspIyzKGceALFoQPp61FDg1gaiRvPH3WCYNe6EO2P8FEbEwksdLumBvmm1Ac9Y9trPAUXEt5PGRQPwFAXSkM6pGVSxLhWwIbowHy0Oi1Fw-PNDeLCl5d2SYy8Qu3koaYdcO9xQozmLLfiQSIsizBbmy4XJ_AlG1JpbufrN6VgISuvy8ATwEYV2tE2S9zJSaVlUuFv16TqOL5J5KvAM2YhxhL9OIx0QNdW5j2CTSEkx_fHJ2W3EtOgLiNRKI6CtPgsFt2s7tXHx0mgYgoeberu1o031BTgVy6Vbq7CfFYfhx_KJGB8j53vWHdf2vpAoQ5wacOXJsGrIHSYjKgHbcgl7ZBLtvWuvgHD85uE2aETSiLvPMJQe1F_82zabKOMvXl98JFZ5MY0Gr79YWQXgVFakoT4-oboJ9eGq4D8WP6nA0Wyuvv-GJ1QbWyEciBrkZa5WVGolcLdKhEldoI15iY71BXymumMD9CMqIcnIneFuSuy3SWoR0u4w07GvzDqdTFwXokQpcvn5u7fAYl3Kce9H5SUmF7fmJ6K5gYx276LKqmlINBQHZzmpcWLjzz3kmyWAx54bpKfFcAoOT3NNjBWhFWNlPR3UdKkqN9KqKbT8KbyxHzqstI_qGVG-AMj5laaaltEQeaENM-P6MTrm-T0_Sk6u0QiukyIow1fonItHkHeFQuJ6GJne6DVqPVsJoeAfxxmcy-eEeX2Mr8fuKYegx7q4Dxyyb-4s9RnwXfC0_4v5bAPopQLd06aH1pdePwiKE9Xw7MNiAySRWc65UnNTTm5mtLlSNNwr54RvBNhuck1E4_cbmrQcb9Fz6VZJ2VghdEOL1v8wb3TzN3VsUmUtv2OHEbvIEoFmhkygur_9GRFC9ibRo_QH2_vrvoPoY5QlPSKB2UhNLessVFgRiunW-PMjixKUJ8vzGi4FwKoT1jT55WD0z_OLtpI8V9egzIUtifx4iJVNdBsd62z4BIGNGRacvqo5Vw-rWoM1OJl-3g7KMAUgt4rnWcxvATyNLjiExjt0-YIOW0yiBxOOqfXqRsUc3VfY33jbreSNQpYIBT8ZWK4GRamEdR4xoWRKkLzZIUKmyYkLGCfzUgKcePv-07lszsh6LvdRXh6rtDksGpgK8HplC43rSY0xID819OI0yNVG_jFOTtXvS3XTaXh7itMAMZYI_n23JEoyZnH4Cvbr7HH2Jb2xgRoyKfZmkZXo5_5T1MQUDtsU-zCJH1NGJ8NKOSTGActt7FZ_3S5MtiPpnRBYDD2cM8N2kdjD11mS6DGoIPb9Oz2lODIYVtm5oYC3bZSNr4wjMztcKa55R6imh_Jo0LrjBv0SG4FscDGHRxCJuL-KYphJvBC0LkFnnaB62Dhy-TFWc2bjQlJGRs3K9R0o2enAkfvtIlfwYFORInntNjQkCwXJ_ht0KaF-hvBD-W3gsCWoSEHeFO3Gcc_tmO1BjpoXoLOSqOZyv7Cby5shCQopg2N4jeesgA3eV5n3L_BQOoOwjSRf1cbwfnRnT5T5F9stFlrI9ozcqCnYtzL3HlefFKhUFt9klf_CKg-1pJn9vaiKqNjXrVz0PQOjG6uM36yFDSqamlOGrHr7ElQShEqj5xAUnLrtSdS3soO6AoK1LLNjl1Y0F6Qb4OmXriQzGtvw6NlKrVioGRsLiUmhvdXFJ6frg0zLpM42KsSxWP-mAmsEwtOi-lzD6n4ncwJINCwew2wii3heJicIDS5W_YTki2N157MnZF_xr7_TI8zvqFoUyRapBLDxMBmLA6RZwynRc-5BawCQSI-lop4dOLASjqwkYTRGrSHHLaYpwRz_7eaT-K1RSneCe0xvsxtvaHKZZvdfEjCCVS3pfhG4JrV5SRTHDaec7k1n412zyXGYiamkI1pOI6dCK2pr5ZBT7YZayhqnZyZBqu4Peh56e1g-p1qxHo_vMYxHFiRE85gFxll75PwDdsCOe34a4TF3dGmEAUsAICzLUyrYTR7zmQlSPDkvnMPegCNaSyfddVYkqWPdFpEO_dnR85gUr5oEKTktwOLJsrNIfOQqOOt7KST4bLFYYf-4RKN6zklnfNtyH3DSRSNCwl85Ja1yUs2wOrhX-40QjZGkTKS5Dy3vaWUQPIqCJ5v_JIA6IxM8_HvzFwPK_kZNHM2es3PLw0uhEu7RMUPTCx-HgPVZmSFNRNZSCL-UDFbBExSh3xwEsCZFZ1WSea9z9S213SVSyMVPS0PUGWjIWfYhoIJ3rEWpzBUJ5yXxGPi_tVBtv97MTf-wGg7QxHYFRrdz_jPEJaLu4FFAv_SWgT0OMckvpUACMU3KMNdtmn4mqk2f5wrxhxbCTctWB3Lvs6n8XJKM76pRl5vOiwTeJjNNqMyBVsQUd8nJF5iqWze6PYZkhnyeNXwHoHpZTV55R05hHEPkitwtZHy35ca9hv_4TYkopPBMI5Y75MbueknTByTATP_aPcD1oXTs7jYejUNf4zY2-AzQ0RrFl6EKfpmJWPQfd52qI_V5zxuKNqYAE_7Rz-YmFIQxYtd871Axj0my8KxIiTVTK6q9ToaUtei1bCEapTeMFRSjYwa4dNcz0OlY7rrImwA_clvrQ2fQuWra2cplD5oK-hhBqiQk8Jda4e6hlvFuIeCDErzVlQk5BHbjoUXXrTkaUrZ-Dg09B2mayhLk5xKppMWuryFV4T-0hb1GqimgNCOnsqehwOU61P29nXwJikNrpQrayejMNxnq21Ak9iaWzdcb92EWClh6Qgjo7VgMD1jp6ww2R5NdA4ewIAlkl-fy5htnML4OoJb6uXAmkIwxIJ3VQ-TyTwMIO1iaAQUPh-WMLrS6R2lDhoYBHvY38KYGbScp99EZGhL-IQIrwyHF7ZAWsqWhrMDAKzSDejL-XedW7sWwVQ-LgYG5GtFRq4sjRVqMJKIC_BHsVpPCH4988Knt-gYMZy_9qGDvPXrPh8tHhKFukyYtRWc3Ect2Aj1pzobdIAT7XsuruGrjWWBQ5cb1h6YRj54T4hHikLkS1eA-hCmA7MXmx69mqVu7NmZh3Fp-Ul45cW1Dw2M6nu1vKrCiDl3WjHxtI3zLxJAWip2Z3XuWQ2YLQHm2tALC9W5bn7i4tRC9ap_r9pyG0SlohR3qbUE2bTpkbvjMfFQpu0V_R-3FXZv23Kr9mlScBZ6g4eLRA8XC_FqhRn5OH7gOi4hZv9sO-U6W_P95W9yN_NQsgvSeOkkiDfV-HV9bG09hJqO-Mt7wnPEhfIWw8cUuUdDw9WTe52cKKjOK_77hGXz5g2dJFAaxoWrzlxMq0AqFTtZ4u4lS6P239jpXCyViXbbQQXcp11iHsWwrI7Qm3-hNfxdp5JpeRwXfFzaLfkpgzSmFqexxs7WcAmNchw79F2cxpsCX0n8tYZ_z44vo8xmlft2CYDTgbFTXZ-qZYk2ycvplPA-9fcGo_4d8GY3fJtJDEDcnWrVScsrUGXvzPy0mRSm6q9zjmyd-g1x5EhBmw80TAemi-4Qg_halMXptajuYnMuGchpgTWewnBdy0MKJba-migkeJDcR13AfcyMO49dvJ1dx_1OwKcLe9_pfMXpx2WJiD43PX4DbsX4wYeyFbVQCIXo6bQHBXx9gPjaWudroPWgb949JfAdhD7suNQcwp4PGTfgNGifW18eh2nsLGa2LekMk9xjH8ECxti5YBkYnkuUDX3MNQdHlv5A0cNo0En8h7AhnoD_mNb4eESjfIAHvoqYE755bazKWUFBgAYF_4HITENsXxQxr2QkhOUEDXSXYJLaUh7o7PlajcHmr44KXjioZg10F7gkP2WxS3xNh_WNY7pSBE-OMICM2H6r1zMPxret-a2YBXA5hbMZKf8keyxVmUk4ijh9ZGLO_TJ47ev_T0DKgl1O0TwwRqx3LjJh1aLLYr1X4kw3X5GzLv96XHBcCGUGF1v1hgvllFudfDOQsi0aujlv4wK9L1RzBu3mW0ugyt8bSodEqWFwLe2ymyAZHPpabyd-R4YBitmkO6712Olj1UadfGVNzp2uF3c7qzZfv9R17zQIaZvCprNXd59ZM3-WkR9OO-BWlYGZpuHd8OmzbSJpUocV_FzKFFQqqK40j8pl9v2tcVf2SaT",
+        "eventCounters": "{\"mousemove\":200,\"pointermove\":200,\"click\":0,\"scroll\":314,\"touchstart\":0,\"touchend\":0,\"touchcancel\":0,\"touchmove\":0,\"keydown\":0,\"keyup\":0}",
+        "jsType": "le",
+        "cid": ".keep",
+        "ddk": "05B30BD9055986BD2EE8F5A199D973",
+        "Referer": "file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/index.html",
+        "request": "/Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/index.html",
+        "responsePage": "origin",
+        "ddv": "5.10.0"
+      },
+      "cipherLength": 6906,
+      "cid": ".keep",
+      "signalsAtSend": [
+        {
+          "i": 0,
+          "t": 44,
+          "key": "nddc",
+          "value": 0
+        },
+        {
+          "i": 1,
+          "t": 44,
+          "key": "r3n",
+          "value": 33
+        },
+        {
+          "i": 2,
+          "t": 44,
+          "key": "exp8",
+          "value": 0
+        },
+        {
+          "i": 3,
+          "t": 47,
+          "key": "bfr",
+          "value": false
+        },
+        {
+          "i": 4,
+          "t": 47,
+          "key": "hdn",
+          "value": false
+        },
+        {
+          "i": 5,
+          "t": 47,
+          "key": "lg",
+          "value": "en-US"
+        },
+        {
+          "i": 6,
+          "t": 47,
+          "key": "isb",
+          "value": false
+        },
+        {
+          "i": 7,
+          "t": 47,
+          "key": "idp",
+          "value": true
+        },
+        {
+          "i": 8,
+          "t": 47,
+          "key": "crt",
+          "value": 150
+        },
+        {
+          "i": 9,
+          "t": 47,
+          "key": "vnd",
+          "value": "Google Inc."
+        },
+        {
+          "i": 10,
+          "t": 47,
+          "key": "bid",
+          "value": "NA"
+        },
+        {
+          "i": 11,
+          "t": 48,
+          "key": "med",
+          "value": "defined"
+        },
+        {
+          "i": 12,
+          "t": 48,
+          "key": "pltod",
+          "value": false
+        },
+        {
+          "i": 13,
+          "t": 48,
+          "key": "dp0",
+          "value": false
+        },
+        {
+          "i": 14,
+          "t": 48,
+          "key": "alm",
+          "value": false
+        },
+        {
+          "i": 15,
+          "t": 48,
+          "key": "exp19",
+          "value": 0
+        },
+        {
+          "i": 16,
+          "t": 48,
+          "key": "mq",
+          "value": "aptr:fine, ahvr:hover"
+        },
+        {
+          "i": 17,
+          "t": 48,
+          "key": "mq2",
+          "value": "cg:p3, dr:high, dm:fullscreen"
+        },
+        {
+          "i": 18,
+          "t": 48,
+          "key": "muev",
+          "value": false
+        },
+        {
+          "i": 19,
+          "t": 48,
+          "key": "pro_t",
+          "value": true
+        },
+        {
+          "i": 20,
+          "t": 48,
+          "key": "wglo",
+          "value": true
+        },
+        {
+          "i": 21,
+          "t": 48,
+          "key": "prso",
+          "value": true
+        },
+        {
+          "i": 22,
+          "t": 48,
+          "key": "wbst",
+          "value": true
+        },
+        {
+          "i": 23,
+          "t": 49,
+          "key": "psn",
+          "value": true
+        },
+        {
+          "i": 24,
+          "t": 49,
+          "key": "edp",
+          "value": true
+        },
+        {
+          "i": 25,
+          "t": 49,
+          "key": "addt",
+          "value": true
+        },
+        {
+          "i": 26,
+          "t": 49,
+          "key": "wsdc",
+          "value": true
+        },
+        {
+          "i": 27,
+          "t": 49,
+          "key": "ccsr",
+          "value": true
+        },
+        {
+          "i": 28,
+          "t": 49,
+          "key": "nuad",
+          "value": true
+        },
+        {
+          "i": 29,
+          "t": 49,
+          "key": "bcda",
+          "value": true
+        },
+        {
+          "i": 30,
+          "t": 49,
+          "key": "idn",
+          "value": true
+        },
+        {
+          "i": 31,
+          "t": 49,
+          "key": "capi",
+          "value": false
+        },
+        {
+          "i": 32,
+          "t": 49,
+          "key": "svde",
+          "value": false
+        },
+        {
+          "i": 33,
+          "t": 49,
+          "key": "vpbq",
+          "value": true
+        },
+        {
+          "i": 34,
+          "t": 49,
+          "key": "ftsa",
+          "value": "caption:Arial,icon:Arial,menu:Arial,message-box:Arial,small-caption:Arial,status-bar:Arial"
+        },
+        {
+          "i": 35,
+          "t": 51,
+          "key": "plu",
+          "value": "PDF Viewer,Chrome PDF Viewer,Chromium PDF Viewer,Microsoft Edge PDF Viewer,WebKit built-in PDF"
+        },
+        {
+          "i": 36,
+          "t": 51,
+          "key": "plgod",
+          "value": false
+        },
+        {
+          "i": 37,
+          "t": 51,
+          "key": "plg",
+          "value": 5
+        },
+        {
+          "i": 38,
+          "t": 51,
+          "key": "plgne",
+          "value": true
+        },
+        {
+          "i": 39,
+          "t": 51,
+          "key": "plgre",
+          "value": true
+        },
+        {
+          "i": 40,
+          "t": 51,
+          "key": "plgof",
+          "value": false
+        },
+        {
+          "i": 41,
+          "t": 51,
+          "key": "plggt",
+          "value": false
+        },
+        {
+          "i": 42,
+          "t": 52,
+          "key": "vh_txt",
+          "value": "208,173,240,0,0,0"
+        },
+        {
+          "i": 43,
+          "t": 52,
+          "key": "hcovdr",
+          "value": false
+        },
+        {
+          "i": 44,
+          "t": 52,
+          "key": "plovdr",
+          "value": false
+        },
+        {
+          "i": 45,
+          "t": 52,
+          "key": "ftsovdr",
+          "value": false
+        },
+        {
+          "i": 46,
+          "t": 52,
+          "key": "orf",
+          "value": ""
+        },
+        {
+          "i": 47,
+          "t": 52,
+          "key": "br_w",
+          "value": 1512
+        },
+        {
+          "i": 48,
+          "t": 52,
+          "key": "br_h",
+          "value": 861
+        },
+        {
+          "i": 49,
+          "t": 52,
+          "key": "br_iw",
+          "value": 1512
+        },
+        {
+          "i": 50,
+          "t": 52,
+          "key": "br_ih",
+          "value": 861
+        },
+        {
+          "i": 51,
+          "t": 53,
+          "key": "ars_w",
+          "value": 1512
+        },
+        {
+          "i": 52,
+          "t": 53,
+          "key": "ars_h",
+          "value": 948
+        },
+        {
+          "i": 53,
+          "t": 53,
+          "key": "rs_w",
+          "value": 1512
+        },
+        {
+          "i": 54,
+          "t": 53,
+          "key": "rs_h",
+          "value": 982
+        },
+        {
+          "i": 55,
+          "t": 53,
+          "key": "rs_cd",
+          "value": 30
+        },
+        {
+          "i": 56,
+          "t": 53,
+          "key": "cg_w",
+          "value": 0
+        },
+        {
+          "i": 57,
+          "t": 53,
+          "key": "cg_h",
+          "value": 0
+        },
+        {
+          "i": 58,
+          "t": 53,
+          "key": "sg_w",
+          "value": 0
+        },
+        {
+          "i": 59,
+          "t": 53,
+          "key": "sg_h",
+          "value": 121
+        },
+        {
+          "i": 60,
+          "t": 53,
+          "key": "pr",
+          "value": 2
+        },
+        {
+          "i": 61,
+          "t": 53,
+          "key": "so",
+          "value": "landscape-primary"
+        },
+        {
+          "i": 62,
+          "t": 56,
+          "key": "bchk",
+          "value": "3223aeb6721e0d0917e7928181193ac88dcd62fbd5cadfbe7a2b2b473ecf58ee70f098dbdb1a1832e8dc6528387b07459719bcd82384261e9a4e3f"
+        },
+        {
+          "i": 63,
+          "t": 56,
+          "key": "ckwa",
+          "value": false
+        },
+        {
+          "i": 64,
+          "t": 58,
+          "key": "wdifpnh",
+          "value": "1612385661"
+        },
+        {
+          "i": 65,
+          "t": 58,
+          "key": "niet",
+          "value": "4g"
+        },
+        {
+          "i": 66,
+          "t": 58,
+          "key": "nid",
+          "value": 10
+        },
+        {
+          "i": 67,
+          "t": 58,
+          "key": "nisd",
+          "value": false
+        },
+        {
+          "i": 68,
+          "t": 58,
+          "key": "pf",
+          "value": "MacIntel"
+        },
+        {
+          "i": 69,
+          "t": 58,
+          "key": "hc",
+          "value": 10
+        },
+        {
+          "i": 70,
+          "t": 58,
+          "key": "br_oh",
+          "value": 861
+        },
+        {
+          "i": 71,
+          "t": 58,
+          "key": "br_ow",
+          "value": 1512
+        },
+        {
+          "i": 72,
+          "t": 58,
+          "key": "ua",
+          "value": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        },
+        {
+          "i": 73,
+          "t": 58,
+          "key": "wbd",
+          "value": false
+        },
+        {
+          "i": 74,
+          "t": 58,
+          "key": "ts_mtp",
+          "value": 0
+        },
+        {
+          "i": 75,
+          "t": 58,
+          "key": "mob",
+          "value": false
+        },
+        {
+          "i": 76,
+          "t": 58,
+          "key": "lgs",
+          "value": "[\"en-US\",\"en\"]"
+        },
+        {
+          "i": 77,
+          "t": 58,
+          "key": "dvm",
+          "value": 16
+        },
+        {
+          "i": 78,
+          "t": 59,
+          "key": "nt_tcp",
+          "value": 0
+        },
+        {
+          "i": 79,
+          "t": 59,
+          "key": "nt_dns",
+          "value": 0
+        },
+        {
+          "i": 80,
+          "t": 59,
+          "key": "nt_rd",
+          "value": 0
+        },
+        {
+          "i": 81,
+          "t": 59,
+          "key": "nt_irt",
+          "value": -2.5999999940395355
+        },
+        {
+          "i": 82,
+          "t": 59,
+          "key": "nt_rt",
+          "value": 0
+        },
+        {
+          "i": 83,
+          "t": 59,
+          "key": "nt_tls",
+          "value": 2.5999999940395355
+        },
+        {
+          "i": 84,
+          "t": 59,
+          "key": "nt_ttf",
+          "value": 5.300000011920929
+        },
+        {
+          "i": 85,
+          "t": 59,
+          "key": "nt_swt",
+          "value": 2.5999999940395355
+        },
+        {
+          "i": 86,
+          "t": 59,
+          "key": "nt_csd",
+          "value": 0
+        },
+        {
+          "i": 87,
+          "t": 59,
+          "key": "nt_nhp",
+          "value": ""
+        },
+        {
+          "i": 88,
+          "t": 59,
+          "key": "nt_rdc",
+          "value": 0
+        },
+        {
+          "i": 89,
+          "t": 59,
+          "key": "nt_it",
+          "value": "navigation"
+        },
+        {
+          "i": 90,
+          "t": 59,
+          "key": "nt_prs",
+          "value": 0
+        },
+        {
+          "i": 91,
+          "t": 59,
+          "key": "nt_esc",
+          "value": -2.5999999940395355
+        },
+        {
+          "i": 92,
+          "t": 59,
+          "key": "nt_ttrd",
+          "value": -2
+        },
+        {
+          "i": 93,
+          "t": 59,
+          "key": "nt_le",
+          "value": 0
+        },
+        {
+          "i": 94,
+          "t": 59,
+          "key": "nt_dcle",
+          "value": 0
+        },
+        {
+          "i": 95,
+          "t": 59,
+          "key": "nt_di",
+          "value": 55.599999994039536
+        },
+        {
+          "i": 96,
+          "t": 59,
+          "key": "nt_dc",
+          "value": 56.599999994039536
+        },
+        {
+          "i": 97,
+          "t": 60,
+          "key": "dffls",
+          "value": "Archivo,Fira Code,IBM Plex Mono,IBM Plex Sans,Inter"
+        },
+        {
+          "i": 98,
+          "t": 60,
+          "key": "trrd",
+          "value": 1.255327355855437
+        },
+        {
+          "i": 99,
+          "t": 60,
+          "key": "aco",
+          "value": "probably"
+        },
+        {
+          "i": 100,
+          "t": 60,
+          "key": "acots",
+          "value": false
+        },
+        {
+          "i": 101,
+          "t": 61,
+          "key": "acmp",
+          "value": "probably"
+        },
+        {
+          "i": 102,
+          "t": 61,
+          "key": "acmpts",
+          "value": true
+        },
+        {
+          "i": 103,
+          "t": 61,
+          "key": "acmpu",
+          "value": "maybe"
+        },
+        {
+          "i": 104,
+          "t": 61,
+          "key": "acmputs",
+          "value": false
+        },
+        {
+          "i": 105,
+          "t": 61,
+          "key": "acw",
+          "value": "probably"
+        },
+        {
+          "i": 106,
+          "t": 61,
+          "key": "acwts",
+          "value": false
+        },
+        {
+          "i": 107,
+          "t": 61,
+          "key": "acma",
+          "value": "maybe"
+        },
+        {
+          "i": 108,
+          "t": 61,
+          "key": "acmats",
+          "value": false
+        },
+        {
+          "i": 109,
+          "t": 61,
+          "key": "acaa",
+          "value": "probably"
+        },
+        {
+          "i": 110,
+          "t": 61,
+          "key": "acaats",
+          "value": true
+        },
+        {
+          "i": 111,
+          "t": 61,
+          "key": "ac3",
+          "value": ""
+        },
+        {
+          "i": 112,
+          "t": 61,
+          "key": "ac3ts",
+          "value": false
+        },
+        {
+          "i": 113,
+          "t": 61,
+          "key": "acf",
+          "value": "probably"
+        },
+        {
+          "i": 114,
+          "t": 61,
+          "key": "acfts",
+          "value": false
+        },
+        {
+          "i": 115,
+          "t": 61,
+          "key": "acmp4",
+          "value": "maybe"
+        },
+        {
+          "i": 116,
+          "t": 61,
+          "key": "acmp4ts",
+          "value": false
+        },
+        {
+          "i": 117,
+          "t": 61,
+          "key": "acmp3",
+          "value": "probably"
+        },
+        {
+          "i": 118,
+          "t": 61,
+          "key": "acmp3ts",
+          "value": false
+        },
+        {
+          "i": 119,
+          "t": 61,
+          "key": "acwm",
+          "value": "maybe"
+        },
+        {
+          "i": 120,
+          "t": 61,
+          "key": "acwmts",
+          "value": false
+        },
+        {
+          "i": 121,
+          "t": 61,
+          "key": "ocpt",
+          "value": false
+        },
+        {
+          "i": 122,
+          "t": 61,
+          "key": "ucdv",
+          "value": false
+        },
+        {
+          "i": 123,
+          "t": 61,
+          "key": "mmt",
+          "value": "application/pdf,text/pdf"
+        },
+        {
+          "i": 124,
+          "t": 61,
+          "key": "wdifrm",
+          "value": false
+        },
+        {
+          "i": 125,
+          "t": 62,
+          "key": "npmtm",
+          "value": false
+        },
+        {
+          "i": 126,
+          "t": 62,
+          "key": "wdif",
+          "value": false
+        },
+        {
+          "i": 127,
+          "t": 63,
+          "key": "cssS",
+          "value": "4.44,4.69,4.55,9.49,5.95,7.97,7.16,2.51,4.81"
+        },
+        {
+          "i": 128,
+          "t": 63,
+          "key": "css0",
+          "value": "47, 67, 41"
+        },
+        {
+          "i": 129,
+          "t": 63,
+          "key": "css1",
+          "value": "9.48377, 0.2424, -0.24378, 0.0340475, -0.249504, 2.36894, -7.35094, 1.02667, -0.0605747, 5.45748, 3.07005, -0.428778, -0.433715, 39.0756, 21.9815, -2.07005"
+        },
+        {
+          "i": 130,
+          "t": 63,
+          "key": "cssH",
+          "value": "15px"
+        },
+        {
+          "i": 131,
+          "t": 63,
+          "key": "nl_os",
+          "value": "lf"
+        },
+        {
+          "i": 132,
+          "t": 63,
+          "key": "ccsT",
+          "value": "Error\nat wt (file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/tags.instrumented.js:3:118388)\nat tt.R (file:///Users/apple/Desk"
+        },
+        {
+          "i": 133,
+          "t": 63,
+          "key": "iccsH",
+          "value": 1351858217
+        },
+        {
+          "i": 134,
+          "t": 63,
+          "key": "ccsB",
+          "value": "-analysis/demo/tags.instrumented.js:3:117543\nat file:///Users/apple/Desktop/anti-bot-research/datadome-tag-analysis/demo/tags.instrumented.js:3:123337"
+        },
+        {
+          "i": 135,
+          "t": 63,
+          "key": "ccsH",
+          "value": 2842494979
+        },
+        {
+          "i": 136,
+          "t": 64,
+          "key": "vco",
+          "value": ""
+        },
+        {
+          "i": 137,
+          "t": 64,
+          "key": "vcots",
+          "value": false
+        },
+        {
+          "i": 138,
+          "t": 64,
+          "key": "vch",
+          "value": "probably"
+        },
+        {
+          "i": 139,
+          "t": 64,
+          "key": "vchts",
+          "value": true
+        },
+        {
+          "i": 140,
+          "t": 64,
+          "key": "vcw",
+          "value": "probably"
+        },
+        {
+          "i": 141,
+          "t": 64,
+          "key": "vcwts",
+          "value": true
+        },
+        {
+          "i": 142,
+          "t": 64,
+          "key": "vc3",
+          "value": "maybe"
+        },
+        {
+          "i": 143,
+          "t": 64,
+          "key": "vc3ts",
+          "value": false
+        },
+        {
+          "i": 144,
+          "t": 64,
+          "key": "vcmp",
+          "value": ""
+        },
+        {
+          "i": 145,
+          "t": 64,
+          "key": "vcmpts",
+          "value": false
+        },
+        {
+          "i": 146,
+          "t": 64,
+          "key": "vc1",
+          "value": "probably"
+        },
+        {
+          "i": 147,
+          "t": 64,
+          "key": "vc1ts",
+          "value": true
+        },
+        {
+          "i": 148,
+          "t": 64,
+          "key": "vcmk",
+          "value": "maybe"
+        },
+        {
+          "i": 149,
+          "t": 64,
+          "key": "vcmkuts",
+          "value": false
+        },
+        {
+          "i": 150,
+          "t": 64,
+          "key": "vcq",
+          "value": ""
+        },
+        {
+          "i": 151,
+          "t": 64,
+          "key": "vcqts",
+          "value": false
+        },
+        {
+          "i": 152,
+          "t": 64,
+          "key": "awe",
+          "value": false
+        },
+        {
+          "i": 153,
+          "t": 64,
+          "key": "phe",
+          "value": false
+        },
+        {
+          "i": 154,
+          "t": 64,
+          "key": "dat",
+          "value": false
+        },
+        {
+          "i": 155,
+          "t": 64,
+          "key": "nm",
+          "value": false
+        },
+        {
+          "i": 156,
+          "t": 64,
+          "key": "geb",
+          "value": false
+        },
+        {
+          "i": 157,
+          "t": 64,
+          "key": "sqt",
+          "value": false
+        },
+        {
+          "i": 158,
+          "t": 64,
+          "key": "csssp",
+          "value": ""
+        },
+        {
+          "i": 159,
+          "t": 64,
+          "key": "tz",
+          "value": -330
+        },
+        {
+          "i": 160,
+          "t": 64,
+          "key": "ihdn",
+          "value": false
+        },
+        {
+          "i": 161,
+          "t": 64,
+          "key": "cdhf",
+          "value": true
+        },
+        {
+          "i": 162,
+          "t": 64,
+          "key": "eva",
+          "value": 40
+        },
+        {
+          "i": 163,
+          "t": 64,
+          "key": "cokys",
+          "value": ",loadTimes,csi,app"
+        },
+        {
+          "i": 164,
+          "t": 64,
+          "key": "ecpc",
+          "value": false
+        },
+        {
+          "i": 165,
+          "t": 64,
+          "key": "wop",
+          "value": false
+        },
+        {
+          "i": 166,
+          "t": 64,
+          "key": "spwn",
+          "value": false
+        },
+        {
+          "i": 167,
+          "t": 64,
+          "key": "emt",
+          "value": false
+        },
+        {
+          "i": 168,
+          "t": 65,
+          "key": "nhi",
+          "value": "arm,64,false,,macOS,26.1.0,158.0.8127.108,false"
+        },
+        {
+          "i": 169,
+          "t": 65,
+          "key": "k_lyts",
+          "value": 48
+        },
+        {
+          "i": 170,
+          "t": 66,
+          "key": "k_lytk",
+          "value": "kg20va`l§'w8mh.71pdfoqcn[zy365x/\\,-4bt9siu=j;r]e"
+        },
+        {
+          "i": 171,
+          "t": 66,
+          "key": "bci",
+          "value": false
+        },
+        {
+          "i": 172,
+          "t": 66,
+          "key": "bcl",
+          "value": 0.88
+        },
+        {
+          "i": 173,
+          "t": 66,
+          "key": "bct",
+          "value": null
+        },
+        {
+          "i": 174,
+          "t": 66,
+          "key": "bdt",
+          "value": 43620
+        },
+        {
+          "i": 175,
+          "t": 69,
+          "key": "stqe",
+          "value": 10737418240
+        },
+        {
+          "i": 176,
+          "t": 69,
+          "key": "stqu",
+          "value": 0
+        },
+        {
+          "i": 177,
+          "t": 76,
+          "key": "emd",
+          "value": "k:ai,vi,ao"
+        },
+        {
+          "i": 178,
+          "t": 82,
+          "key": "wwl",
+          "value": false
+        },
+        {
+          "i": 179,
+          "t": 82,
+          "key": "glvd",
+          "value": "Google Inc. (Apple)"
+        },
+        {
+          "i": 180,
+          "t": 82,
+          "key": "glrd",
+          "value": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+        },
+        {
+          "i": 181,
+          "t": 82,
+          "key": "tzp",
+          "value": "Asia/Calcutta"
+        },
+        {
+          "i": 182,
+          "t": 82,
+          "key": "pw",
+          "value": false
+        },
+        {
+          "i": 183,
+          "t": 83,
+          "key": "pcb",
+          "value": false
+        },
+        {
+          "i": 184,
+          "t": 83,
+          "key": "arc",
+          "value": false
+        },
+        {
+          "i": 185,
+          "t": 83,
+          "key": "fai",
+          "value": false
+        },
+        {
+          "i": 186,
+          "t": 83,
+          "key": "gai",
+          "value": false
+        },
+        {
+          "i": 187,
+          "t": 83,
+          "key": "bbs3",
+          "value": false
+        },
+        {
+          "i": 188,
+          "t": 83,
+          "key": "dpb",
+          "value": false
+        },
+        {
+          "i": 189,
+          "t": 83,
+          "key": "dp1",
+          "value": false
+        },
+        {
+          "i": 190,
+          "t": 83,
+          "key": "dt",
+          "value": false
+        },
+        {
+          "i": 191,
+          "t": 83,
+          "key": "isf",
+          "value": true
+        },
+        {
+          "i": 192,
+          "t": 83,
+          "key": "isf2",
+          "value": true
+        },
+        {
+          "i": 193,
+          "t": 83,
+          "key": "cpup",
+          "value": 4
+        },
+        {
+          "i": 194,
+          "t": 84,
+          "key": "fph",
+          "value": 2603227930
+        },
+        {
+          "i": 195,
+          "t": 84,
+          "key": "sgb",
+          "value": "913873218"
+        },
+        {
+          "i": 196,
+          "t": 84,
+          "key": "sgd",
+          "value": "2338576349"
+        },
+        {
+          "i": 197,
+          "t": 84,
+          "key": "sgc",
+          "value": "150396050"
+        },
+        {
+          "i": 198,
+          "t": 84,
+          "key": "jset",
+          "value": 1797414870
+        },
+        {
+          "i": 199,
+          "t": 84,
+          "key": "bpc",
+          "value": 1
+        },
+        {
+          "i": 200,
+          "t": 209,
+          "key": "dcok",
+          "value": ""
+        },
+        {
+          "i": 201,
+          "t": 343,
+          "key": "m_scw",
+          "value": 0
+        },
+        {
+          "i": 202,
+          "t": 343,
+          "key": "m_sch",
+          "value": 0
+        },
+        {
+          "i": 203,
+          "t": 10095,
+          "key": "m_fmi",
+          "value": false
+        },
+        {
+          "i": 204,
+          "t": 10095,
+          "key": "mdhf",
+          "value": true
+        },
+        {
+          "i": 205,
+          "t": 10095,
+          "key": "es_sigmdn",
+          "value": 0.007807393193496719
+        },
+        {
+          "i": 206,
+          "t": 10095,
+          "key": "es_mumdn",
+          "value": 7.508915392000852
+        },
+        {
+          "i": 207,
+          "t": 10095,
+          "key": "es_distmdn",
+          "value": 430.01732618240356
+        },
+        {
+          "i": 208,
+          "t": 10095,
+          "key": "es_angsmdn",
+          "value": 0.549698467540942
+        },
+        {
+          "i": 209,
+          "t": 10095,
+          "key": "es_angemdn",
+          "value": 0.5829522702549066
+        },
+        {
+          "i": 210,
+          "t": 10095,
+          "key": "m_cnt",
+          "value": 200
+        },
+        {
+          "i": 211,
+          "t": 10095,
+          "key": "m_spdA",
+          "value": 1396.3970331032306
+        },
+        {
+          "i": 212,
+          "t": 10095,
+          "key": "m_spdSD",
+          "value": 1439.831873500295
+        },
+        {
+          "i": 213,
+          "t": 10095,
+          "key": "m_xSpdA",
+          "value": 767.3223176527769
+        },
+        {
+          "i": 214,
+          "t": 10095,
+          "key": "m_xSpdSD",
+          "value": 1250.0100770540953
+        },
+        {
+          "i": 215,
+          "t": 10095,
+          "key": "m_ySpdA",
+          "value": 984.5423899064319
+        },
+        {
+          "i": 216,
+          "t": 10095,
+          "key": "m_ySpdSD",
+          "value": 771.1820658810896
+        },
+        {
+          "i": 217,
+          "t": 10095,
+          "key": "m_str8",
+          "value": 0.6242293305432425
+        },
+        {
+          "i": 218,
+          "t": 10095,
+          "key": "m_durmdn",
+          "value": 1144.4000000059605
+        },
+        {
+          "i": 219,
+          "t": 10095,
+          "key": "m_crdU",
+          "value": 763
+        },
+        {
+          "i": 220,
+          "t": 10095,
+          "key": "m_crdD",
+          "value": 1130
+        },
+        {
+          "i": 221,
+          "t": 10095,
+          "key": "m_crdL",
+          "value": 730
+        },
+        {
+          "i": 222,
+          "t": 10095,
+          "key": "m_crdR",
+          "value": 1462
+        },
+        {
+          "i": 223,
+          "t": 10095,
+          "key": "k_hA",
+          "value": null
+        },
+        {
+          "i": 224,
+          "t": 10095,
+          "key": "k_hSD",
+          "value": null
+        },
+        {
+          "i": 225,
+          "t": 10095,
+          "key": "k_pA",
+          "value": null
+        },
+        {
+          "i": 226,
+          "t": 10095,
+          "key": "k_pSD",
+          "value": null
+        },
+        {
+          "i": 227,
+          "t": 10095,
+          "key": "k_rA",
+          "value": null
+        },
+        {
+          "i": 228,
+          "t": 10095,
+          "key": "k_rSD",
+          "value": null
+        },
+        {
+          "i": 229,
+          "t": 10095,
+          "key": "k_ikA",
+          "value": null
+        },
+        {
+          "i": 230,
+          "t": 10095,
+          "key": "k_ikSD",
+          "value": null
+        },
+        {
+          "i": 231,
+          "t": 10095,
+          "key": "k_kdc",
+          "value": 0
+        },
+        {
+          "i": 232,
+          "t": 10095,
+          "key": "k_kuc",
+          "value": 0
+        },
+        {
+          "i": 233,
+          "t": 10095,
+          "key": "p_fc",
+          "value": 100
+        },
+        {
+          "i": 234,
+          "t": 10095,
+          "key": "m_clsdcnt",
+          "value": 103
+        },
+        {
+          "i": 235,
+          "t": 10095,
+          "key": "p_cf",
+          "value": 100
+        },
+        {
+          "i": 236,
+          "t": 10095,
+          "key": "p_cmx",
+          "value": 3
+        },
+        {
+          "i": 237,
+          "t": 10095,
+          "key": "p_ps",
+          "value": 270
+        },
+        {
+          "i": 238,
+          "t": 10095,
+          "key": "p_pf",
+          "value": 91
+        },
+        {
+          "i": 239,
+          "t": 10095,
+          "key": "sc_vA",
+          "value": 3217.4680727452755
+        },
+        {
+          "i": 240,
+          "t": 10095,
+          "key": "sc_vSD",
+          "value": 3455.1418696208407
+        },
+        {
+          "i": 241,
+          "t": 10095,
+          "key": "sc_du",
+          "value": 138
+        },
+        {
+          "i": 242,
+          "t": 10095,
+          "key": "sc_su",
+          "value": 103
+        },
+        {
+          "i": 243,
+          "t": 10095,
+          "key": "sc_smSD",
+          "value": 1455.262483960145
+        },
+        {
+          "i": 244,
+          "t": 10095,
+          "key": "sc_bc",
+          "value": 4
+        },
+        {
+          "i": 245,
+          "t": 10095,
+          "key": "t_cnt",
+          "value": 0
+        },
+        {
+          "i": 246,
+          "t": 10095,
+          "key": "t_spdA",
+          "value": null
+        },
+        {
+          "i": 247,
+          "t": 10095,
+          "key": "t_spdSD",
+          "value": null
+        },
+        {
+          "i": 248,
+          "t": 10095,
+          "key": "t_xSpdA",
+          "value": null
+        },
+        {
+          "i": 249,
+          "t": 10095,
+          "key": "t_xSpdSD",
+          "value": null
+        },
+        {
+          "i": 250,
+          "t": 10095,
+          "key": "t_ySpdA",
+          "value": null
+        },
+        {
+          "i": 251,
+          "t": 10095,
+          "key": "t_ySpdSD",
+          "value": null
+        },
+        {
+          "i": 252,
+          "t": 10095,
+          "key": "t_str8",
+          "value": null
+        },
+        {
+          "i": 253,
+          "t": 10095,
+          "key": "t_crdU",
+          "value": 0
+        },
+        {
+          "i": 254,
+          "t": 10095,
+          "key": "t_crdD",
+          "value": 0
+        },
+        {
+          "i": 255,
+          "t": 10095,
+          "key": "t_crdL",
+          "value": 0
+        },
+        {
+          "i": 256,
+          "t": 10095,
+          "key": "t_crdR",
+          "value": 0
+        },
+        {
+          "i": 257,
+          "t": 10095,
+          "key": "t_forA",
+          "value": null
+        },
+        {
+          "i": 258,
+          "t": 10095,
+          "key": "t_forSD",
+          "value": null
+        },
+        {
+          "i": 259,
+          "t": 10095,
+          "key": "t_radsA",
+          "value": null
+        },
+        {
+          "i": 260,
+          "t": 10095,
+          "key": "t_radsSD",
+          "value": null
+        },
+        {
+          "i": 261,
+          "t": 10095,
+          "key": "t_sigmdn",
+          "value": null
+        },
+        {
+          "i": 262,
+          "t": 10095,
+          "key": "t_mumdn",
+          "value": null
+        },
+        {
+          "i": 263,
+          "t": 10095,
+          "key": "t_distmdn",
+          "value": null
+        },
+        {
+          "i": 264,
+          "t": 10095,
+          "key": "t_durmdn",
+          "value": null
+        },
+        {
+          "i": 265,
+          "t": 10095,
+          "key": "t_isgmdn",
+          "value": null
+        },
+        {
+          "i": 266,
+          "t": 10095,
+          "key": "t_cncmx",
+          "value": 0
+        },
+        {
+          "i": 267,
+          "t": 10095,
+          "key": "m_s_c",
+          "value": 314
+        },
+        {
+          "i": 268,
+          "t": 10095,
+          "key": "m_m_c",
+          "value": 200
+        },
+        {
+          "i": 269,
+          "t": 10095,
+          "key": "m_c_c",
+          "value": 0
+        },
+        {
+          "i": 270,
+          "t": 10095,
+          "key": "m_cm_r",
+          "value": 0
+        },
+        {
+          "i": 271,
+          "t": 10095,
+          "key": "m_ms_r",
+          "value": 0.6369426751592356
+        },
+        {
+          "i": 272,
+          "t": 10095,
+          "key": "uish",
+          "value": "2861113768"
+        },
+        {
+          "i": 273,
+          "t": 10096,
+          "key": "bpc",
+          "value": 2
+        }
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "via": "XMLHttpRequest",
+      "method": "POST",
+      "url": "https://api-js.datadome.co/js/",
+      "headers": {
+        "Content-type": "application/x-www-form-urlencoded"
+      },
+      "body": "jspl=Opjx_GuVCmuiyJf7g6KsqqsFm6xZfLTO7ka47FgBr3hzah9Iaow91mbPaikPhcwYFccGfQ8tYdWWJBr3AjE7W0DWSQGfzz3v2fNl7zdNJVHhZBITLs_X-LQXLmHUfR7hIUt2VQcpPFBjxOlF31clcubaeZH12O2ddMPXAYQZF2apbyS5jU_cj6Czgm64oyeKGXlo5TRMa3A4lTaRSAzXDtHK48dMrlCQTZNDPkHTxk8oZsb5_V5JVJtoMMGqWO-DG0O2f2oDM2hMYVllevgm9zLTgHGHdK59fHrLEqF2InMbLOS_tv_EyqAJBfcEdSzqXvh27VVNp0Qx8gVy2k0CVchxB1v_Pd1XcCY3x2Ff5vVm_tzjQ_b0qfVaZ4H8U-jlMrCbT1E0ybGPMzNpJflBwYdqdxFDlY7ZXVrG1UaCHWNKAnUiilFKMOGZ3f6vUbXHjt44mYsJ2zHvgmFforYQlKvGziGro7qJ6NxLS-cjVD_PovFx_BXQ4cJaSqzL3qm2Z_MRb3T6mknkKz7gOX2yPxJYfbVjRNa0egz6dBsaGzZzvjorWPCehr9KBaY4TqDPdjuMlWz3f2hT4T_fUOKZ8MiA5QyY9LtUnuZkLbJ8nDcx5p8pKnNjgMgkpt5K8VUNs8ReJGBDgqI_rda5n-giO_TNFjfSgUM162hK2W1hj_0m5j5up6626eyVf7wRJEErVNj-goFe16ej1tHXXfH8iq_qcoxAwnHYwjsHPo4cs-ZnAEvQMyiA0W4DY1ZYBwrT1HO9bODW_aHLKd-HYhDd0hLv1bsCEzFWHjSXJdYt3NMNRshhPBKUhc-ZGu0wfV2ExXwlyN4Ogw83HgEW4yWb9tLxgw_e6Z7qEjcNPZr7p2ye5EhAsxohDVGMKlMl1eeePeWYXyKnEziUS0qZeb7bj21nnUtMu147LuGgYwzLHD972ZdKG7eVSx8tt_7kq_Ck73A_8PUyrq2anPry3M9c_nD94XtSZc03aexpjpghgx5JjsYrapOHC9dyab7PAcBgMXc9bt5MKgzgx8QWAUKdiM603YWwIBqOCn3eK7V0sQ233Ao7HoVqKex1lMboh0fjMO_qBOg54ZEbxBOT_jUcn_vj9zBSIsJq8y0jXP8tbYS30J83c1AhlCW1L8y-mHxkUrjojwH7xgKmUQ01wHmF3sgCzz4Qi14Dth1S-uxoF5Je4fMDtvI9knjX7AR0cirX6L7Bkd9Ml9zubau2ngHYw2GgpTYSOyrWovdcjfbcizMiFhTsXanY-DlerFFZYU1FBhwDMmSzczFL_h1MvKWnTrZRf3i2ktMdmuGYEH-C_sTlEQ2wP6ENeKot-vXURux27ufR31IdWmFnbncwYNy7RvpPX_Vv029fAuvdzxDKFo-mC_oA0L7_JRzajbTZe802Mm1naAAEU1wjtJ6I8ei2XUEyNrhfxTGPL78s6skNp-G4rHImzqLJBXC9OYDVfBzTKZ92pE1PF5MI8phf_OTpXwa6OkQFQ90SV4UesdTjq1oXWWii71-EwsAZjPZnkwApjC1t0BNXIqQJs94HxfMSn3EKa1iYEBB4yq7HkfFUiloiuNmaZYpRe2PW91cfdcOh5pbHb_yIIhUtmL4F0orcz8DLywksDoDjsNRcqN7NRyEX6tZYCdPGfQ9A8ra6a1f1nD85qFhVKtY-iustZe5rGlYXM7vljMQVdRed9FgEnT_TNJrSRzlJnZChptzkk9VUvjso2P-t3vbtn0BsJ7Kh9jNyrWe9IL4Iu0gYQ7_RTg-YpTt4rvACsjwG2Am_HGyzz6_YuRKL-gc7p-KsWZc3-zT2ToUSm7_rM-696p1QNF23qGWHp7D5bZu5RwA1gwGGZIz40Nfmk_ZTBuq9iTAMRFb4fi4U961AIMrdk0kN-GDg80gaq1ywOxhX7_qV_HsBRxtmyLi1M-C93N2N1wT6KNUsNhbEv8kMoNmmQfiR16V8SsBjpwOjS5wfffOVmtnHVjxSXCYlgoYoW4OikVqqs33-1bS6CHdx0wCxkOafqfjtSCZ0cqJc5LBhvIUG50tvGYOr8_GmjWoWWsoMFfocJxq1of8cj9-UHVH5QhODszRbvH4c41xxYqsWIAZa2rORba-2-vLvUcqJ4HOQuAfcRbaPgTiyDfk-7nRRpND6Cu1EAOMiM8ds3zoXuIxBqdXGcTBEsxAY_o3YLF8ATVunW89dk6lQllhwJGwD-Vf2juSMKT5syrv6-GZk9lj3S89AUbwvpCILECz7dBJ8NyYNjXewUqiY7HoMnpc5hJ9gq9NWOccZrhaEiAu8Rmc29cDhs_hbe-USjY6WLdNxOg_rNl0_Z0tfLbbRCxER9hLb1af_woqXFcF0nGnbuvf9vpx7rpEmqrpxRd5pdwNgxDJ9FktmetunvZTT2s8XRT-EE0GUqphQyP2VodgfQBLltRVATTU21uJ0W1lUGf-OZyHPk9PvuEkX3wa_v1nushMvXHOX0PxWTRcjCvc-JgIg4jCRSeTciNRRaDTZHq-Ul9qUhTAOOOFrc-BvkgUho_5xrH3DE74QQr_6CwRdvG6uz3TrqrdFZWoGjSw7oYofnu0mrAmR1gb5zEZU2NPrIyPFO-Vtk5dDZN8jRAhlLPxgQCGl3Ku97hk2MkEFHrCHgwYa795mQ7evqyasRkXeslFrivePq0uDB4tvn16WeIih2piQGnq6jaD3aTH0ug9QRMMrDTHdrZ0yy6C8M-IeEz1E7K1sbGLWwGjglvB4xweh2w5fkcYLCbQ3vfpC_jUtdHFPDvaGKa-bOYHDsGtFGMF_Y0NNsuwspIyzKGceALFoQPp61FDg1gaiRvPH3WCYNe6EO2P8FEbEwksdLumBvmm1Ac9Y9trPAUXEt5PGRQPwFAXSkM6pGVSxLhWwIbowHy0Oi1Fw-PNDeLCl5d2SYy8Qu3koaYdcO9xQozmLLfiQSIsizBbmy4XJ_AlG1JpbufrN6VgISuvy8ATwEYV2tE2S9zJSaVlUuFv16TqOL5J5KvAM2YhxhL9OIx0QNdW5j2CTSEkx_fHJ2W3EtOgLiNRKI6CtPgsFt2s7tXHx0mgYgoeberu1o031BTgVy6Vbq7CfFYfhx_KJGB8j53vWHdf2vpAoQ5wacOXJsGrIHSYjKgHbcgl7ZBLtvWuvgHD85uE2aETSiLvPMJQe1F_82zabKOMvXl98JFZ5MY0Gr79YWQXgVFakoT4-oboJ9eGq4D8WP6nA0Wyuvv-GJ1QbWyEciBrkZa5WVGolcLdKhEldoI15iY71BXymumMD9CMqIcnIneFuSuy3SWoR0u4w07GvzDqdTFwXokQpcvn5u7fAYl3Kce9H5SUmF7fmJ6K5gYx276LKqmlINBQHZzmpcWLjzz3kmyWAx54bpKfFcAoOT3NNjBWhFWNlPR3UdKkqN9KqKbT8KbyxHzqstI_qGVG-AMj5laaaltEQeaENM-P6MTrm-T0_Sk6u0QiukyIow1fonItHkHeFQuJ6GJne6DVqPVsJoeAfxxmcy-eEeX2Mr8fuKYegx7q4Dxyyb-4s9RnwXfC0_4v5bAPopQLd06aH1pdePwiKE9Xw7MNiAySRWc65UnNTTm5mtLlSNNwr54RvBNhuck1E4_cbmrQcb9Fz6VZJ2VghdEOL1v8wb3TzN3VsUmUtv2OHEbvIEoFmhkygur_9GRFC9ibRo_QH2_vrvoPoY5QlPSKB2UhNLessVFgRiunW-PMjixKUJ8vzGi4FwKoT1jT55WD0z_OLtpI8V9egzIUtifx4iJVNdBsd62z4BIGNGRacvqo5Vw-rWoM1OJl-3g7KMAUgt4rnWcxvATyNLjiExjt0-YIOW0yiBxOOqfXqRsUc3VfY33jbreSNQpYIBT8ZWK4GRamEdR4xoWRKkLzZIUKmyYkLGCfzUgKcePv-07lszsh6LvdRXh6rtDksGpgK8HplC43rSY0xID819OI0yNVG_jFOTtXvS3XTaXh7itMAMZYI_n23JEoyZnH4Cvbr7HH2Jb2xgRoyKfZmkZXo5_5T1MQUDtsU-zCJH1NGJ8NKOSTGActt7FZ_3S5MtiPpnRBYDD2cM8N2kdjD11mS6DGoIPb9Oz2lODIYVtm5oYC3bZSNr4wjMztcKa55R6imh_Jo0LrjBv0SG4FscDGHRxCJuL-KYphJvBC0LkFnnaB62Dhy-TFWc2bjQlJGRs3K9R0o2enAkfvtIlfwYFORInntNjQkCwXJ_ht0KaF-hvBD-W3gsCWoSEHeFO3Gcc_tmO1BjpoXoLOSqOZyv7Cby5shCQopg2N4jeesgA3eV5n3L_BQOoOwjSRf1cbwfnRnT5T5F9stFlrI9ozcqCnYtzL3HlefFKhUFt9klf_CKg-1pJn9vaiKqNjXrVz0PQOjG6uM36yFDSqamlOGrHr7ElQShEqj5xAUnLrtSdS3soO6AoK1LLNjl1Y0F6Qb4OmXriQzGtvw6NlKrVioGRsLiUmhvdXFJ6frg0zLpM42KsSxWP-mAmsEwtOi-lzD6n4ncwJINCwew2wii3heJicIDS5W_YTki2N157MnZF_xr7_TI8zvqFoUyRapBLDxMBmLA6RZwynRc-5BawCQSI-lop4dOLASjqwkYTRGrSHHLaYpwRz_7eaT-K1RSneCe0xvsxtvaHKZZvdfEjCCVS3pfhG4JrV5SRTHDaec7k1n412zyXGYiamkI1pOI6dCK2pr5ZBT7YZayhqnZyZBqu4Peh56e1g-p1qxHo_vMYxHFiRE85gFxll75PwDdsCOe34a4TF3dGmEAUsAICzLUyrYTR7zmQlSPDkvnMPegCNaSyfddVYkqWPdFpEO_dnR85gUr5oEKTktwOLJsrNIfOQqOOt7KST4bLFYYf-4RKN6zklnfNtyH3DSRSNCwl85Ja1yUs2wOrhX-40QjZGkTKS5Dy3vaWUQPIqCJ5v_JIA6IxM8_HvzFwPK_kZNHM2es3PLw0uhEu7RMUPTCx-HgPVZmSFNRNZSCL-UDFbBExSh3xwEsCZFZ1WSea9z9S213SVSyMVPS0PUGWjIWfYhoIJ3rEWpzBUJ5yXxGPi_tVBtv97MTf-wGg7QxHYFRrdz_jPEJaLu4FFAv_SWgT0OMckvpUACMU3KMNdtmn4mqk2f5wrxhxbCTctWB3Lvs6n8XJKM76pRl5vOiwTeJjNNqMyBVsQUd8nJF5iqWze6PYZkhnyeNXwHoHpZTV55R05hHEPkitwtZHy35ca9hv_4TYkopPBMI5Y75MbueknTByTATP_aPcD1oXTs7jZv&eventCounters=%5B%5D&jsType=ch&cid=.keep&ddk=05B30BD9055986BD2EE8F5A199D973&Referer=file%253A%252F%252F%252FUsers%252Fapple%252FDesktop%252Fanti-bot-research%252Fdatadome-tag-analysis%252Fdemo%252Findex.html&request=%252FUsers%252Fapple%252FDesktop%252Fanti-bot-research%252Fdatadome-tag-analysis%252Fdemo%252Findex.html&responsePage=origin&ddv=5.10.0",
+      "blocked": true,
+      "fakeResponse": "{\"status\":200,\"cookie\":\"datadome=DEMO_5YMykGSEclNjX7KnzgAp5c8YfDNKQLbfCKi3HU2YJvzlE841; Max-Age=86400; Path=/; SameSite=Lax\"}",
+      "t": 87
+    },
+    {
+      "via": "XMLHttpRequest",
+      "method": "POST",
+      "url": "https://api-js.datadome.co/js/",
+      "headers": {
+        "Content-type": "application/x-www-form-urlencoded"
+      },
+      "body": "jspl=Opjx_GuVCmuiyJf7g6KsqqsFm6xZfLTO7ka47FgBr3hzah9Iaow91mbPaikPhcwYFccGfQ8tYdWWJBr3AjE7W0DWSQGfzz3v2fNl7zdNJVHhZBITLs_X-LQXLmHUfR7hIUt2VQcpPFBjxOlF31clcubaeZH12O2ddMPXAYQZF2apbyS5jU_cj6Czgm64oyeKGXlo5TRMa3A4lTaRSAzXDtHK48dMrlCQTZNDPkHTxk8oZsb5_V5JVJtoMMGqWO-DG0O2f2oDM2hMYVllevgm9zLTgHGHdK59fHrLEqF2InMbLOS_tv_EyqAJBfcEdSzqXvh27VVNp0Qx8gVy2k0CVchxB1v_Pd1XcCY3x2Ff5vVm_tzjQ_b0qfVaZ4H8U-jlMrCbT1E0ybGPMzNpJflBwYdqdxFDlY7ZXVrG1UaCHWNKAnUiilFKMOGZ3f6vUbXHjt44mYsJ2zHvgmFforYQlKvGziGro7qJ6NxLS-cjVD_PovFx_BXQ4cJaSqzL3qm2Z_MRb3T6mknkKz7gOX2yPxJYfbVjRNa0egz6dBsaGzZzvjorWPCehr9KBaY4TqDPdjuMlWz3f2hT4T_fUOKZ8MiA5QyY9LtUnuZkLbJ8nDcx5p8pKnNjgMgkpt5K8VUNs8ReJGBDgqI_rda5n-giO_TNFjfSgUM162hK2W1hj_0m5j5up6626eyVf7wRJEErVNj-goFe16ej1tHXXfH8iq_qcoxAwnHYwjsHPo4cs-ZnAEvQMyiA0W4DY1ZYBwrT1HO9bODW_aHLKd-HYhDd0hLv1bsCEzFWHjSXJdYt3NMNRshhPBKUhc-ZGu0wfV2ExXwlyN4Ogw83HgEW4yWb9tLxgw_e6Z7qEjcNPZr7p2ye5EhAsxohDVGMKlMl1eeePeWYXyKnEziUS0qZeb7bj21nnUtMu147LuGgYwzLHD972ZdKG7eVSx8tt_7kq_Ck73A_8PUyrq2anPry3M9c_nD94XtSZc03aexpjpghgx5JjsYrapOHC9dyab7PAcBgMXc9bt5MKgzgx8QWAUKdiM603YWwIBqOCn3eK7V0sQ233Ao7HoVqKex1lMboh0fjMO_qBOg54ZEbxBOT_jUcn_vj9zBSIsJq8y0jXP8tbYS30J83c1AhlCW1L8y-mHxkUrjojwH7xgKmUQ01wHmF3sgCzz4Qi14Dth1S-uxoF5Je4fMDtvI9knjX7AR0cirX6L7Bkd9Ml9zubau2ngHYw2GgpTYSOyrWovdcjfbcizMiFhTsXanY-DlerFFZYU1FBhwDMmSzczFL_h1MvKWnTrZRf3i2ktMdmuGYEH-C_sTlEQ2wP6ENeKot-vXURux27ufR31IdWmFnbncwYNy7RvpPX_Vv029fAuvdzxDKFo-mC_oA0L7_JRzajbTZe802Mm1naAAEU1wjtJ6I8ei2XUEyNrhfxTGPL78s6skNp-G4rHImzqLJBXC9OYDVfBzTKZ92pE1PF5MI8phf_OTpXwa6OkQFQ90SV4UesdTjq1oXWWii71-EwsAZjPZnkwApjC1t0BNXIqQJs94HxfMSn3EKa1iYEBB4yq7HkfFUiloiuNmaZYpRe2PW91cfdcOh5pbHb_yIIhUtmL4F0orcz8DLywksDoDjsNRcqN7NRyEX6tZYCdPGfQ9A8ra6a1f1nD85qFhVKtY-iustZe5rGlYXM7vljMQVdRed9FgEnT_TNJrSRzlJnZChptzkk9VUvjso2P-t3vbtn0BsJ7Kh9jNyrWe9IL4Iu0gYQ7_RTg-YpTt4rvACsjwG2Am_HGyzz6_YuRKL-gc7p-KsWZc3-zT2ToUSm7_rM-696p1QNF23qGWHp7D5bZu5RwA1gwGGZIz40Nfmk_ZTBuq9iTAMRFb4fi4U961AIMrdk0kN-GDg80gaq1ywOxhX7_qV_HsBRxtmyLi1M-C93N2N1wT6KNUsNhbEv8kMoNmmQfiR16V8SsBjpwOjS5wfffOVmtnHVjxSXCYlgoYoW4OikVqqs33-1bS6CHdx0wCxkOafqfjtSCZ0cqJc5LBhvIUG50tvGYOr8_GmjWoWWsoMFfocJxq1of8cj9-UHVH5QhODszRbvH4c41xxYqsWIAZa2rORba-2-vLvUcqJ4HOQuAfcRbaPgTiyDfk-7nRRpND6Cu1EAOMiM8ds3zoXuIxBqdXGcTBEsxAY_o3YLF8ATVunW89dk6lQllhwJGwD-Vf2juSMKT5syrv6-GZk9lj3S89AUbwvpCILECz7dBJ8NyYNjXewUqiY7HoMnpc5hJ9gq9NWOccZrhaEiAu8Rmc29cDhs_hbe-USjY6WLdNxOg_rNl0_Z0tfLbbRCxER9hLb1af_woqXFcF0nGnbuvf9vpx7rpEmqrpxRd5pdwNgxDJ9FktmetunvZTT2s8XRT-EE0GUqphQyP2VodgfQBLltRVATTU21uJ0W1lUGf-OZyHPk9PvuEkX3wa_v1nushMvXHOX0PxWTRcjCvc-JgIg4jCRSeTciNRRaDTZHq-Ul9qUhTAOOOFrc-BvkgUho_5xrH3DE74QQr_6CwRdvG6uz3TrqrdFZWoGjSw7oYofnu0mrAmR1gb5zEZU2NPrIyPFO-Vtk5dDZN8jRAhlLPxgQCGl3Ku97hk2MkEFHrCHgwYa795mQ7evqyasRkXeslFrivePq0uDB4tvn16WeIih2piQGnq6jaD3aTH0ug9QRMMrDTHdrZ0yy6C8M-IeEz1E7K1sbGLWwGjglvB4xweh2w5fkcYLCbQ3vfpC_jUtdHFPDvaGKa-bOYHDsGtFGMF_Y0NNsuwspIyzKGceALFoQPp61FDg1gaiRvPH3WCYNe6EO2P8FEbEwksdLumBvmm1Ac9Y9trPAUXEt5PGRQPwFAXSkM6pGVSxLhWwIbowHy0Oi1Fw-PNDeLCl5d2SYy8Qu3koaYdcO9xQozmLLfiQSIsizBbmy4XJ_AlG1JpbufrN6VgISuvy8ATwEYV2tE2S9zJSaVlUuFv16TqOL5J5KvAM2YhxhL9OIx0QNdW5j2CTSEkx_fHJ2W3EtOgLiNRKI6CtPgsFt2s7tXHx0mgYgoeberu1o031BTgVy6Vbq7CfFYfhx_KJGB8j53vWHdf2vpAoQ5wacOXJsGrIHSYjKgHbcgl7ZBLtvWuvgHD85uE2aETSiLvPMJQe1F_82zabKOMvXl98JFZ5MY0Gr79YWQXgVFakoT4-oboJ9eGq4D8WP6nA0Wyuvv-GJ1QbWyEciBrkZa5WVGolcLdKhEldoI15iY71BXymumMD9CMqIcnIneFuSuy3SWoR0u4w07GvzDqdTFwXokQpcvn5u7fAYl3Kce9H5SUmF7fmJ6K5gYx276LKqmlINBQHZzmpcWLjzz3kmyWAx54bpKfFcAoOT3NNjBWhFWNlPR3UdKkqN9KqKbT8KbyxHzqstI_qGVG-AMj5laaaltEQeaENM-P6MTrm-T0_Sk6u0QiukyIow1fonItHkHeFQuJ6GJne6DVqPVsJoeAfxxmcy-eEeX2Mr8fuKYegx7q4Dxyyb-4s9RnwXfC0_4v5bAPopQLd06aH1pdePwiKE9Xw7MNiAySRWc65UnNTTm5mtLlSNNwr54RvBNhuck1E4_cbmrQcb9Fz6VZJ2VghdEOL1v8wb3TzN3VsUmUtv2OHEbvIEoFmhkygur_9GRFC9ibRo_QH2_vrvoPoY5QlPSKB2UhNLessVFgRiunW-PMjixKUJ8vzGi4FwKoT1jT55WD0z_OLtpI8V9egzIUtifx4iJVNdBsd62z4BIGNGRacvqo5Vw-rWoM1OJl-3g7KMAUgt4rnWcxvATyNLjiExjt0-YIOW0yiBxOOqfXqRsUc3VfY33jbreSNQpYIBT8ZWK4GRamEdR4xoWRKkLzZIUKmyYkLGCfzUgKcePv-07lszsh6LvdRXh6rtDksGpgK8HplC43rSY0xID819OI0yNVG_jFOTtXvS3XTaXh7itMAMZYI_n23JEoyZnH4Cvbr7HH2Jb2xgRoyKfZmkZXo5_5T1MQUDtsU-zCJH1NGJ8NKOSTGActt7FZ_3S5MtiPpnRBYDD2cM8N2kdjD11mS6DGoIPb9Oz2lODIYVtm5oYC3bZSNr4wjMztcKa55R6imh_Jo0LrjBv0SG4FscDGHRxCJuL-KYphJvBC0LkFnnaB62Dhy-TFWc2bjQlJGRs3K9R0o2enAkfvtIlfwYFORInntNjQkCwXJ_ht0KaF-hvBD-W3gsCWoSEHeFO3Gcc_tmO1BjpoXoLOSqOZyv7Cby5shCQopg2N4jeesgA3eV5n3L_BQOoOwjSRf1cbwfnRnT5T5F9stFlrI9ozcqCnYtzL3HlefFKhUFt9klf_CKg-1pJn9vaiKqNjXrVz0PQOjG6uM36yFDSqamlOGrHr7ElQShEqj5xAUnLrtSdS3soO6AoK1LLNjl1Y0F6Qb4OmXriQzGtvw6NlKrVioGRsLiUmhvdXFJ6frg0zLpM42KsSxWP-mAmsEwtOi-lzD6n4ncwJINCwew2wii3heJicIDS5W_YTki2N157MnZF_xr7_TI8zvqFoUyRapBLDxMBmLA6RZwynRc-5BawCQSI-lop4dOLASjqwkYTRGrSHHLaYpwRz_7eaT-K1RSneCe0xvsxtvaHKZZvdfEjCCVS3pfhG4JrV5SRTHDaec7k1n412zyXGYiamkI1pOI6dCK2pr5ZBT7YZayhqnZyZBqu4Peh56e1g-p1qxHo_vMYxHFiRE85gFxll75PwDdsCOe34a4TF3dGmEAUsAICzLUyrYTR7zmQlSPDkvnMPegCNaSyfddVYkqWPdFpEO_dnR85gUr5oEKTktwOLJsrNIfOQqOOt7KST4bLFYYf-4RKN6zklnfNtyH3DSRSNCwl85Ja1yUs2wOrhX-40QjZGkTKS5Dy3vaWUQPIqCJ5v_JIA6IxM8_HvzFwPK_kZNHM2es3PLw0uhEu7RMUPTCx-HgPVZmSFNRNZSCL-UDFbBExSh3xwEsCZFZ1WSea9z9S213SVSyMVPS0PUGWjIWfYhoIJ3rEWpzBUJ5yXxGPi_tVBtv97MTf-wGg7QxHYFRrdz_jPEJaLu4FFAv_SWgT0OMckvpUACMU3KMNdtmn4mqk2f5wrxhxbCTctWB3Lvs6n8XJKM76pRl5vOiwTeJjNNqMyBVsQUd8nJF5iqWze6PYZkhnyeNXwHoHpZTV55R05hHEPkitwtZHy35ca9hv_4TYkopPBMI5Y75MbueknTByTATP_aPcD1oXTs7jYejUNf4zY2-AzQ0RrFl6EKfpmJWPQfd52qI_V5zxuKNqYAE_7Rz-YmFIQxYtd871Axj0my8KxIiTVTK6q9ToaUtei1bCEapTeMFRSjYwa4dNcz0OlY7rrImwA_clvrQ2fQuWra2cplD5oK-hhBqiQk8Jda4e6hlvFuIeCDErzVlQk5BHbjoUXXrTkaUrZ-Dg09B2mayhLk5xKppMWuryFV4T-0hb1GqimgNCOnsqehwOU61P29nXwJikNrpQrayejMNxnq21Ak9iaWzdcb92EWClh6Qgjo7VgMD1jp6ww2R5NdA4ewIAlkl-fy5htnML4OoJb6uXAmkIwxIJ3VQ-TyTwMIO1iaAQUPh-WMLrS6R2lDhoYBHvY38KYGbScp99EZGhL-IQIrwyHF7ZAWsqWhrMDAKzSDejL-XedW7sWwVQ-LgYG5GtFRq4sjRVqMJKIC_BHsVpPCH4988Knt-gYMZy_9qGDvPXrPh8tHhKFukyYtRWc3Ect2Aj1pzobdIAT7XsuruGrjWWBQ5cb1h6YRj54T4hHikLkS1eA-hCmA7MXmx69mqVu7NmZh3Fp-Ul45cW1Dw2M6nu1vKrCiDl3WjHxtI3zLxJAWip2Z3XuWQ2YLQHm2tALC9W5bn7i4tRC9ap_r9pyG0SlohR3qbUE2bTpkbvjMfFQpu0V_R-3FXZv23Kr9mlScBZ6g4eLRA8XC_FqhRn5OH7gOi4hZv9sO-U6W_P95W9yN_NQsgvSeOkkiDfV-HV9bG09hJqO-Mt7wnPEhfIWw8cUuUdDw9WTe52cKKjOK_77hGXz5g2dJFAaxoWrzlxMq0AqFTtZ4u4lS6P239jpXCyViXbbQQXcp11iHsWwrI7Qm3-hNfxdp5JpeRwXfFzaLfkpgzSmFqexxs7WcAmNchw79F2cxpsCX0n8tYZ_z44vo8xmlft2CYDTgbFTXZ-qZYk2ycvplPA-9fcGo_4d8GY3fJtJDEDcnWrVScsrUGXvzPy0mRSm6q9zjmyd-g1x5EhBmw80TAemi-4Qg_halMXptajuYnMuGchpgTWewnBdy0MKJba-migkeJDcR13AfcyMO49dvJ1dx_1OwKcLe9_pfMXpx2WJiD43PX4DbsX4wYeyFbVQCIXo6bQHBXx9gPjaWudroPWgb949JfAdhD7suNQcwp4PGTfgNGifW18eh2nsLGa2LekMk9xjH8ECxti5YBkYnkuUDX3MNQdHlv5A0cNo0En8h7AhnoD_mNb4eESjfIAHvoqYE755bazKWUFBgAYF_4HITENsXxQxr2QkhOUEDXSXYJLaUh7o7PlajcHmr44KXjioZg10F7gkP2WxS3xNh_WNY7pSBE-OMICM2H6r1zMPxret-a2YBXA5hbMZKf8keyxVmUk4ijh9ZGLO_TJ47ev_T0DKgl1O0TwwRqx3LjJh1aLLYr1X4kw3X5GzLv96XHBcCGUGF1v1hgvllFudfDOQsi0aujlv4wK9L1RzBu3mW0ugyt8bSodEqWFwLe2ymyAZHPpabyd-R4YBitmkO6712Olj1UadfGVNzp2uF3c7qzZfv9R17zQIaZvCprNXd59ZM3-WkR9OO-BWlYGZpuHd8OmzbSJpUocV_FzKFFQqqK40j8pl9v2tcVf2SaT&eventCounters=%7B%22mousemove%22%3A200%2C%22pointermove%22%3A200%2C%22click%22%3A0%2C%22scroll%22%3A314%2C%22touchstart%22%3A0%2C%22touchend%22%3A0%2C%22touchcancel%22%3A0%2C%22touchmove%22%3A0%2C%22keydown%22%3A0%2C%22keyup%22%3A0%7D&jsType=le&cid=.keep&ddk=05B30BD9055986BD2EE8F5A199D973&Referer=file%253A%252F%252F%252FUsers%252Fapple%252FDesktop%252Fanti-bot-research%252Fdatadome-tag-analysis%252Fdemo%252Findex.html&request=%252FUsers%252Fapple%252FDesktop%252Fanti-bot-research%252Fdatadome-tag-analysis%252Fdemo%252Findex.html&responsePage=origin&ddv=5.10.0",
+      "blocked": true,
+      "fakeResponse": "{\"status\":200,\"cookie\":\"datadome=DEMO_LOTWU7s262USNldxtuH0RF7tWkIoOnyUbxtNIW2jy8fVM6wW; Max-Age=86400; Path=/; SameSite=Lax\"}",
+      "t": 10097
+    }
+  ],
+  "tasks": [
+    {
+      "t": 23,
+      "id": "id",
+      "phase": "queued"
+    },
+    {
+      "t": 23,
+      "id": "b0",
+      "phase": "queued"
+    },
+    {
+      "t": 42,
+      "id": "id",
+      "phase": "run"
+    },
+    {
+      "t": 43,
+      "id": "b0",
+      "phase": "run"
+    },
+    {
+      "t": 43,
+      "id": "ac",
+      "phase": "queued"
+    },
+    {
+      "t": 43,
+      "id": "sw",
+      "phase": "queued"
+    },
+    {
+      "t": 43,
+      "id": "sr",
+      "phase": "queued"
+    },
+    {
+      "t": 43,
+      "id": "et",
+      "phase": "queued"
+    },
+    {
+      "t": 43,
+      "id": "cp",
+      "phase": "queued"
+    },
+    {
+      "t": 43,
+      "id": "ac",
+      "phase": "run"
+    },
+    {
+      "t": 44,
+      "id": "sw",
+      "phase": "run"
+    },
+    {
+      "t": 44,
+      "id": "sr",
+      "phase": "run"
+    },
+    {
+      "t": 44,
+      "id": "dc",
+      "phase": "queued"
+    },
+    {
+      "t": 44,
+      "id": "cc",
+      "phase": "queued"
+    },
+    {
+      "t": 44,
+      "id": "ls",
+      "phase": "queued"
+    },
+    {
+      "t": 44,
+      "id": "dc",
+      "phase": "run"
+    },
+    {
+      "t": 44,
+      "id": "cc",
+      "phase": "run"
+    },
+    {
+      "t": 44,
+      "id": "ls",
+      "phase": "run"
+    },
+    {
+      "t": 70,
+      "id": "et",
+      "phase": "run"
+    },
+    {
+      "t": 71,
+      "id": "cp",
+      "phase": "run"
+    },
+    {
+      "t": 82,
+      "id": "ch",
+      "phase": "queued"
+    },
+    {
+      "t": 84,
+      "id": "ch",
+      "phase": "run"
+    }
+  ],
+  "behaviourSnapshot": {
+    "mouse": {
+      "es_sigmdn": 0.002481066322366019,
+      "es_mumdn": 8.99585941763067,
+      "es_distmdn": 507.59925137848654,
+      "es_angsmdn": -0.2860514417173179,
+      "es_angemdn": null,
+      "m_cnt": 288,
+      "m_spdA": 848.1283476103924,
+      "m_spdSD": 1133.4929081137493,
+      "m_xSpdA": 531.2412785132522,
+      "m_xSpdSD": 1037.916006719944,
+      "m_ySpdA": 835.7267624675768,
+      "m_ySpdSD": 546.1143234295363,
+      "m_str8": 0.9163786025644707,
+      "m_durmdn": 986.6999999880791,
+      "m_crdU": 1104,
+      "m_crdD": 1130,
+      "m_crdL": 730,
+      "m_crdR": 1838
+    },
+    "keys": {
+      "k_hA": null,
+      "k_hSD": null,
+      "k_pA": null,
+      "k_pSD": null,
+      "k_rA": null,
+      "k_rSD": null,
+      "k_ikA": null,
+      "k_ikSD": null,
+      "k_kdc": 0,
+      "k_kuc": 0
+    },
+    "pointer": {
+      "p_fc": 100,
+      "m_clsdcnt": 103,
+      "p_cf": 100,
+      "p_cmx": 3,
+      "p_ps": 270,
+      "p_pf": 91
+    },
+    "scroll": {
+      "sc_vA": 3131.199374106436,
+      "sc_vSD": 3418.407645818755,
+      "sc_du": 136,
+      "sc_su": 104,
+      "sc_smSD": 1453.7426086002874,
+      "sc_bc": 4
+    },
+    "touch": {
+      "t_cnt": 0,
+      "t_spdA": null,
+      "t_spdSD": null,
+      "t_xSpdA": null,
+      "t_xSpdSD": null,
+      "t_ySpdA": null,
+      "t_ySpdSD": null,
+      "t_str8": null,
+      "t_crdU": 0,
+      "t_crdD": 0,
+      "t_crdL": 0,
+      "t_crdR": 0,
+      "t_forA": null,
+      "t_forSD": null,
+      "t_radsA": null,
+      "t_radsSD": null,
+      "t_sigmdn": null,
+      "t_mumdn": null,
+      "t_distmdn": null,
+      "t_durmdn": null,
+      "t_isgmdn": null,
+      "t_cncmx": 0
+    }
+  },
+  "tagCounters": {
+    "mousemove": 200,
+    "pointermove": 200,
+    "click": 0,
+    "scroll": 314,
+    "touchstart": 0,
+    "touchend": 0,
+    "touchcancel": 0,
+    "touchmove": 0,
+    "keydown": 0,
+    "keyup": 0
+  },
+  "cookies": "",
+  "localStorage": {
+    "productivity-tracker-last-tag-v1": "BDC.AI",
+    "productivity-tracker-data-v1": "{\"tasks\":[{\"id\":\"mt9nidfj8sng1p\",\"text\":\"reach out to elad cdk\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-26\",\"done\":true,\"completedDate\":\"2026-08-26\",\"createdAt\":1787721981823,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nkg8i7nvyqv\",\"text\":\"offer logix -monir chnages , to check national offer , calaute fincal payment\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-28\",\"done\":false,\"completedDate\":null,\"createdAt\":1787722078770,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nlp69eooxtx\",\"text\":\"drive centirc finishing stuff\",\"notes\":\"check  if opt out are coming in flow\\n\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-26\",\"done\":true,\"completedDate\":\"2026-08-26\",\"createdAt\":1787722137009,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nmstaq0obda\",\"text\":\"check ALM Tekion\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-27\",\"done\":true,\"completedDate\":\"2026-08-27\",\"createdAt\":1787722188382,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nmyrotelpnz\",\"text\":\"Motive Retail Form\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-28\",\"done\":false,\"completedDate\":null,\"createdAt\":1787722196100,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nnavk2vcj6o\",\"text\":\"Rach out to Reachel for Reynolds rate limit , and ask for task thing\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-27\",\"done\":true,\"completedDate\":\"2026-08-27\",\"createdAt\":1787722211792,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nnqzf54ualw\",\"text\":\"followu up wiht Affinituve for aggrrement and credenato\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-26\",\"done\":true,\"completedDate\":\"2026-08-26\",\"createdAt\":1787722232667,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nokqr9h74dj\",\"text\":\"DeriveHedge: bgl every start of month automation\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-28\",\"done\":false,\"completedDate\":null,\"createdAt\":1787722271235,\"tag\":\"DH\"},{\"id\":\"mt9nppkmqe1o5m\",\"text\":\"also please reach out to RouteOne and begin the integration process\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-27\",\"done\":true,\"completedDate\":\"2026-08-27\",\"createdAt\":1787722324150,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nqbsyxc9sni\",\"text\":\"check which integrtion provide KPI to fethch\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-28\",\"done\":false,\"completedDate\":null,\"createdAt\":1787722352962,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nqvjkaml3gp\",\"text\":\"for mhmd: check sales appointmen booking possiblites\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-27\",\"done\":true,\"completedDate\":\"2026-08-27\",\"createdAt\":1787722378544,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nsopzj2u5cj\",\"text\":\"hi!! for dealer socket, do you know if we pull Lost Leads: Res Code 1, Res Code 2\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-26\",\"done\":true,\"completedDate\":\"2026-08-26\",\"createdAt\":1787722463015,\"tag\":\"BDC.AI\"},{\"id\":\"mt9nt2wk5se4u3\",\"text\":\"Dealer FX ask if we can pull appaintment\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-26\",\"done\":true,\"completedDate\":\"2026-08-26\",\"createdAt\":1787722481396,\"tag\":\"BDC.AI\"},{\"id\":\"mt9rjiy4sa7zo1\",\"text\":\"PBS service advisor example\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-26\",\"done\":true,\"completedDate\":\"2026-08-26\",\"createdAt\":1787728754092,\"tag\":\"BDC.AI\"},{\"id\":\"mta24ilu7n8kfe\",\"text\":\"PBS appaointment slot checking\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-26\",\"displayDate\":\"2026-08-26\",\"done\":true,\"completedDate\":\"2026-08-26\",\"createdAt\":1787746529587,\"tag\":\"BDC.AI\"},{\"id\":\"mtb3tak0cgqhjp\",\"text\":\"test express shop pbs\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-27\",\"displayDate\":\"2026-08-28\",\"done\":false,\"completedDate\":null,\"createdAt\":1787809831344,\"tag\":\"BDC.AI\"},{\"id\":\"mtb84mxtssqmv1\",\"text\":\"chekc carfaxr thing noah asked\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-27\",\"displayDate\":\"2026-08-28\",\"done\":false,\"completedDate\":null,\"createdAt\":1787817079073,\"tag\":\"BDC.AI\"},{\"id\":\"mtb84rdpu22bo3\",\"text\":\"window seticker\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-27\",\"displayDate\":\"2026-08-28\",\"done\":false,\"completedDate\":null,\"createdAt\":1787817084829,\"tag\":\"BDC.AI\"},{\"id\":\"mtck1mk96ejov3\",\"text\":\"look in to drive centric\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-28\",\"displayDate\":\"2026-08-28\",\"done\":true,\"completedDate\":\"2026-08-28\",\"createdAt\":1787897560185,\"tag\":\"BDC.AI\"},{\"id\":\"mtck2uuef60qwd\",\"text\":\"reach out to route one\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-28\",\"displayDate\":\"2026-08-28\",\"done\":true,\"completedDate\":\"2026-08-28\",\"createdAt\":1787897617574,\"tag\":\"BDC.AI\"},{\"id\":\"mtck3l56kh1w29\",\"text\":\"affnitive ip\",\"notes\":\"\",\"attachments\":[],\"originalDate\":\"2026-08-28\",\"displayDate\":\"2026-08-28\",\"done\":true,\"completedDate\":\"2026-08-28\",\"createdAt\":1787897651658,\"tag\":\"BDC.AI\"}],\"tags\":[\"Personal\",\"BDC.AI\",\"DH\"]}"
+  },
+  "performanceMarks": []
+}
