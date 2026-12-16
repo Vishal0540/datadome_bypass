@@ -10,7 +10,5 @@ A tool to bypass DataDome bot protection, specifically designed for scraping **l
 
 - **Payload Generation**: Generates valid DataDome JavaScript payloads (`jspl`) using instrumented tracking scripts
 - **Cookie Acquisition**: Automatically exchanges payloads for valid DataDome cookies from leboncoin's endpoint
-- **Web Interface**: User-friendly HTML interface for generating and testing payloads
-- **API Integration**: Built-in API endpoints for fetching protected content (e.g., BMW car listings)
-- **Customizable Signals**: Load custom signal data from JSON files to mimic different browser environments
+
 
