@@ -6,7 +6,7 @@ Research into how DataDome detects bots, tested on **leboncoin.fr**.
 
 I reverse-engineered DataDome's browser tag to see which signals it collects and how it builds the encrypted `jspl` payload.
 
-My working approach gets a valid session through a real Chrome browser, handles the slider challenge when it appears, and runs on datacenter proxies. That code is not in this repo.
+Based on that analysis, I patched the browser setup to fix the automation signals the script checks for. My working approach gets a valid session through real Chrome with those patches, handles the slider challenge when it appears, and runs on datacenter proxies. That code is not in this repo.
 
 ## What is in this repo
 
