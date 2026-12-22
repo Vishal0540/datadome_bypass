@@ -2,5 +2,4 @@ leboncoin_cookie.txt
 captcha_network.txt
 __pycache__/
 .venv/
-node_modules/
 .DS_Store

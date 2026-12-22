@@ -4,7 +4,7 @@ Research into how DataDome detects bots, tested on **leboncoin.fr**.
 
 I analysed DataDome's script to see which signals it collects, then patched the browser setup based on what it checks.
 
-## Working approach: `datadome_captcha_solver.py`
+## How it works: `datadome_captcha_solver.py`
 
 1. Starts real Chrome with a fresh profile on every run, using patchright.
 2. Removes the launch switches and browser signals that give automation away.
@@ -24,11 +24,6 @@ python datadome_captcha_solver.py
 
 It also writes all network traffic to `captcha_network.txt`. That file and the cookie file contain live session data, so don't share them.
 
-## Research code: payload analysis
+## Status
 
-- `tags.instrumented.js`: instrumented copy of the DataDome tag that exposes the signals it collects
-- `spy.js`: records those signals and the generated `jspl` payload
-- `generator.js`, `genrator.html`: page that replays signals from `payload.json` and captures the resulting `jspl`
-- `server.js`: local server that sends the payload to the cookie endpoint
-
-Generating a cookie directly from a replayed payload is **not a reliable bypass**. My earlier benchmark for it was wrong, so treat this part as research only.
+This is ongoing research. An earlier version tried to generate cookies directly from a replayed payload. It was not reliable, so I removed it.
