@@ -1,18 +1,22 @@
 # DataDome Bypass
 
-A tool to bypass DataDome bot protection, specifically designed for scraping **leboncoin.fr**. This project demonstrates how to generate valid DataDome cookies programmatically by intercepting browser fingerprinting signals.
+Research into how DataDome detects bots, tested on **leboncoin.fr**.
 
-## 📋 Overview
+## What this is
 
- This project reverse-engineers the DataDome tracking mechanism to generate valid authentication tokens (`jspl` payload) and obtain session cookies that allow automated requests to pass through the protection.
+I reverse-engineered DataDome's browser tag to see which signals it collects and how it builds the encrypted `jspl` payload.
 
-2. **Payload Generation:**
-   - Fetches signal data from `payload.json` (or a custom JSON file via URL params).
-   - Resets the DataDome spy buffer using `window.__ddSpyReset()`.
-   - Injects the custom signals into `window.__ddSpy.signal()`.
-   - Triggers `window.__ddSpy.tracker.collect()` to force DataDome to generate a new `jspl`.
-3. **Event Listening:** Listens for the `payload` event on the spy bus to capture the generated `jspl`.
-4. **Cookie Request:** When the user clicks "Get Cookie," it formats the `jspl` into a URL-encoded form body and sends it to the local server's `/api/cookie` endpoint.
+My working approach gets a valid session through a real Chrome browser, handles the slider challenge when it appears, and runs on datacenter proxies. That code is not in this repo.
 
+## What is in this repo
 
+The research code for the payload side:
 
+- `tags.instrumented.js`: instrumented copy of the DataDome tag that exposes the signals it collects
+- `spy.js`: records those signals and the generated payload
+- `generator.js`, `genrator.html`: page that replays signals from `payload.json` and captures the resulting `jspl`
+- `server.js`: local server that sends the payload to the cookie endpoint
+
+## Status
+
+Generating a cookie directly from a replayed payload is **not a reliable bypass**. My earlier benchmark for it was wrong, so treat this code as research, not as a working tool.
